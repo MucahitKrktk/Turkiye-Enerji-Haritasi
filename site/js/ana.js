@@ -251,7 +251,7 @@ function yilYaz(il, o) {
   const k = h.yilKiyasi(o.seri, o.deger), f = k.fark, y = (x) => h.milyon(x, o.birim), n = k.cift.length;
   const donem = `Dönem: ${h.ayAdi(h.ayKaydir(k.son12[0].ay, -12))} – ${h.ayAdi(k.son12.at(-1).ay)}.`;
   const disarida = k.disarida.length ? ` Hesaba katılmayan ay: ${k.disarida.map((g) => `${h.ayAdi(g.ay)} (${g.supheli ?? "veri yok"})`).join("; ")}.` : "";
-  const ilce = " İlçe düzeyinde tüketim yayımlanmadığı için bu bölüm bütün ili gösteriyor.";
+  const ilce = " EPDK raporlarında ilçe düzeyinde tüketim olmadığı için bu bölüm bütün ili gösteriyor.";
   if (!n) {
     $(`h-${o.ek}`).textContent = `${il} için geçen yılla kıyaslanabilecek ay yok.`;
     $(`p-${o.ek}`).textContent = disarida + ilce;

@@ -68,7 +68,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.yayin.outputs.page_url }}
+      url: ${{ steps.yayin.outputs.page_url || steps.yayin2.outputs.page_url }}
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
@@ -103,4 +103,11 @@ jobs:
           path: site
       - if: env.KOD == '0'
         id: yayin
+        continue-on-error: true
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      # GitHub az önce yüklenen paketi bazen hemen göremiyor: bekle, bir kez daha dene. Bu da olmazsa iş hata verir.
+      - if: steps.yayin.outcome == 'failure'
+        run: sleep 30
+      - if: steps.yayin.outcome == 'failure'
+        id: yayin2
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

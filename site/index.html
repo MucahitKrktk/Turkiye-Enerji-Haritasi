@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- connect-src 'self': sayfa başka hiçbir adrese istek atamaz, fatura bilgisi dışarı çıkamaz. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<title>Türkiye Enerji Haritası</title>
+<meta name="description" content="İlçeni seç: bu kış ne kadar soğuk, ilin ne kadar doğalgaz ve elektrik kullanıyor, faturan bunun neresinde?">
+<meta name="theme-color" content="#0b1821">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 6l12-1v6L2 13z' fill='%23c8401c'/%3E%3C/svg%3E">
+<link rel="preload" href="font/Anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script defer src="kutuphane/d3.min.js"></script>
+<script defer src="kutuphane/topojson-client.min.js"></script>
+<script type="module" src="js/ana.js"></script>
+</head>
+<body>
+
+<main>
+<section id="acilis" aria-label="Harita ve yer seçimi">
+  <div id="ay-yazi" aria-hidden="true"></div>
+  <canvas id="harita" aria-hidden="true"></canvas>
+  <canvas id="bugu" aria-hidden="true"></canvas>
+
+  <div class="soru">
+    <p class="ad">Türkiye Enerji Haritası</p>
+    <h1 id="soru-baslik">Sen neredesin?</h1>
+    <p id="soru-alt">Camı sil, iline dokun.</p>
+    <div class="arama" id="arama">
+      <label class="gizli" for="yer">İl veya ilçe ara</label>
+      <input id="yer" type="text" role="combobox" aria-expanded="false" aria-controls="yer-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="İl ya da ilçe yaz">
+      <ul id="yer-liste" role="listbox" aria-label="Bulunan yerler" hidden></ul>
+    </div>
+    <div class="secim" id="secim" hidden>
+      <button type="button" class="dugme" id="hikayeye">İlçenin hikâyesine in</button>
+      <button type="button" class="duz" id="geri">Haritaya dön</button>
+    </div>
+    <button type="button" class="duz" id="cam" hidden></button>
+    <p id="bildirim" role="status"></p>
+  </div>
+
+  <div class="nefes" id="nefes">
+    <button type="button" id="oynat" aria-label="Animasyonu durdur"></button>
+    <div class="nefes-orta">
+      <p><strong id="nefes-ay"></strong> <span id="nefes-deger"></span></p>
+      <div class="serit"><svg id="serit" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <input id="zaman" type="range" min="0" value="0" step="1" aria-label="Ay seç"></div>
+      <p class="kaynak"><span class="renk-olcek">0 <i></i> <span id="nefes-ust"></span></span> Renk ve yükseklik: abone başına yaklaşık konut gazı, il geneli. Gri: o ay veri yok ya da şüpheli. Zemin: ayın ortalama sıcaklığı. Buğu süs, veri değil. Kaynak: EPDK, Open-Meteo. <span id="nefes-donem"></span></p>
+    </div>
+  </div>
+</section>
+
+<div id="hikaye" hidden>
+  <div class="yer-serit"><p><strong id="yer-adi"></strong> <span id="yer-il"></span></p><button type="button" class="duz" id="degistir">İlçeyi değiştir</button></div>
+
+  <section class="bolum" id="b-hava" aria-labelledby="h-hava">
+    <div class="giris">
+      <h2 id="h-hava"></h2>
+      <p id="p-hava"></p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-hava"></div>
+      <figcaption>
+        <p id="k-hava" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-hava" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="gece" id="b-dogum" aria-labelledby="h-dogum">
+    <div class="ic">
+      <div class="d-ust"><div>
+      <h2 id="h-dogum"></h2>
+      <form id="d-form" novalidate>
+        <label for="d-yil">Hangi yıl doğdun?</label>
+        <div class="d-satir">
+          <input id="d-yil" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1990" aria-describedby="d-hata d-not">
+          <button type="submit" class="dugme">Kışımı göster</button>
+          <button type="button" class="duz" id="d-gec">Yazmadan göster</button>
+        </div>
+        <p id="d-hata" class="hata" role="alert"></p>
+        <p id="d-not" class="not">Yılın bu sayfadan çıkmaz, kaydedilmez. Gösterilen, doğduğun yıl biten kış: 1990 yazarsan 1 Ekim 1989 – 31 Mart 1990.</p>
+      </form>
+      </div><div id="d-sonuc" class="gece-sonuc" role="status"></div></div>
+      <figure id="f-dogum">
+        <p class="aciklama">Her buz bir kış. Buz ne kadar uzunsa kış o kadar soğuk.</p>
+        <div class="grafik" id="g-dogum"></div>
+        <figcaption>
+          <p id="k-dogum" class="kaynak"></p>
+          <details><summary>Tablo olarak gör</summary><div id="t-dogum" class="tablo"></div></details>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bolum" id="b-gaz" aria-labelledby="h-gaz">
+    <div class="giris">
+      <p class="kapsam"><span data-il></span> il geneli</p>
+      <h2 id="h-gaz"></h2>
+      <p id="p-gaz"></p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-gaz"></div>
+      <figcaption>
+        <p id="k-gaz" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-gaz" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="gece" id="b-sira" aria-labelledby="h-sira">
+    <div class="ic iki">
+      <div>
+        <p class="kapsam">81 il, il geneli</p>
+        <h2 id="h-sira"></h2>
+        <p>Bu apartmanda her il bir pencere. Sol üstteki pencere abone başına en çok gaz yakan ilin, sonrakiler sırayla daha az yakanların.</p>
+      </div>
+      <figure>
+        <div class="bina"><i class="baca" aria-hidden="true"></i><div id="g-sira" role="img"></div><i class="kapi" aria-hidden="true"></i></div>
+        <figcaption>
+          <p id="a-anahtar" class="aciklama" hidden>El sallayan pencere senin ilin, kesik çerçeveliler komşuların.</p>
+          <p id="k-sira" class="kaynak"></p>
+          <details><summary>Tablo olarak gör</summary><div id="t-sira" class="tablo"></div></details>
+        </figcaption>
+      </figure>
+      <div>
+        <form id="a-form">
+          <p class="tahmin-ust">Önce sen tahmin et: bir pencereye dokun ya da kaydır</p>
+          <output id="a-deger" class="tahmin-deger" for="a-kaydir"></output>
+          <input id="a-kaydir" type="range" min="1" step="1" aria-label="Tahminin, soldan sağa pencere sırası">
+          <div class="tahmin-dugme"><button type="submit" class="dugme">Işıkları yak</button><button type="button" class="duz" id="a-gec">Tahmin etmeden göster</button></div>
+        </form>
+        <div id="a-sonuc" class="gece-sonuc" role="status"></div>
+        <p class="not">Abone sayısı konut dışını da içerir ve merkezi ısıtmalı binada tek abonelik birçok daireyi kapsayabilir. Sırayı yaklaşık düşün.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum kaydir" id="b-iliski" aria-labelledby="h-iliski">
+    <figure>
+      <div class="grafik" id="g-iliski"></div>
+      <figcaption>
+        <p id="k-iliski" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-iliski" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+    <div class="adimlar">
+      <div class="adim" data-adim="0">
+        <p class="kapsam"><span data-il></span> il geneli</p>
+        <h2 id="h-iliski">Hava soğudukça gaz artıyor.</h2>
+        <p>Her nokta bir ay. Sağa gittikçe ısıtma ihtiyacı, yukarı çıktıkça konutların yaktığı gaz artıyor.</p>
+        <p class="not">Isıtma derece-gün: Ortalaması 15 °C veya altında olan her günün 18 dereceden kaç derece soğuk olduğunun toplamı. 5 °C'lik bir gün 13 sayılır.</p>
+      </div>
+      <div class="adim" data-adim="1">
+        <h3 id="h-aykiri">Ama bazı aylar kurala uymuyor.</h3>
+        <p id="p-aykiri"></p>
+      </div>
+      <div class="adim" data-adim="2">
+        <h3 id="h-gecikme"></h3>
+        <p id="p-gecikme"></p>
+        <p class="not" id="n-gecikme">Muhtemel neden sayaç okuma dönemi: Mart'ta okunan sayaç Şubat'ın bir kısmını da sayar. EPDK bu gecikmeyi açıklamıyor; bu bizim yorumumuz.</p>
+        <p class="not" id="n-tahmin" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gece" id="b-fener" aria-labelledby="h-fener">
+    <div class="ic" id="n-ic">
+      <div class="giris">
+        <p class="kapsam">Son 12 ay, il geneli</p>
+        <h2 id="h-fener"></h2>
+        <p id="p-fener"></p>
+      </div>
+      <figure>
+        <p class="aciklama">Her nokta bir il. Fener yalnızca ısıtma ihtiyacı birbirine yakın illeri aydınlatır. Üstünde gezdir.</p>
+        <div class="grafik" id="g-fener"></div>
+        <input id="n-kaydir" type="range" aria-label="Feneri gezdir: ısıtma ihtiyacı, derece-gün">
+        <p id="n-okuma"></p>
+        <button type="button" class="duz" id="n-geri"></button>
+        <p class="not">Farkın nedenini bu veri söylemiyor. Yalıtım, ev büyüklüğü, soba ya da elektrikle ısınma ve merkezi ısıtmalı binalar etkili olabilir; bu bizim yorumumuz.</p>
+        <figcaption>
+          <p id="k-fener" class="kaynak"></p>
+          <details><summary>Tablo olarak gör</summary><div id="t-fener" class="tablo"></div></details>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bolum" id="b-elektrik" aria-labelledby="h-elektrik">
+    <div class="giris">
+      <p class="kapsam"><span data-il></span> il geneli</p>
+      <h2 id="h-elektrik"></h2>
+      <p id="p-elektrik"></p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-elektrik"></div>
+      <figcaption>
+        <p id="k-elektrik" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-elektrik" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="bolum yan" id="b-elkhava" aria-labelledby="h-elkhava">
+    <div>
+      <p class="kapsam"><span data-il></span> il geneli</p>
+      <h2 id="h-elkhava"></h2>
+      <p>Her nokta bir ay. Fatura dönemi takvim ayına uymadığı için sıcaklık, o ay ile önceki ayın ortalaması.</p>
+      <p id="p-elkhava"></p>
+      <p class="not" id="n-elkhava">Muhtemel nedenler klima, elektrikli ısıtma ve kışın uzayan aydınlatma. EPDK nedenini açıklamıyor; bu bizim yorumumuz.</p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-elkhava"></div>
+      <figcaption>
+        <p id="k-elkhava" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-elkhava" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="bolum yan" id="b-su" aria-labelledby="h-su">
+    <div>
+      <p class="kapsam"><span data-il></span> il geneli, yıllık</p>
+      <h2 id="h-su"></h2>
+      <p>Bu, evlerin tüketimi değil: belediyelerin şebekeye çektiği bütün su. İşyerleri ve yolda kaybolan su da içinde, köyler dışında.</p>
+      <p id="p-su"></p>
+      <p class="not">TÜİK bu veriyi iki yılda bir yayımlıyor. Aylık su verisi yok; aradaki yılları tahminle doldurmadık. İl düzeyinde konut ayrımı da bulamadık.</p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-su"></div>
+      <figcaption>
+        <p id="k-su" class="kaynak"></p>
+        <details><summary>Tablo olarak gör</summary><div id="t-su" class="tablo"></div></details>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="bolum" id="b-fatura" aria-labelledby="h-fatura">
+    <div class="giris">
+      <h2 id="h-fatura">Sen de dene: faturan ne diyor?</h2>
+      <p>Faturandaki tüketimi yaz: doğalgazda Sm³ (m³), elektrikte kWh. Yazdıkların bu sayfadan çıkmaz ve kaydedilmez; sayfayı kapatınca silinir.</p>
+    </div>
+    <div class="fatura">
+      <form id="fatura-form" novalidate>
+        <fieldset class="tur"><legend class="gizli">Fatura türü</legend>
+          <label><input type="radio" name="f-tur" value="gaz" autocomplete="off" checked><span>Doğalgaz</span></label>
+          <label><input type="radio" name="f-tur" value="elektrik" autocomplete="off"><span>Elektrik</span></label>
+        </fieldset>
+        <label for="f-ay">Fatura ayı</label>
+        <select id="f-ay"></select>
+        <label for="f-deger" id="f-deger-etiket">Bu faturadaki tüketim (m³)</label>
+        <input id="f-deger" inputmode="decimal" autocomplete="off" placeholder="örneğin 120">
+        <label for="f-onceki" id="f-onceki-etiket">Bir önceki fatura (m³)</label>
+        <input id="f-onceki" inputmode="decimal" autocomplete="off" placeholder="isteğe bağlı">
+        <p id="f-hata" class="hata" role="alert"></p>
+      </form>
+      <div>
+        <div id="f-sonuc" aria-live="polite"><p class="bos">Bir değer yazınca kıyas burada görünecek.</p></div>
+        <p class="not">Fatura dönemin takvim ayıyla örtüşmeyebilir. Örneğin 15 Ocak – 14 Şubat arası bir fatura iki ayın havasını birlikte taşır. Bu yüzden kıyası yaklaşık düşün.</p>
+        <p class="kaynak" id="k-fatura"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="b-soguk" aria-labelledby="h-soguk">
+    <div class="giris">
+      <p class="kapsam"><span data-il></span> il geneli, tahmin</p>
+      <h2 id="h-soguk">Hava <output id="s-derece" for="s-kaydir"></output> olsaydı?</h2>
+      <input id="s-kaydir" type="range" min="-6" max="3" step="0.5" value="-3" aria-labelledby="h-soguk">
+      <div class="olcek" aria-hidden="true"><span>6° daha soğuk</span><span>3° daha ılık</span></div>
+      <p id="s-sonuc" class="buyuk-sonuc" aria-live="polite"></p>
+      <p id="s-aciklama"></p>
+    </div>
+    <figure>
+      <div class="grafik" id="g-soguk"></div>
+      <figcaption><p id="k-soguk" class="kaynak"></p></figcaption>
+    </figure>
+  </section>
+
+  <section class="bolum yan" id="b-kiyas" aria-labelledby="h-kiyas">
+    <div>
+      <p class="kapsam"><span data-il></span> ve bir başka il, il geneli</p>
+      <h2 id="h-kiyas" aria-live="polite"></h2>
+      <p id="p-kiyas"></p>
+      <p class="not" id="n-kiyas">Abone sayısı konut dışını da içerir ve merkezi ısıtmalı binada tek abonelik birçok daireyi kapsayabilir. Bu pay ilden ile değişir, farkı yaklaşık düşün.</p>
+    </div>
+    <div>
+      <div class="kiyas-secim">
+        <div><label for="k-il">Karşılaştırılacak il</label><select id="k-il"></select></div>
+        <fieldset class="tur"><legend class="gizli">Ne kıyaslansın</legend>
+          <label><input type="radio" name="k-tur" value="gaz" autocomplete="off" checked><span>Doğalgaz</span></label>
+          <label><input type="radio" name="k-tur" value="elektrik" autocomplete="off"><span>Elektrik</span></label>
+        </fieldset>
+      </div>
+      <figure>
+        <div class="grafik" id="g-kiyas"></div>
+        <figcaption>
+          <p id="k-kiyas" class="kaynak"></p>
+          <details><summary>Tablo olarak gör</summary><div id="t-kiyas" class="tablo"></div></details>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bolum yan" id="b-kart" aria-labelledby="h-kart">
+    <div>
+      <h2 id="h-kart">Bunu birine göster.</h2>
+      <p>Kart tarayıcında çizilir, hiçbir yere yüklenmez. Faturana yazdığın değer karta girmez.</p>
+      <fieldset class="tur"><legend class="gizli">Kart türü</legend>
+        <label><input type="radio" name="k-kart" value="ilce" autocomplete="off" checked><span>İlçem</span></label>
+        <label><input type="radio" name="k-kart" value="iki" autocomplete="off"><span>İki il</span></label>
+      </fieldset>
+      <div class="kart-dugme">
+        <button type="button" class="dugme" id="kart-indir">Kartı indir</button>
+        <button type="button" class="dugme koyu" id="kart-paylas" hidden>Paylaş</button>
+        <button type="button" class="duz" id="kart-baglanti">Bağlantıyı kopyala</button>
+      </div>
+      <p id="kart-durum" role="status"></p>
+    </div>
+    <canvas id="kart" role="img" width="1080" height="1350"></canvas>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div>
+    <h2>Neyi nereden aldık</h2>
+    <p><strong>Doğalgaz:</strong> <a href="https://www.epdk.gov.tr/Detay/Icerik/3-0-95/dogal-gazaylik-sektor-raporu">EPDK aylık doğal gaz sektör raporları</a>, illere göre "Konutlar" tüketimi. Sanayi, hizmet ve santral tüketimi dahil değil. İlçe düzeyinde veri yayımlanmıyor. EPDK geçmiş ayları sonradan düzeltebilir; her ay kendi raporundaki ilk değeriyle gösterilir.</p>
+    <p><strong>Elektrik:</strong> <a href="https://www.epdk.gov.tr/Detay/Icerik/3-0-23/elektrikaylik-sektor-raporlar">EPDK elektrik piyasası aylık sektör raporları</a>, illere göre "Mesken" için faturalanan tüketim ve tüketici sayısı. Sanayi, ticarethane, tarımsal sulama ve aydınlatma dahil değil. EPDK önceki ayları yeniden yayımladığı için her ayın en son değeri gösterilir; düzeltilen aylarda ilk değer tabloda yazar.</p>
+    <p><strong>Su:</strong> TÜİK Su ve Atıksu İstatistikleri: <a href="https://databrowser2.tuik.gov.tr/#/tr/tuik/TR,DF_SU_ATIKSU_BELEDIYE_CEKILEN_DAGITILAN_V1,1.0">illere göre çekilen ve dağıtılan su</a>, <a href="https://databrowser2.tuik.gov.tr/#/tr/tuik/TR,DF_SU_ATIKSU_SEBEKE_TESIS_BELEDIYE_NITELIK_V1,1.0">kişi başı çekilen su</a>. İki yılda bir yayımlanan yıllık değerlerdir. Belediye şebekesinin tamamını kapsar, konut tüketimi değildir.</p>
+    <p><strong>Şüpheli aylar:</strong> EPDK tablolarında bazı değerler sıfır, bir önceki ayın aynısı ya da aynı ilin başka yıllarına göre 2 kattan çok sapıyor. Bunları silmiyoruz: grafikte kesik çizgiyle gösteriyor, nedenini yazıyor ve hesaplara katmıyoruz. 2023 başında deprem illerinin değerleri bu yüzden işaretli.</p>
+    <p><strong>Sıcaklık:</strong> <a href="https://open-meteo.com/">Open-Meteo</a> geçmiş hava verisi (CC BY 4.0), ilçe merkezinin koordinatıyla. Model verisidir, istasyon ölçümü değildir; son günler sonradan değişebilir.</p>
+    <p><strong>1940'tan beri kışlar:</strong> Open-Meteo üzerinden ERA5 yeniden analizi (Copernicus/ECMWF), il merkezinin koordinatıyla ve yükselti düzeltmesiyle. Yaklaşık 25 kilometrelik hücrelerden okunur. Üstteki güncel sıcaklıklar daha ince bir modelden geldiği için iki bölümün derecelerini birbiriyle kıyaslama.</p>
+    <p><strong>İl ve ilçe merkezleri:</strong> <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), 13 ilçe OpenStreetMap.</p>
+    <p><strong>Sınırlar:</strong> <a href="https://www.geoboundaries.org/">geoBoundaries</a>, © OpenStreetMap katkıcıları (ODbL).</p>
+  </div>
+  <div>
+    <h2>Henüz eksik olanlar</h2>
+    <p>Açılış haritası, iki il kıyası ve paylaşım kartında su yok: su verisi iki yılda bir ve yıllık olduğu için aylık gaz ve elektrikle yan yana koymadık. Elektriği EPİAŞ verisiyle karşılaştırmadık, çünkü EPİAŞ il verisi için üyelik istiyor.</p>
+    <p id="uretim"></p>
+  </div>
+</footer>
+<div id="ipucu" role="presentation" hidden></div>
+<noscript><p class="js-yok">Harita ve grafikler için JavaScript gerekiyor.</p></noscript>
+</body>
+</html>

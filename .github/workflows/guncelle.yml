@@ -1,0 +1,106 @@
+# Her pazartesi veriyi yeniler ve siteyi GitHub Pages'te yayınlar. Elle: Actions > Güncelle ve yayınla > Run workflow.
+# Yeni bir şüpheli ya da boş ay gelirse YAYINLAMAZ; depoda "Onay bekleyen veri" başlıklı bir konu açar.
+# Onaylamak için aynı düğmede "onayla" kutusunu işaretle.
+#
+# Güvenlik: dışarıdan paket kuran iş (veri) depoya yazamaz. Yazabilen iş (yayin) paket kurmaz,
+# ilk işten yalnızca .json veri dosyalarını alır. Eylemler ve paketler imzalarıyla sabittir.
+name: Güncelle ve yayınla
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      onayla:
+        description: Yeni şüpheli aylara baktım, işaretli haliyle yayınla
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: yayin
+jobs:
+  veri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    outputs:
+      kod: ${{ steps.veri.outputs.kod }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.15"
+      - name: Testler
+        run: |
+          python -m pip install -q --require-hashes --only-binary :all: -r veri/requirements.txt
+          python -m unittest discover veri
+          node --test testler/hesap.test.mjs
+      - name: Veriyi yenile
+        id: veri
+        shell: bash
+        env:
+          SECENEK: ${{ !inputs.onayla && '--sor' || '' }}
+        run: |
+          set +e
+          python veri/guncelle.py $SECENEK 2>&1 | tee cikti.txt
+          kod=${PIPESTATUS[0]}
+          echo "kod=$kod" >> "$GITHUB_OUTPUT"
+          [ "$kod" = 0 ] || [ "$kod" = 2 ]
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: veri
+          retention-days: 7
+          path: |
+            cikti.txt
+            site/veri/**/*.json
+            veri/ham/**/*.json
+
+  yayin:
+    needs: veri
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      KOD: ${{ needs.veri.outputs.kod }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: veri
+          path: ${{ runner.temp }}/gelen
+      - name: Onay iste
+        if: env.KOD == '2'
+        run: |
+          { echo "Yeni değerler yayınlanmadı. Bakıp onaylamak için: Actions > Güncelle ve yayınla > Run workflow > onayla."; echo; sed -n '/GÜNCELLENMEDİ/,$p' "$RUNNER_TEMP/gelen/cikti.txt"; } > "$RUNNER_TEMP/konu.md"
+          no=$(gh issue list --state open --search "Onay bekleyen veri in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$no" ]; then gh issue edit "$no" --body-file "$RUNNER_TEMP/konu.md"; else gh issue create --title "Onay bekleyen veri" --body-file "$RUNNER_TEMP/konu.md"; fi
+      - name: Yeni veriyi depoya yaz
+        if: env.KOD == '0'
+        run: |
+          for d in site/veri veri/ham; do rsync -rm --include='*/' --include='*.json' --exclude='*' "$RUNNER_TEMP/gelen/$d/" "$d/"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/veri veri/ham
+          git diff --cached --quiet || { git commit -qm "Veri güncellendi: $(date +%F)"; git push; }
+          no=$(gh issue list --state open --search "Onay bekleyen veri in:title" --json number --jq '.[0].number // empty')
+          [ -z "$no" ] || gh issue close "$no" --comment "Yayınlandı."
+      - if: env.KOD == '0'
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - if: env.KOD == '0'
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: site
+      - if: env.KOD == '0'
+        id: yayin
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

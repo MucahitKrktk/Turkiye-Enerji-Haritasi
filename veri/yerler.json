@@ -1,0 +1,7149 @@
+{
+ "Adana": {
+  "slug": "adana",
+  "merkez": {
+   "enlem": 36.9862,
+   "boylam": 35.3253,
+   "hucre": 1150902,
+   "duzeltme": -0.468,
+   "era5": {
+    "i": 508,
+    "j": 861,
+    "duzeltme": 0.429
+   }
+  },
+  "ilceler": {
+   "Aladağ": {
+    "enlem": 37.5485,
+    "boylam": 35.396,
+    "hucre": 1123755,
+    "duzeltme": 0.0975
+   },
+   "Ceyhan": {
+    "enlem": 37.0247,
+    "boylam": 35.8175,
+    "hucre": 1147874,
+    "duzeltme": 0.351
+   },
+   "Çukurova": {
+    "enlem": 37.0469,
+    "boylam": 35.2823,
+    "kaynak": "OSM",
+    "hucre": 1147869,
+    "duzeltme": -0.3055
+   },
+   "Feke": {
+    "enlem": 37.8145,
+    "boylam": 35.9123,
+    "hucre": 1114782,
+    "duzeltme": 2.2035
+   },
+   "İmamoğlu": {
+    "enlem": 37.2651,
+    "boylam": 35.6572,
+    "hucre": 1135783,
+    "duzeltme": 0.0455
+   },
+   "Karaisalı": {
+    "enlem": 37.2567,
+    "boylam": 35.0589,
+    "hucre": 1138794,
+    "duzeltme": 0.1105
+   },
+   "Karataş": {
+    "enlem": 36.582,
+    "boylam": 35.3701,
+    "hucre": 1166124,
+    "duzeltme": -0.1235
+   },
+   "Kozan": {
+    "enlem": 37.4552,
+    "boylam": 35.8157,
+    "hucre": 1129763,
+    "duzeltme": 0.195
+   },
+   "Pozantı": {
+    "enlem": 37.4278,
+    "boylam": 34.8717,
+    "hucre": 1132765,
+    "duzeltme": 1.1245
+   },
+   "Saimbeyli": {
+    "enlem": 37.9863,
+    "boylam": 36.0906,
+    "hucre": 1108818,
+    "duzeltme": 1.17
+   },
+   "Sarıçam": {
+    "enlem": 37.1517,
+    "boylam": 35.5077,
+    "hucre": 1141818,
+    "duzeltme": -0.676
+   },
+   "Seyhan": {
+    "enlem": 36.9875,
+    "boylam": 35.3059,
+    "hucre": 1147869,
+    "duzeltme": 0.286
+   },
+   "Tufanbeyli": {
+    "enlem": 38.2633,
+    "boylam": 36.2206,
+    "hucre": 1093978,
+    "duzeltme": 0.8645
+   },
+   "Yumurtalık": {
+    "enlem": 36.7686,
+    "boylam": 35.7894,
+    "hucre": 1156982,
+    "duzeltme": -0.026
+   },
+   "Yüreğir": {
+    "enlem": 36.9744,
+    "boylam": 35.3592,
+    "hucre": 1150902,
+    "duzeltme": -0.455
+   }
+  }
+ },
+ "Adıyaman": {
+  "slug": "adiyaman",
+  "merkez": {
+   "enlem": 37.7644,
+   "boylam": 38.2763,
+   "hucre": 1114802,
+   "duzeltme": 0.5525,
+   "era5": {
+    "i": 511,
+    "j": 873,
+    "duzeltme": 1.261
+   }
+  },
+  "ilceler": {
+   "Adıyaman Merkez": {
+    "enlem": 37.7644,
+    "boylam": 38.2763,
+    "hucre": 1114802,
+    "duzeltme": 0.5525
+   },
+   "Besni": {
+    "enlem": 37.6928,
+    "boylam": 37.8611,
+    "hucre": 1117787,
+    "duzeltme": -0.6305
+   },
+   "Çelikhan": {
+    "enlem": 38.0256,
+    "boylam": 38.2366,
+    "hucre": 1105860,
+    "duzeltme": 1.4235
+   },
+   "Gerger": {
+    "enlem": 38.0281,
+    "boylam": 39.0342,
+    "hucre": 1105867,
+    "duzeltme": 0.6825
+   },
+   "Gölbaşı": {
+    "enlem": 37.7836,
+    "boylam": 37.6367,
+    "hucre": 1114796,
+    "duzeltme": 1.092
+   },
+   "Kahta": {
+    "enlem": 37.7855,
+    "boylam": 38.6237,
+    "hucre": 1114805,
+    "duzeltme": -0.585
+   },
+   "Samsat": {
+    "enlem": 37.5819,
+    "boylam": 38.4742,
+    "hucre": 1120784,
+    "duzeltme": -0.0845
+   },
+   "Sincik": {
+    "enlem": 38.0365,
+    "boylam": 38.6126,
+    "hucre": 1102891,
+    "duzeltme": 0.26
+   },
+   "Tut": {
+    "enlem": 37.7953,
+    "boylam": 37.9161,
+    "hucre": 1114799,
+    "duzeltme": -0.4485
+   }
+  }
+ },
+ "Afyonkarahisar": {
+  "slug": "afyonkarahisar",
+  "merkez": {
+   "enlem": 38.7567,
+   "boylam": 30.5433,
+   "hucre": 1073321,
+   "duzeltme": 0.533,
+   "era5": {
+    "i": 515,
+    "j": 842,
+    "duzeltme": 1.1635
+   }
+  },
+  "ilceler": {
+   "Afyonkarahisar Merkez": {
+    "enlem": 38.7567,
+    "boylam": 30.5433,
+    "hucre": 1073321,
+    "duzeltme": 0.533
+   },
+   "Başmakçı": {
+    "enlem": 37.8972,
+    "boylam": 30.0117,
+    "hucre": 1108768,
+    "duzeltme": 0.676
+   },
+   "Bayat": {
+    "enlem": 38.9831,
+    "boylam": 30.9247,
+    "hucre": 1064551,
+    "duzeltme": 1.4365
+   },
+   "Bolvadin": {
+    "enlem": 38.7111,
+    "boylam": 31.0486,
+    "hucre": 1076257,
+    "duzeltme": 0.039
+   },
+   "Çay": {
+    "enlem": 38.5917,
+    "boylam": 31.0286,
+    "hucre": 1079193,
+    "duzeltme": 0.455
+   },
+   "Çobanlar": {
+    "enlem": 38.7014,
+    "boylam": 30.7828,
+    "hucre": 1076255,
+    "duzeltme": 0.481
+   },
+   "Dazkırı": {
+    "enlem": 37.9186,
+    "boylam": 29.8606,
+    "hucre": 1108767,
+    "duzeltme": 0.6955
+   },
+   "Dinar": {
+    "enlem": 38.065,
+    "boylam": 30.1656,
+    "hucre": 1102821,
+    "duzeltme": 1.4105
+   },
+   "Emirdağ": {
+    "enlem": 39.0197,
+    "boylam": 31.15,
+    "hucre": 1061636,
+    "duzeltme": 0.1365
+   },
+   "Evciler": {
+    "enlem": 38.0414,
+    "boylam": 29.8867,
+    "hucre": 1102819,
+    "duzeltme": -0.4615
+   },
+   "Hocalar": {
+    "enlem": 38.5782,
+    "boylam": 29.9677,
+    "hucre": 1082125,
+    "duzeltme": 1.3195
+   },
+   "İhsaniye": {
+    "enlem": 39.0292,
+    "boylam": 30.4164,
+    "hucre": 1061630,
+    "duzeltme": 0.2795
+   },
+   "İscehisar": {
+    "enlem": 38.8619,
+    "boylam": 30.7503,
+    "hucre": 1070394,
+    "duzeltme": 0.2275
+   },
+   "Kızılören": {
+    "enlem": 38.2581,
+    "boylam": 30.1517,
+    "hucre": 1093928,
+    "duzeltme": 1.261
+   },
+   "Sandıklı": {
+    "enlem": 38.4647,
+    "boylam": 30.2695,
+    "hucre": 1085072,
+    "duzeltme": 1.1245
+   },
+   "Sinanpaşa": {
+    "enlem": 38.7444,
+    "boylam": 30.2428,
+    "hucre": 1073318,
+    "duzeltme": 1.248
+   },
+   "Şuhut": {
+    "enlem": 38.5311,
+    "boylam": 30.5458,
+    "hucre": 1082130,
+    "duzeltme": 1.0595
+   },
+   "Sultandağı": {
+    "enlem": 38.5311,
+    "boylam": 31.2281,
+    "hucre": 1082136,
+    "duzeltme": 0.065
+   }
+  }
+ },
+ "Ağrı": {
+  "slug": "agri",
+  "merkez": {
+   "enlem": 39.7147,
+   "boylam": 43.0401,
+   "hucre": 1032788,
+   "duzeltme": -0.2665,
+   "era5": {
+    "i": 519,
+    "j": 892,
+    "duzeltme": 1.794
+   }
+  },
+  "ilceler": {
+   "Ağrı Merkez": {
+    "enlem": 39.7147,
+    "boylam": 43.0401,
+    "hucre": 1032788,
+    "duzeltme": -0.2665
+   },
+   "Diyadin": {
+    "enlem": 39.5406,
+    "boylam": 43.6713,
+    "hucre": 1041434,
+    "duzeltme": -0.026
+   },
+   "Doğubayazıt": {
+    "enlem": 39.5469,
+    "boylam": 44.0842,
+    "hucre": 1041438,
+    "duzeltme": 0.091
+   },
+   "Eleşkirt": {
+    "enlem": 39.798,
+    "boylam": 42.6757,
+    "hucre": 1032785,
+    "duzeltme": 0.728
+   },
+   "Hamur": {
+    "enlem": 39.6056,
+    "boylam": 42.985,
+    "hucre": 1035664,
+    "duzeltme": 0.1885
+   },
+   "Patnos": {
+    "enlem": 39.2249,
+    "boylam": 42.8569,
+    "hucre": 1055910,
+    "duzeltme": -0.2925
+   },
+   "Taşlıçay": {
+    "enlem": 39.6297,
+    "boylam": 43.3688,
+    "hucre": 1038547,
+    "duzeltme": 1.4495
+   },
+   "Tutak": {
+    "enlem": 39.5385,
+    "boylam": 42.7659,
+    "hucre": 1041427,
+    "duzeltme": 1.157
+   }
+  }
+ },
+ "Aksaray": {
+  "slug": "aksaray",
+  "merkez": {
+   "enlem": 38.3725,
+   "boylam": 34.0254,
+   "hucre": 1088051,
+   "duzeltme": 0.3315,
+   "era5": {
+    "i": 513,
+    "j": 856,
+    "duzeltme": 1.222
+   }
+  },
+  "ilceler": {
+   "Ağaçören": {
+    "enlem": 38.8748,
+    "boylam": 33.9167,
+    "hucre": 1070420,
+    "duzeltme": 0.1755
+   },
+   "Aksaray Merkez": {
+    "enlem": 38.3725,
+    "boylam": 34.0254,
+    "hucre": 1088051,
+    "duzeltme": 0.3315
+   },
+   "Eskil": {
+    "enlem": 38.4017,
+    "boylam": 33.4131,
+    "hucre": 1088046,
+    "duzeltme": -0.0195
+   },
+   "Gülağaç": {
+    "enlem": 38.3958,
+    "boylam": 34.3458,
+    "hucre": 1091006,
+    "duzeltme": 0.3445
+   },
+   "Güzelyurt": {
+    "enlem": 38.2772,
+    "boylam": 34.3719,
+    "hucre": 1093963,
+    "duzeltme": 0.078
+   },
+   "Ortaköy": {
+    "enlem": 38.7373,
+    "boylam": 34.0387,
+    "hucre": 1073349,
+    "duzeltme": 0.4355
+   },
+   "Sarıyahşi": {
+    "enlem": 38.9835,
+    "boylam": 33.8414,
+    "hucre": 1061658,
+    "duzeltme": -0.0065
+   },
+   "Sultanhanı": {
+    "enlem": 38.2471,
+    "boylam": 33.5496,
+    "hucre": 1093956,
+    "duzeltme": -0.26
+   }
+  }
+ },
+ "Amasya": {
+  "slug": "amasya",
+  "merkez": {
+   "enlem": 40.6533,
+   "boylam": 35.8331,
+   "hucre": 995701,
+   "duzeltme": 1.6965,
+   "era5": {
+    "i": 523,
+    "j": 863,
+    "duzeltme": 2.522
+   }
+  },
+  "ilceler": {
+   "Amasya Merkez": {
+    "enlem": 40.6533,
+    "boylam": 35.8331,
+    "hucre": 995701,
+    "duzeltme": 1.6965
+   },
+   "Göynücek": {
+    "enlem": 40.3992,
+    "boylam": 35.525,
+    "hucre": 1004184,
+    "duzeltme": 0.7735
+   },
+   "Gümüşhacıköy": {
+    "enlem": 40.8731,
+    "boylam": 35.2147,
+    "hucre": 987247,
+    "duzeltme": 1.872
+   },
+   "Hamamözü": {
+    "enlem": 40.7848,
+    "boylam": 35.0258,
+    "hucre": 990058,
+    "duzeltme": 2.0605
+   },
+   "Merzifon": {
+    "enlem": 40.8733,
+    "boylam": 35.4631,
+    "hucre": 987249,
+    "duzeltme": 0.494
+   },
+   "Suluova": {
+    "enlem": 40.8313,
+    "boylam": 35.6479,
+    "hucre": 990063,
+    "duzeltme": 0.325
+   },
+   "Taşova": {
+    "enlem": 40.7597,
+    "boylam": 36.3225,
+    "hucre": 992885,
+    "duzeltme": 1.144
+   }
+  }
+ },
+ "Ankara": {
+  "slug": "ankara",
+  "merkez": {
+   "enlem": 39.9199,
+   "boylam": 32.8543,
+   "hucre": 1024101,
+   "duzeltme": 0.6305,
+   "era5": {
+    "i": 520,
+    "j": 851,
+    "duzeltme": 1.3845
+   }
+  },
+  "ilceler": {
+   "Akyurt": {
+    "enlem": 40.1351,
+    "boylam": 33.0861,
+    "hucre": 1015534,
+    "duzeltme": 0.6045
+   },
+   "Altındağ": {
+    "enlem": 39.9667,
+    "boylam": 32.9225,
+    "hucre": 1024102,
+    "duzeltme": 0.234
+   },
+   "Ayaş": {
+    "enlem": 40.0193,
+    "boylam": 32.3322,
+    "hucre": 1021237,
+    "duzeltme": 0.5915
+   },
+   "Bala": {
+    "enlem": 39.5542,
+    "boylam": 33.1234,
+    "hucre": 1041350,
+    "duzeltme": -1.5275
+   },
+   "Beypazarı": {
+    "enlem": 40.1675,
+    "boylam": 31.9211,
+    "hucre": 1015525,
+    "duzeltme": 1.222
+   },
+   "Çamlıdere": {
+    "enlem": 40.4896,
+    "boylam": 32.475,
+    "hucre": 1004160,
+    "duzeltme": -0.2275
+   },
+   "Çankaya": {
+    "enlem": 39.9179,
+    "boylam": 32.8627,
+    "hucre": 1026966,
+    "duzeltme": 1.3715
+   },
+   "Çubuk": {
+    "enlem": 40.2386,
+    "boylam": 33.0322,
+    "hucre": 1012685,
+    "duzeltme": 0.65
+   },
+   "Elmadağ": {
+    "enlem": 39.9208,
+    "boylam": 33.2308,
+    "hucre": 1026969,
+    "duzeltme": -0.195
+   },
+   "Etimesgut": {
+    "enlem": 39.9533,
+    "boylam": 32.6328,
+    "hucre": 1024100,
+    "duzeltme": 0.481
+   },
+   "Evren": {
+    "enlem": 39.024,
+    "boylam": 33.8063,
+    "hucre": 1061658,
+    "duzeltme": 0.4355
+   },
+   "Gölbaşı": {
+    "enlem": 39.7904,
+    "boylam": 32.809,
+    "hucre": 1032706,
+    "duzeltme": 1.0855
+   },
+   "Güdül": {
+    "enlem": 40.2105,
+    "boylam": 32.2455,
+    "hucre": 1015527,
+    "duzeltme": 0.273
+   },
+   "Haymana": {
+    "enlem": 39.4321,
+    "boylam": 32.4973,
+    "hucre": 1044233,
+    "duzeltme": -0.1755
+   },
+   "Kahramankazan": {
+    "enlem": 40.2317,
+    "boylam": 32.6839,
+    "hucre": 1015531,
+    "duzeltme": 0.949
+   },
+   "Kalecik": {
+    "enlem": 40.0972,
+    "boylam": 33.4083,
+    "hucre": 1018389,
+    "duzeltme": 2.3725
+   },
+   "Keçiören": {
+    "enlem": 40.0013,
+    "boylam": 32.8724,
+    "hucre": 1021241,
+    "duzeltme": 0.4875
+   },
+   "Kızılcahamam": {
+    "enlem": 40.4697,
+    "boylam": 32.6506,
+    "hucre": 1004161,
+    "duzeltme": 1.495
+   },
+   "Mamak": {
+    "enlem": 39.9404,
+    "boylam": 32.9101,
+    "hucre": 1024102,
+    "duzeltme": 0.728
+   },
+   "Nallıhan": {
+    "enlem": 40.1859,
+    "boylam": 31.3518,
+    "hucre": 1018373,
+    "duzeltme": -0.0325
+   },
+   "Polatlı": {
+    "enlem": 39.5772,
+    "boylam": 32.1413,
+    "hucre": 1041342,
+    "duzeltme": 0.507
+   },
+   "Pursaklar": {
+    "enlem": 40.032,
+    "boylam": 32.8953,
+    "hucre": 1021241,
+    "duzeltme": -0.2015
+   },
+   "Şereflikoçhisar": {
+    "enlem": 38.9393,
+    "boylam": 33.5386,
+    "hucre": 1067492,
+    "duzeltme": 0.143
+   },
+   "Sincan": {
+    "enlem": 39.9723,
+    "boylam": 32.5841,
+    "hucre": 1024099,
+    "duzeltme": 0.481
+   },
+   "Yenimahalle": {
+    "enlem": 39.9779,
+    "boylam": 32.8015,
+    "hucre": 1024101,
+    "duzeltme": -0.377
+   }
+  }
+ },
+ "Antalya": {
+  "slug": "antalya",
+  "merkez": {
+   "enlem": 36.9081,
+   "boylam": 30.6956,
+   "hucre": 1150863,
+   "duzeltme": 0.0065,
+   "era5": {
+    "i": 508,
+    "j": 843,
+    "duzeltme": 1.1895
+   }
+  },
+  "ilceler": {
+   "Akseki": {
+    "enlem": 37.0486,
+    "boylam": 31.79,
+    "hucre": 1144811,
+    "duzeltme": -0.1365
+   },
+   "Aksu": {
+    "enlem": 36.9411,
+    "boylam": 30.824,
+    "hucre": 1150864,
+    "duzeltme": 0.078
+   },
+   "Alanya": {
+    "enlem": 36.5438,
+    "boylam": 31.9998,
+    "hucre": 1166095,
+    "duzeltme": 1.4235
+   },
+   "Demre": {
+    "enlem": 36.2444,
+    "boylam": 29.985,
+    "hucre": 1181400,
+    "duzeltme": 1.9045
+   },
+   "Döşemealtı": {
+    "enlem": 37.0233,
+    "boylam": 30.6025,
+    "hucre": 1147830,
+    "duzeltme": -0.4225
+   },
+   "Elmalı": {
+    "enlem": 36.7358,
+    "boylam": 29.9178,
+    "hucre": 1159977,
+    "duzeltme": 0.1495
+   },
+   "Finike": {
+    "enlem": 36.295,
+    "boylam": 30.1406,
+    "hucre": 1178329,
+    "duzeltme": 1.378
+   },
+   "Gazipaşa": {
+    "enlem": 36.2694,
+    "boylam": 32.3179,
+    "hucre": 1178348,
+    "duzeltme": 1.352
+   },
+   "Gündoğmuş": {
+    "enlem": 36.8111,
+    "boylam": 32.0,
+    "hucre": 1156950,
+    "duzeltme": -0.195
+   },
+   "İbradı": {
+    "enlem": 37.0969,
+    "boylam": 31.5992,
+    "hucre": 1144810,
+    "duzeltme": -0.182
+   },
+   "Kaş": {
+    "enlem": 36.2018,
+    "boylam": 29.6377,
+    "hucre": 1184474,
+    "duzeltme": 1.027
+   },
+   "Kemer": {
+    "enlem": 36.5978,
+    "boylam": 30.5606,
+    "hucre": 1163031,
+    "duzeltme": 1.794
+   },
+   "Kepez": {
+    "enlem": 36.9158,
+    "boylam": 30.7078,
+    "hucre": 1150863,
+    "duzeltme": -0.0065
+   },
+   "Konyaaltı": {
+    "enlem": 36.8664,
+    "boylam": 30.6303,
+    "hucre": 1150863,
+    "duzeltme": 0.3445
+   },
+   "Korkuteli": {
+    "enlem": 37.065,
+    "boylam": 30.1957,
+    "hucre": 1144798,
+    "duzeltme": 0.6565
+   },
+   "Kumluca": {
+    "enlem": 36.3703,
+    "boylam": 30.2869,
+    "hucre": 1175262,
+    "duzeltme": 0.533
+   },
+   "Manavgat": {
+    "enlem": 36.7867,
+    "boylam": 31.4409,
+    "hucre": 1156946,
+    "duzeltme": -0.1625
+   },
+   "Muratpaşa": {
+    "enlem": 36.8916,
+    "boylam": 30.765,
+    "hucre": 1153900,
+    "duzeltme": -0.143
+   },
+   "Serik": {
+    "enlem": 36.9175,
+    "boylam": 31.1046,
+    "hucre": 1150866,
+    "duzeltme": -0.156
+   }
+  }
+ },
+ "Ardahan": {
+  "slug": "ardahan",
+  "merkez": {
+   "enlem": 41.1087,
+   "boylam": 42.7022,
+   "hucre": 978892,
+   "duzeltme": 0.806,
+   "era5": {
+    "i": 524,
+    "j": 891,
+    "duzeltme": 2.054
+   }
+  },
+  "ilceler": {
+   "Ardahan Merkez": {
+    "enlem": 41.1087,
+    "boylam": 42.7022,
+    "hucre": 978892,
+    "duzeltme": 0.806
+   },
+   "Çıldır": {
+    "enlem": 41.1253,
+    "boylam": 43.1365,
+    "hucre": 976099,
+    "duzeltme": -0.156
+   },
+   "Damal": {
+    "enlem": 41.3415,
+    "boylam": 42.8368,
+    "hucre": 970516,
+    "duzeltme": 0.6825
+   },
+   "Göle": {
+    "enlem": 40.7875,
+    "boylam": 42.606,
+    "hucre": 990117,
+    "duzeltme": 0.9945
+   },
+   "Hanak": {
+    "enlem": 41.2334,
+    "boylam": 42.8404,
+    "hucre": 973304,
+    "duzeltme": 1.001
+   },
+   "Posof": {
+    "enlem": 41.5111,
+    "boylam": 42.7292,
+    "hucre": 959401,
+    "duzeltme": 0.5915
+   }
+  }
+ },
+ "Artvin": {
+  "slug": "artvin",
+  "merkez": {
+   "enlem": 41.1816,
+   "boylam": 41.8217,
+   "hucre": 976089,
+   "duzeltme": 2.7755,
+   "era5": {
+    "i": 525,
+    "j": 887,
+    "duzeltme": 4.55
+   }
+  },
+  "ilceler": {
+   "Ardanuç": {
+    "enlem": 41.1195,
+    "boylam": 42.0688,
+    "hucre": 976090,
+    "duzeltme": 3.1005
+   },
+   "Arhavi": {
+    "enlem": 41.3512,
+    "boylam": 41.3046,
+    "hucre": 967720,
+    "duzeltme": 1.8655
+   },
+   "Artvin Merkez": {
+    "enlem": 41.1816,
+    "boylam": 41.8217,
+    "hucre": 976089,
+    "duzeltme": 2.7755
+   },
+   "Borçka": {
+    "enlem": 41.3579,
+    "boylam": 41.6658,
+    "hucre": 967722,
+    "duzeltme": 1.651
+   },
+   "Hopa": {
+    "enlem": 41.3905,
+    "boylam": 41.4197,
+    "hucre": 967720,
+    "duzeltme": 1.859
+   },
+   "Kemalpaşa": {
+    "enlem": 41.4834,
+    "boylam": 41.5275,
+    "hucre": 964941,
+    "duzeltme": 3.0225
+   },
+   "Murgul": {
+    "enlem": 41.2805,
+    "boylam": 41.5644,
+    "hucre": 967721,
+    "duzeltme": 1.0985
+   },
+   "Şavşat": {
+    "enlem": 41.2534,
+    "boylam": 42.3553,
+    "hucre": 970512,
+    "duzeltme": 1.7485
+   },
+   "Yusufeli": {
+    "enlem": 40.8204,
+    "boylam": 41.5374,
+    "hucre": 990109,
+    "duzeltme": 3.575
+   }
+  }
+ },
+ "Aydın": {
+  "slug": "aydin",
+  "merkez": {
+   "enlem": 37.845,
+   "boylam": 27.8396,
+   "hucre": 1111731,
+   "duzeltme": 0.65,
+   "era5": {
+    "i": 511,
+    "j": 831,
+    "duzeltme": 0.975
+   }
+  },
+  "ilceler": {
+   "Bozdoğan": {
+    "enlem": 37.6713,
+    "boylam": 28.3139,
+    "hucre": 1117707,
+    "duzeltme": 2.9055
+   },
+   "Buharkent": {
+    "enlem": 37.964,
+    "boylam": 28.7427,
+    "hucre": 1108758,
+    "duzeltme": 1.976
+   },
+   "Çine": {
+    "enlem": 37.6127,
+    "boylam": 28.0591,
+    "hucre": 1120697,
+    "duzeltme": 1.664
+   },
+   "Didim": {
+    "enlem": 37.385,
+    "boylam": 27.2564,
+    "hucre": 1132700,
+    "duzeltme": -0.3705
+   },
+   "Efeler": {
+    "enlem": 37.845,
+    "boylam": 27.8396,
+    "hucre": 1111731,
+    "duzeltme": 0.65
+   },
+   "Germencik": {
+    "enlem": 37.8706,
+    "boylam": 27.6028,
+    "hucre": 1111729,
+    "duzeltme": 0.2275
+   },
+   "İncirliova": {
+    "enlem": 37.8522,
+    "boylam": 27.7236,
+    "hucre": 1111730,
+    "duzeltme": 0.65
+   },
+   "Karacasu": {
+    "enlem": 37.7282,
+    "boylam": 28.6057,
+    "hucre": 1114721,
+    "duzeltme": 0.4485
+   },
+   "Karpuzlu": {
+    "enlem": 37.5586,
+    "boylam": 27.8353,
+    "hucre": 1123692,
+    "duzeltme": 2.1515
+   },
+   "Koçarlı": {
+    "enlem": 37.7611,
+    "boylam": 27.7058,
+    "hucre": 1114714,
+    "duzeltme": 0.702
+   },
+   "Köşk": {
+    "enlem": 37.8533,
+    "boylam": 28.0517,
+    "hucre": 1111732,
+    "duzeltme": 0.663
+   },
+   "Kuşadası": {
+    "enlem": 37.8601,
+    "boylam": 27.2571,
+    "hucre": 1111726,
+    "duzeltme": 0.8515
+   },
+   "Kuyucak": {
+    "enlem": 37.9133,
+    "boylam": 28.4592,
+    "hucre": 1108755,
+    "duzeltme": 1.0855
+   },
+   "Nazilli": {
+    "enlem": 37.9163,
+    "boylam": 28.3223,
+    "hucre": 1111735,
+    "duzeltme": 0.624
+   },
+   "Söke": {
+    "enlem": 37.7482,
+    "boylam": 27.4061,
+    "hucre": 1117700,
+    "duzeltme": 0.3185
+   },
+   "Sultanhisar": {
+    "enlem": 37.8899,
+    "boylam": 28.1544,
+    "hucre": 1111733,
+    "duzeltme": 0.689
+   },
+   "Yenipazar": {
+    "enlem": 37.8233,
+    "boylam": 28.1957,
+    "hucre": 1111734,
+    "duzeltme": 0.5915
+   }
+  }
+ },
+ "Balıkesir": {
+  "slug": "balikesir",
+  "merkez": {
+   "enlem": 39.6492,
+   "boylam": 27.8861,
+   "hucre": 1035543,
+   "duzeltme": 0.7865,
+   "era5": {
+    "i": 519,
+    "j": 832,
+    "duzeltme": 1.079
+   }
+  },
+  "ilceler": {
+   "Altıeylül": {
+    "enlem": 39.6446,
+    "boylam": 27.8834,
+    "kaynak": "OSM",
+    "hucre": 1035543,
+    "duzeltme": 0.767
+   },
+   "Ayvalık": {
+    "enlem": 39.3193,
+    "boylam": 26.6934,
+    "hucre": 1049975,
+    "duzeltme": 0.143
+   },
+   "Balya": {
+    "enlem": 39.7486,
+    "boylam": 27.5789,
+    "hucre": 1032664,
+    "duzeltme": 0.871
+   },
+   "Bandırma": {
+    "enlem": 40.3522,
+    "boylam": 27.9767,
+    "hucre": 1009801,
+    "duzeltme": 0.2535
+   },
+   "Bigadiç": {
+    "enlem": 39.3925,
+    "boylam": 28.1311,
+    "hucre": 1047090,
+    "duzeltme": 0.7085
+   },
+   "Burhaniye": {
+    "enlem": 39.5004,
+    "boylam": 26.9727,
+    "hucre": 1044189,
+    "duzeltme": 0.65
+   },
+   "Dursunbey": {
+    "enlem": 39.586,
+    "boylam": 28.6257,
+    "hucre": 1038429,
+    "duzeltme": 0.143
+   },
+   "Edremit": {
+    "enlem": 39.5961,
+    "boylam": 27.0244,
+    "hucre": 1041301,
+    "duzeltme": 0.2145
+   },
+   "Erdek": {
+    "enlem": 40.3996,
+    "boylam": 27.7935,
+    "hucre": 1004123,
+    "duzeltme": 0.7085
+   },
+   "Gömeç": {
+    "enlem": 39.3902,
+    "boylam": 26.8413,
+    "hucre": 1047080,
+    "duzeltme": 0.1495
+   },
+   "Gönen": {
+    "enlem": 40.1049,
+    "boylam": 27.654,
+    "hucre": 1015491,
+    "duzeltme": 0.624
+   },
+   "Havran": {
+    "enlem": 39.5583,
+    "boylam": 27.0983,
+    "hucre": 1041301,
+    "duzeltme": 0.1625
+   },
+   "İvrindi": {
+    "enlem": 39.5839,
+    "boylam": 27.4864,
+    "hucre": 1038420,
+    "duzeltme": 0.9685
+   },
+   "Karesi": {
+    "enlem": 39.6492,
+    "boylam": 27.8861,
+    "hucre": 1035543,
+    "duzeltme": 0.7865
+   },
+   "Kepsut": {
+    "enlem": 39.6889,
+    "boylam": 28.1522,
+    "hucre": 1035545,
+    "duzeltme": 0.3965
+   },
+   "Manyas": {
+    "enlem": 40.0464,
+    "boylam": 27.97,
+    "hucre": 1018346,
+    "duzeltme": 0.0715
+   },
+   "Marmara": {
+    "enlem": 40.5863,
+    "boylam": 27.5554,
+    "hucre": 998461,
+    "duzeltme": 0.286
+   },
+   "Savaştepe": {
+    "enlem": 39.3832,
+    "boylam": 27.6561,
+    "hucre": 1047086,
+    "duzeltme": 0.806
+   },
+   "Sındırgı": {
+    "enlem": 39.2413,
+    "boylam": 28.1784,
+    "hucre": 1052887,
+    "duzeltme": 1.404
+   },
+   "Susurluk": {
+    "enlem": 39.9136,
+    "boylam": 28.1578,
+    "hucre": 1024064,
+    "duzeltme": 1.1505
+   }
+  }
+ },
+ "Bartın": {
+  "slug": "bartin",
+  "merkez": {
+   "enlem": 41.6358,
+   "boylam": 32.3375,
+   "hucre": 959321,
+   "duzeltme": 0.494,
+   "era5": {
+    "i": 526,
+    "j": 849,
+    "duzeltme": 1.6575
+   }
+  },
+  "ilceler": {
+   "Amasra": {
+    "enlem": 41.7463,
+    "boylam": 32.3863,
+    "hucre": 953788,
+    "duzeltme": 0.5005
+   },
+   "Bartın Merkez": {
+    "enlem": 41.6358,
+    "boylam": 32.3375,
+    "hucre": 959321,
+    "duzeltme": 0.494
+   },
+   "Kurucaşile": {
+    "enlem": 41.8378,
+    "boylam": 32.7162,
+    "hucre": 951031,
+    "duzeltme": 3.029
+   },
+   "Ulus": {
+    "enlem": 41.5842,
+    "boylam": 32.6414,
+    "hucre": 959323,
+    "duzeltme": 1.222
+   }
+  }
+ },
+ "Batman": {
+  "slug": "batman",
+  "merkez": {
+   "enlem": 37.8874,
+   "boylam": 41.1322,
+   "hucre": 1111841,
+   "duzeltme": 0.429,
+   "era5": {
+    "i": 512,
+    "j": 885,
+    "duzeltme": 0.806
+   }
+  },
+  "ilceler": {
+   "Batman Merkez": {
+    "enlem": 37.8874,
+    "boylam": 41.1322,
+    "hucre": 1111841,
+    "duzeltme": 0.429
+   },
+   "Beşiri": {
+    "enlem": 37.9157,
+    "boylam": 41.2865,
+    "hucre": 1108862,
+    "duzeltme": -0.26
+   },
+   "Gercüş": {
+    "enlem": 37.5625,
+    "boylam": 41.3775,
+    "hucre": 1123805,
+    "duzeltme": 0.065
+   },
+   "Hasankeyf": {
+    "enlem": 37.7061,
+    "boylam": 41.4048,
+    "hucre": 1117816,
+    "duzeltme": 1.755
+   },
+   "Kozluk": {
+    "enlem": 38.1912,
+    "boylam": 41.4778,
+    "hucre": 1096981,
+    "duzeltme": -0.247
+   },
+   "Sason": {
+    "enlem": 38.3277,
+    "boylam": 41.4138,
+    "hucre": 1094020,
+    "duzeltme": 0.533
+   }
+  }
+ },
+ "Bayburt": {
+  "slug": "bayburt",
+  "merkez": {
+   "enlem": 40.2563,
+   "boylam": 40.2229,
+   "hucre": 1012742,
+   "duzeltme": 0.7215,
+   "era5": {
+    "i": 521,
+    "j": 881,
+    "duzeltme": 2.314
+   }
+  },
+  "ilceler": {
+   "Aydıntepe": {
+    "enlem": 40.3832,
+    "boylam": 40.1427,
+    "hucre": 1009897,
+    "duzeltme": -0.1885
+   },
+   "Bayburt Merkez": {
+    "enlem": 40.2563,
+    "boylam": 40.2229,
+    "hucre": 1012742,
+    "duzeltme": 0.7215
+   },
+   "Demirözü": {
+    "enlem": 40.1602,
+    "boylam": 39.8924,
+    "hucre": 1015588,
+    "duzeltme": 1.235
+   }
+  }
+ },
+ "Bilecik": {
+  "slug": "bilecik",
+  "merkez": {
+   "enlem": 40.1419,
+   "boylam": 29.9793,
+   "hucre": 1018362,
+   "duzeltme": 0.6305,
+   "era5": {
+    "i": 521,
+    "j": 840,
+    "duzeltme": 0.0845
+   }
+  },
+  "ilceler": {
+   "Bilecik Merkez": {
+    "enlem": 40.1419,
+    "boylam": 29.9793,
+    "hucre": 1018362,
+    "duzeltme": 0.6305
+   },
+   "Bozüyük": {
+    "enlem": 39.9078,
+    "boylam": 30.0367,
+    "hucre": 1024079,
+    "duzeltme": 0.468
+   },
+   "Gölpazarı": {
+    "enlem": 40.2847,
+    "boylam": 30.3172,
+    "hucre": 1009819,
+    "duzeltme": 0.13
+   },
+   "İnhisar": {
+    "enlem": 40.0493,
+    "boylam": 30.3852,
+    "hucre": 1018365,
+    "duzeltme": 1.976
+   },
+   "Osmaneli": {
+    "enlem": 40.3572,
+    "boylam": 30.0142,
+    "hucre": 1006977,
+    "duzeltme": 0.9685
+   },
+   "Pazaryeri": {
+    "enlem": 39.9939,
+    "boylam": 29.9042,
+    "hucre": 1021218,
+    "duzeltme": 0.013
+   },
+   "Söğüt": {
+    "enlem": 40.0143,
+    "boylam": 30.1849,
+    "hucre": 1021220,
+    "duzeltme": -0.416
+   },
+   "Yenipazar": {
+    "enlem": 40.1783,
+    "boylam": 30.52,
+    "hucre": 1018366,
+    "duzeltme": 0.364
+   }
+  }
+ },
+ "Bingöl": {
+  "slug": "bingol",
+  "merkez": {
+   "enlem": 38.8847,
+   "boylam": 40.4939,
+   "hucre": 1067549,
+   "duzeltme": 1.2415,
+   "era5": {
+    "i": 516,
+    "j": 882,
+    "duzeltme": 2.8665
+   }
+  },
+  "ilceler": {
+   "Adaklı": {
+    "enlem": 39.2262,
+    "boylam": 40.4828,
+    "hucre": 1052986,
+    "duzeltme": 0.5135
+   },
+   "Bingöl Merkez": {
+    "enlem": 38.8847,
+    "boylam": 40.4939,
+    "hucre": 1067549,
+    "duzeltme": 1.2415
+   },
+   "Genç": {
+    "enlem": 38.7477,
+    "boylam": 40.5534,
+    "hucre": 1073402,
+    "duzeltme": 1.1635
+   },
+   "Karlıova": {
+    "enlem": 39.2904,
+    "boylam": 41.0059,
+    "hucre": 1052991,
+    "duzeltme": 0.637
+   },
+   "Kiğı": {
+    "enlem": 39.3136,
+    "boylam": 40.3503,
+    "hucre": 1050085,
+    "duzeltme": 0.2405
+   },
+   "Solhan": {
+    "enlem": 38.9652,
+    "boylam": 41.0544,
+    "hucre": 1067553,
+    "duzeltme": 0.767
+   },
+   "Yayladere": {
+    "enlem": 39.2261,
+    "boylam": 40.0695,
+    "hucre": 1055888,
+    "duzeltme": -0.182
+   },
+   "Yedisu": {
+    "enlem": 39.4328,
+    "boylam": 40.5337,
+    "hucre": 1047190,
+    "duzeltme": 3.627
+   }
+  }
+ },
+ "Bitlis": {
+  "slug": "bitlis",
+  "merkez": {
+   "enlem": 38.4012,
+   "boylam": 42.1078,
+   "hucre": 1088117,
+   "duzeltme": 2.249,
+   "era5": {
+    "i": 514,
+    "j": 888,
+    "duzeltme": 1.5275
+   }
+  },
+  "ilceler": {
+   "Adilcevaz": {
+    "enlem": 38.7991,
+    "boylam": 42.7316,
+    "hucre": 1070492,
+    "duzeltme": 3.1005
+   },
+   "Ahlat": {
+    "enlem": 38.7489,
+    "boylam": 42.4801,
+    "hucre": 1073418,
+    "duzeltme": 0.468
+   },
+   "Bitlis Merkez": {
+    "enlem": 38.4012,
+    "boylam": 42.1078,
+    "hucre": 1088117,
+    "duzeltme": 2.249
+   },
+   "Güroymak": {
+    "enlem": 38.5758,
+    "boylam": 42.0156,
+    "hucre": 1079283,
+    "duzeltme": 1.2675
+   },
+   "Hizan": {
+    "enlem": 38.225,
+    "boylam": 42.4183,
+    "hucre": 1096989,
+    "duzeltme": 1.963
+   },
+   "Mutki": {
+    "enlem": 38.4062,
+    "boylam": 41.9202,
+    "hucre": 1091068,
+    "duzeltme": 0.936
+   },
+   "Tatvan": {
+    "enlem": 38.4922,
+    "boylam": 42.2827,
+    "hucre": 1085170,
+    "duzeltme": 2.041
+   }
+  }
+ },
+ "Bolu": {
+  "slug": "bolu",
+  "merkez": {
+   "enlem": 40.7358,
+   "boylam": 31.6061,
+   "hucre": 992848,
+   "duzeltme": 1.5145,
+   "era5": {
+    "i": 523,
+    "j": 846,
+    "duzeltme": 1.6965
+   }
+  },
+  "ilceler": {
+   "Bolu Merkez": {
+    "enlem": 40.7358,
+    "boylam": 31.6061,
+    "hucre": 992848,
+    "duzeltme": 1.5145
+   },
+   "Dörtdivan": {
+    "enlem": 40.7205,
+    "boylam": 32.0631,
+    "hucre": 992851,
+    "duzeltme": 0.364
+   },
+   "Gerede": {
+    "enlem": 40.8008,
+    "boylam": 32.1969,
+    "hucre": 990036,
+    "duzeltme": -0.3575
+   },
+   "Göynük": {
+    "enlem": 40.4003,
+    "boylam": 30.7883,
+    "hucre": 1006983,
+    "duzeltme": 1.2935
+   },
+   "Kıbrıscık": {
+    "enlem": 40.4078,
+    "boylam": 31.8519,
+    "hucre": 1006991,
+    "duzeltme": 0.559
+   },
+   "Mengen": {
+    "enlem": 40.9388,
+    "boylam": 32.0764,
+    "hucre": 984414,
+    "duzeltme": 1.742
+   },
+   "Mudurnu": {
+    "enlem": 40.473,
+    "boylam": 31.2076,
+    "hucre": 1004150,
+    "duzeltme": 1.1115
+   },
+   "Seben": {
+    "enlem": 40.4113,
+    "boylam": 31.5736,
+    "hucre": 1006989,
+    "duzeltme": 1.508
+   },
+   "Yeniçağa": {
+    "enlem": 40.7711,
+    "boylam": 32.0337,
+    "hucre": 992851,
+    "duzeltme": 1.43
+   }
+  }
+ },
+ "Burdur": {
+  "slug": "burdur",
+  "merkez": {
+   "enlem": 37.7203,
+   "boylam": 30.2908,
+   "hucre": 1117724,
+   "duzeltme": 1.3195,
+   "era5": {
+    "i": 511,
+    "j": 841,
+    "duzeltme": 1.235
+   }
+  },
+  "ilceler": {
+   "Ağlasun": {
+    "enlem": 37.6494,
+    "boylam": 30.5342,
+    "hucre": 1120718,
+    "duzeltme": 1.599
+   },
+   "Altınyayla": {
+    "enlem": 36.9972,
+    "boylam": 29.5458,
+    "hucre": 1147821,
+    "duzeltme": 0.884
+   },
+   "Bucak": {
+    "enlem": 37.4592,
+    "boylam": 30.595,
+    "hucre": 1129720,
+    "duzeltme": 0.7215
+   },
+   "Burdur Merkez": {
+    "enlem": 37.7203,
+    "boylam": 30.2908,
+    "hucre": 1117724,
+    "duzeltme": 1.3195
+   },
+   "Çavdır": {
+    "enlem": 37.155,
+    "boylam": 29.6939,
+    "hucre": 1141769,
+    "duzeltme": 0.2925
+   },
+   "Çeltikçi": {
+    "enlem": 37.5295,
+    "boylam": 30.4803,
+    "hucre": 1126715,
+    "duzeltme": 0.9035
+   },
+   "Gölhisar": {
+    "enlem": 37.1459,
+    "boylam": 29.5088,
+    "hucre": 1141768,
+    "duzeltme": 1.274
+   },
+   "Karamanlı": {
+    "enlem": 37.373,
+    "boylam": 29.8231,
+    "hucre": 1132722,
+    "duzeltme": 0.13
+   },
+   "Kemer": {
+    "enlem": 37.3522,
+    "boylam": 30.0631,
+    "hucre": 1132723,
+    "duzeltme": 0.2145
+   },
+   "Tefenni": {
+    "enlem": 37.3097,
+    "boylam": 29.7754,
+    "hucre": 1135734,
+    "duzeltme": 1.196
+   },
+   "Yeşilova": {
+    "enlem": 37.5081,
+    "boylam": 29.7547,
+    "hucre": 1126709,
+    "duzeltme": 0.2275
+   }
+  }
+ },
+ "Bursa": {
+  "slug": "bursa",
+  "merkez": {
+   "enlem": 40.1956,
+   "boylam": 29.0601,
+   "hucre": 1012654,
+   "duzeltme": 0.4745,
+   "era5": {
+    "i": 521,
+    "j": 836,
+    "duzeltme": 1.586
+   }
+  },
+  "ilceler": {
+   "Büyükorhan": {
+    "enlem": 39.771,
+    "boylam": 28.8861,
+    "hucre": 1032675,
+    "duzeltme": 0.5915
+   },
+   "Gemlik": {
+    "enlem": 40.4309,
+    "boylam": 29.1597,
+    "hucre": 1006970,
+    "duzeltme": 1.365
+   },
+   "Gürsu": {
+    "enlem": 40.2188,
+    "boylam": 29.1949,
+    "hucre": 1012655,
+    "duzeltme": 2.093
+   },
+   "Harmancık": {
+    "enlem": 39.6761,
+    "boylam": 29.1553,
+    "hucre": 1035553,
+    "duzeltme": 1.066
+   },
+   "İnegöl": {
+    "enlem": 40.0781,
+    "boylam": 29.5133,
+    "hucre": 1018358,
+    "duzeltme": 0.1235
+   },
+   "İznik": {
+    "enlem": 40.4286,
+    "boylam": 29.7211,
+    "hucre": 1004138,
+    "duzeltme": 1.339
+   },
+   "Karacabey": {
+    "enlem": 40.2132,
+    "boylam": 28.3612,
+    "hucre": 1015497,
+    "duzeltme": -0.247
+   },
+   "Keles": {
+    "enlem": 39.9136,
+    "boylam": 29.2294,
+    "hucre": 1026937,
+    "duzeltme": 0.1885
+   },
+   "Kestel": {
+    "enlem": 40.1983,
+    "boylam": 29.2124,
+    "hucre": 1012655,
+    "duzeltme": 2.0085
+   },
+   "Mudanya": {
+    "enlem": 40.3752,
+    "boylam": 28.8838,
+    "hucre": 1009808,
+    "duzeltme": 0.325
+   },
+   "Mustafakemalpaşa": {
+    "enlem": 40.0382,
+    "boylam": 28.4087,
+    "hucre": 1021206,
+    "duzeltme": 0.494
+   },
+   "Nilüfer": {
+    "enlem": 40.214,
+    "boylam": 28.9157,
+    "hucre": 1012653,
+    "duzeltme": 0.2795
+   },
+   "Orhaneli": {
+    "enlem": 39.9033,
+    "boylam": 28.9906,
+    "hucre": 1026935,
+    "duzeltme": 0.845
+   },
+   "Orhangazi": {
+    "enlem": 40.4892,
+    "boylam": 29.3089,
+    "hucre": 1001303,
+    "duzeltme": 1.0595
+   },
+   "Osmangazi": {
+    "enlem": 40.1967,
+    "boylam": 29.0593,
+    "hucre": 1012654,
+    "duzeltme": 0.533
+   },
+   "Yenişehir": {
+    "enlem": 40.2644,
+    "boylam": 29.6531,
+    "hucre": 1009814,
+    "duzeltme": 0.559
+   },
+   "Yıldırım": {
+    "enlem": 40.1885,
+    "boylam": 29.1097,
+    "hucre": 1012654,
+    "duzeltme": 0.4225
+   }
+  }
+ },
+ "Çanakkale": {
+  "slug": "canakkale",
+  "merkez": {
+   "enlem": 40.1555,
+   "boylam": 26.4127,
+   "hucre": 1015481,
+   "duzeltme": 0.0715,
+   "era5": {
+    "i": 521,
+    "j": 826,
+    "duzeltme": 0.9035
+   }
+  },
+  "ilceler": {
+   "Ayvacık": {
+    "enlem": 39.6011,
+    "boylam": 26.4047,
+    "hucre": 1038412,
+    "duzeltme": 0.156
+   },
+   "Bayramiç": {
+    "enlem": 39.8086,
+    "boylam": 26.6098,
+    "hucre": 1029784,
+    "duzeltme": 0.364
+   },
+   "Biga": {
+    "enlem": 40.2281,
+    "boylam": 27.2422,
+    "hucre": 1012639,
+    "duzeltme": 0.0455
+   },
+   "Bozcaada": {
+    "enlem": 39.835,
+    "boylam": 26.0697,
+    "hucre": 1032653,
+    "duzeltme": 0.3185
+   },
+   "Çan": {
+    "enlem": 40.0333,
+    "boylam": 27.0524,
+    "hucre": 1021195,
+    "duzeltme": 0.9165
+   },
+   "Çanakkale Merkez": {
+    "enlem": 40.1555,
+    "boylam": 26.4127,
+    "hucre": 1015481,
+    "duzeltme": 0.0715
+   },
+   "Eceabat": {
+    "enlem": 40.1842,
+    "boylam": 26.3574,
+    "hucre": 1015481,
+    "duzeltme": -0.013
+   },
+   "Ezine": {
+    "enlem": 39.7856,
+    "boylam": 26.3408,
+    "hucre": 1029782,
+    "duzeltme": 0.481
+   },
+   "Gelibolu": {
+    "enlem": 40.4084,
+    "boylam": 26.6717,
+    "hucre": 1004114,
+    "duzeltme": -0.013
+   },
+   "Gökçeada": {
+    "enlem": 40.2011,
+    "boylam": 25.909,
+    "hucre": 1015477,
+    "duzeltme": 0.3055
+   },
+   "Lapseki": {
+    "enlem": 40.3442,
+    "boylam": 26.6856,
+    "hucre": 1009791,
+    "duzeltme": 1.0335
+   },
+   "Yenice": {
+    "enlem": 39.9308,
+    "boylam": 27.2581,
+    "hucre": 1024057,
+    "duzeltme": 0.5655
+   }
+  }
+ },
+ "Çankırı": {
+  "slug": "cankiri",
+  "merkez": {
+   "enlem": 40.5999,
+   "boylam": 33.6153,
+   "hucre": 998508,
+   "duzeltme": 0.9035,
+   "era5": {
+    "i": 522,
+    "j": 854,
+    "duzeltme": 1.9175
+   }
+  },
+  "ilceler": {
+   "Atkaracalar": {
+    "enlem": 40.8159,
+    "boylam": 33.0756,
+    "hucre": 990043,
+    "duzeltme": 0.507
+   },
+   "Bayramören": {
+    "enlem": 40.9433,
+    "boylam": 33.203,
+    "hucre": 984423,
+    "duzeltme": 2.145
+   },
+   "Çankırı Merkez": {
+    "enlem": 40.5999,
+    "boylam": 33.6153,
+    "hucre": 998508,
+    "duzeltme": 0.9035
+   },
+   "Çerkeş": {
+    "enlem": 40.8116,
+    "boylam": 32.8936,
+    "hucre": 990041,
+    "duzeltme": 1.5015
+   },
+   "Eldivan": {
+    "enlem": 40.5297,
+    "boylam": 33.499,
+    "hucre": 1001336,
+    "duzeltme": 0.2145
+   },
+   "Ilgaz": {
+    "enlem": 40.9251,
+    "boylam": 33.6259,
+    "hucre": 984426,
+    "duzeltme": 2.5545
+   },
+   "Kızılırmak": {
+    "enlem": 40.3456,
+    "boylam": 33.9864,
+    "hucre": 1007008,
+    "duzeltme": 0.26
+   },
+   "Korgun": {
+    "enlem": 40.7348,
+    "boylam": 33.5184,
+    "hucre": 992863,
+    "duzeltme": 1.1635
+   },
+   "Kurşunlu": {
+    "enlem": 40.841,
+    "boylam": 33.2603,
+    "hucre": 987232,
+    "duzeltme": 0.884
+   },
+   "Orta": {
+    "enlem": 40.6242,
+    "boylam": 33.1093,
+    "hucre": 998504,
+    "duzeltme": 1.0985
+   },
+   "Şabanözü": {
+    "enlem": 40.4825,
+    "boylam": 33.2835,
+    "hucre": 1004166,
+    "duzeltme": 0.6435
+   },
+   "Yapraklı": {
+    "enlem": 40.7578,
+    "boylam": 33.7782,
+    "hucre": 992865,
+    "duzeltme": 0.3835
+   }
+  }
+ },
+ "Çorum": {
+  "slug": "corum",
+  "merkez": {
+   "enlem": 40.5489,
+   "boylam": 34.9533,
+   "hucre": 1001347,
+   "duzeltme": 0.6435,
+   "era5": {
+    "i": 522,
+    "j": 860,
+    "duzeltme": 1.4105
+   }
+  },
+  "ilceler": {
+   "Alaca": {
+    "enlem": 40.1683,
+    "boylam": 34.8425,
+    "hucre": 1015548,
+    "duzeltme": 0.7995
+   },
+   "Bayat": {
+    "enlem": 40.6458,
+    "boylam": 34.2614,
+    "hucre": 998513,
+    "duzeltme": 0.2145
+   },
+   "Boğazkale": {
+    "enlem": 40.0219,
+    "boylam": 34.6095,
+    "hucre": 1021255,
+    "duzeltme": 1.534
+   },
+   "Çorum Merkez": {
+    "enlem": 40.5489,
+    "boylam": 34.9533,
+    "hucre": 1001347,
+    "duzeltme": 0.6435
+   },
+   "Dodurga": {
+    "enlem": 40.8549,
+    "boylam": 34.807,
+    "hucre": 987244,
+    "duzeltme": 0.637
+   },
+   "İskilip": {
+    "enlem": 40.7353,
+    "boylam": 34.4739,
+    "hucre": 992870,
+    "duzeltme": 0.3315
+   },
+   "Kargı": {
+    "enlem": 41.1337,
+    "boylam": 34.4874,
+    "hucre": 978829,
+    "duzeltme": 2.0345
+   },
+   "Laçin": {
+    "enlem": 40.7749,
+    "boylam": 34.8807,
+    "hucre": 990057,
+    "duzeltme": 0.572
+   },
+   "Mecitözü": {
+    "enlem": 40.52,
+    "boylam": 35.2953,
+    "hucre": 1001350,
+    "duzeltme": 0.9685
+   },
+   "Oğuzlar": {
+    "enlem": 40.7535,
+    "boylam": 34.7028,
+    "hucre": 992872,
+    "duzeltme": 2.509
+   },
+   "Ortaköy": {
+    "enlem": 40.2735,
+    "boylam": 35.2518,
+    "hucre": 1012703,
+    "duzeltme": 0.637
+   },
+   "Osmancık": {
+    "enlem": 40.9782,
+    "boylam": 34.8047,
+    "hucre": 981631,
+    "duzeltme": 1.5405
+   },
+   "Sungurlu": {
+    "enlem": 40.1675,
+    "boylam": 34.3739,
+    "hucre": 1015544,
+    "duzeltme": 0.2275
+   },
+   "Uğurludağ": {
+    "enlem": 40.4463,
+    "boylam": 34.4526,
+    "hucre": 1004175,
+    "duzeltme": 0.169
+   }
+  }
+ },
+ "Denizli": {
+  "slug": "denizli",
+  "merkez": {
+   "enlem": 37.7742,
+   "boylam": 29.0875,
+   "hucre": 1114726,
+   "duzeltme": 0.819,
+   "era5": {
+    "i": 511,
+    "j": 836,
+    "duzeltme": 2.3335
+   }
+  },
+  "ilceler": {
+   "Acıpayam": {
+    "enlem": 37.4239,
+    "boylam": 29.3494,
+    "hucre": 1129709,
+    "duzeltme": 0.0195
+   },
+   "Babadağ": {
+    "enlem": 37.8076,
+    "boylam": 28.8566,
+    "hucre": 1111739,
+    "duzeltme": -0.507
+   },
+   "Baklan": {
+    "enlem": 37.9769,
+    "boylam": 29.6086,
+    "hucre": 1108765,
+    "duzeltme": 0.3445
+   },
+   "Bekilli": {
+    "enlem": 38.2311,
+    "boylam": 29.4197,
+    "hucre": 1096882,
+    "duzeltme": -0.299
+   },
+   "Beyağaç": {
+    "enlem": 37.2353,
+    "boylam": 28.8961,
+    "hucre": 1135725,
+    "duzeltme": 0.221
+   },
+   "Bozkurt": {
+    "enlem": 37.8242,
+    "boylam": 29.6097,
+    "hucre": 1114730,
+    "duzeltme": 0.689
+   },
+   "Buldan": {
+    "enlem": 38.045,
+    "boylam": 28.8306,
+    "hucre": 1102810,
+    "duzeltme": 0.1365
+   },
+   "Çal": {
+    "enlem": 38.0836,
+    "boylam": 29.3989,
+    "hucre": 1102815,
+    "duzeltme": 0.364
+   },
+   "Çameli": {
+    "enlem": 37.0761,
+    "boylam": 29.3447,
+    "hucre": 1144791,
+    "duzeltme": 0.078
+   },
+   "Çardak": {
+    "enlem": 37.8269,
+    "boylam": 29.6683,
+    "hucre": 1111746,
+    "duzeltme": 0.7605
+   },
+   "Çivril": {
+    "enlem": 38.3014,
+    "boylam": 29.7386,
+    "hucre": 1090968,
+    "duzeltme": 0.611
+   },
+   "Güney": {
+    "enlem": 38.1544,
+    "boylam": 29.0678,
+    "hucre": 1099844,
+    "duzeltme": 0.052
+   },
+   "Honaz": {
+    "enlem": 37.7573,
+    "boylam": 29.27,
+    "hucre": 1114727,
+    "duzeltme": 0.3185
+   },
+   "Kale": {
+    "enlem": 37.4392,
+    "boylam": 28.8453,
+    "hucre": 1129705,
+    "duzeltme": -0.65
+   },
+   "Merkezefendi": {
+    "enlem": 37.8054,
+    "boylam": 29.0424,
+    "hucre": 1111741,
+    "duzeltme": -1.0855
+   },
+   "Pamukkale": {
+    "enlem": 37.7912,
+    "boylam": 29.1014,
+    "hucre": 1111741,
+    "duzeltme": -0.312
+   },
+   "Sarayköy": {
+    "enlem": 37.9245,
+    "boylam": 28.9252,
+    "hucre": 1108760,
+    "duzeltme": -0.182
+   },
+   "Serinhisar": {
+    "enlem": 37.581,
+    "boylam": 29.2664,
+    "hucre": 1123704,
+    "duzeltme": 2.5155
+   },
+   "Tavas": {
+    "enlem": 37.5735,
+    "boylam": 29.0706,
+    "hucre": 1123702,
+    "duzeltme": 0.78
+   }
+  }
+ },
+ "Diyarbakır": {
+  "slug": "diyarbakir",
+  "merkez": {
+   "enlem": 37.9136,
+   "boylam": 40.2172,
+   "hucre": 1108853,
+   "duzeltme": 0.052,
+   "era5": {
+    "i": 512,
+    "j": 881,
+    "duzeltme": 0.5005
+   }
+  },
+  "ilceler": {
+   "Bağlar": {
+    "enlem": 37.9138,
+    "boylam": 40.2058,
+    "hucre": 1108853,
+    "duzeltme": 0.0065
+   },
+   "Bismil": {
+    "enlem": 37.8451,
+    "boylam": 40.6593,
+    "hucre": 1111837,
+    "duzeltme": 0.403
+   },
+   "Çermik": {
+    "enlem": 38.1354,
+    "boylam": 39.445,
+    "hucre": 1099929,
+    "duzeltme": 0.9295
+   },
+   "Çınar": {
+    "enlem": 37.7223,
+    "boylam": 40.407,
+    "hucre": 1117808,
+    "duzeltme": 0.442
+   },
+   "Çüngüş": {
+    "enlem": 38.208,
+    "boylam": 39.2855,
+    "hucre": 1099928,
+    "duzeltme": -0.6045
+   },
+   "Dicle": {
+    "enlem": 38.3657,
+    "boylam": 40.0645,
+    "hucre": 1091053,
+    "duzeltme": -0.481
+   },
+   "Eğil": {
+    "enlem": 38.2575,
+    "boylam": 40.0744,
+    "hucre": 1096970,
+    "duzeltme": -0.117
+   },
+   "Ergani": {
+    "enlem": 38.269,
+    "boylam": 39.7545,
+    "hucre": 1094007,
+    "duzeltme": 0.0195
+   },
+   "Hani": {
+    "enlem": 38.4074,
+    "boylam": 40.3858,
+    "hucre": 1088103,
+    "duzeltme": -0.104
+   },
+   "Hazro": {
+    "enlem": 38.249,
+    "boylam": 40.7713,
+    "hucre": 1094015,
+    "duzeltme": 0.1625
+   },
+   "Kayapınar": {
+    "enlem": 37.9373,
+    "boylam": 40.1776,
+    "hucre": 1108853,
+    "duzeltme": -0.2795
+   },
+   "Kocaköy": {
+    "enlem": 38.2889,
+    "boylam": 40.4979,
+    "hucre": 1094013,
+    "duzeltme": -0.2925
+   },
+   "Kulp": {
+    "enlem": 38.4975,
+    "boylam": 41.0067,
+    "hucre": 1085160,
+    "duzeltme": -0.091
+   },
+   "Lice": {
+    "enlem": 38.4582,
+    "boylam": 40.6389,
+    "hucre": 1088105,
+    "duzeltme": 0.286
+   },
+   "Silvan": {
+    "enlem": 38.1371,
+    "boylam": 41.0082,
+    "hucre": 1099942,
+    "duzeltme": 0.2015
+   },
+   "Sur": {
+    "enlem": 37.9111,
+    "boylam": 40.2366,
+    "kaynak": "OSM",
+    "hucre": 1108853,
+    "duzeltme": 0.104
+   },
+   "Yenişehir": {
+    "enlem": 37.9136,
+    "boylam": 40.2172,
+    "hucre": 1108853,
+    "duzeltme": 0.052
+   }
+  }
+ },
+ "Düzce": {
+  "slug": "duzce",
+  "merkez": {
+   "enlem": 40.8389,
+   "boylam": 31.1639,
+   "hucre": 987215,
+   "duzeltme": 0.0065,
+   "era5": {
+    "i": 523,
+    "j": 845,
+    "duzeltme": 4.524
+   }
+  },
+  "ilceler": {
+   "Akçakoca": {
+    "enlem": 41.0894,
+    "boylam": 31.1236,
+    "hucre": 978802,
+    "duzeltme": 1.339
+   },
+   "Çilimli": {
+    "enlem": 40.8936,
+    "boylam": 31.0492,
+    "hucre": 984406,
+    "duzeltme": 0.5915
+   },
+   "Cumayeri": {
+    "enlem": 40.8739,
+    "boylam": 30.9509,
+    "hucre": 987214,
+    "duzeltme": 1.0595
+   },
+   "Düzce Merkez": {
+    "enlem": 40.8389,
+    "boylam": 31.1639,
+    "hucre": 987215,
+    "duzeltme": 0.0065
+   },
+   "Gölyaka": {
+    "enlem": 40.7769,
+    "boylam": 30.9959,
+    "hucre": 990027,
+    "duzeltme": 1.2675
+   },
+   "Gümüşova": {
+    "enlem": 40.8469,
+    "boylam": 30.9411,
+    "hucre": 987214,
+    "duzeltme": 0.832
+   },
+   "Kaynaşlı": {
+    "enlem": 40.7692,
+    "boylam": 31.3221,
+    "hucre": 990029,
+    "duzeltme": 1.8135
+   },
+   "Yığılca": {
+    "enlem": 40.9598,
+    "boylam": 31.4435,
+    "hucre": 981605,
+    "duzeltme": 1.69
+   }
+  }
+ },
+ "Edirne": {
+  "slug": "edirne",
+  "merkez": {
+   "enlem": 41.6772,
+   "boylam": 26.556,
+   "hucre": 956508,
+   "duzeltme": -0.052,
+   "era5": {
+    "i": 527,
+    "j": 826,
+    "duzeltme": 0.39
+   }
+  },
+  "ilceler": {
+   "Edirne Merkez": {
+    "enlem": 41.6772,
+    "boylam": 26.556,
+    "hucre": 956508,
+    "duzeltme": -0.052
+   },
+   "Enez": {
+    "enlem": 40.7247,
+    "boylam": 26.0825,
+    "hucre": 989988,
+    "duzeltme": -0.0845
+   },
+   "Havsa": {
+    "enlem": 41.549,
+    "boylam": 26.8221,
+    "hucre": 962051,
+    "duzeltme": 0.078
+   },
+   "İpsala": {
+    "enlem": 40.9211,
+    "boylam": 26.3827,
+    "hucre": 984370,
+    "duzeltme": 0.117
+   },
+   "Keşan": {
+    "enlem": 40.8552,
+    "boylam": 26.6327,
+    "hucre": 987180,
+    "duzeltme": -0.0845
+   },
+   "Lalapaşa": {
+    "enlem": 41.8395,
+    "boylam": 26.7356,
+    "hucre": 950985,
+    "duzeltme": 0.0065
+   },
+   "Meriç": {
+    "enlem": 41.1918,
+    "boylam": 26.421,
+    "hucre": 973177,
+    "duzeltme": 0.1495
+   },
+   "Süloğlu": {
+    "enlem": 41.769,
+    "boylam": 26.91,
+    "hucre": 950986,
+    "duzeltme": 0.3055
+   },
+   "Uzunköprü": {
+    "enlem": 41.2691,
+    "boylam": 26.686,
+    "hucre": 973179,
+    "duzeltme": 0.1755
+   }
+  }
+ },
+ "Elazığ": {
+  "slug": "elazig",
+  "merkez": {
+   "enlem": 38.6743,
+   "boylam": 39.2232,
+   "hucre": 1076324,
+   "duzeltme": -0.273,
+   "era5": {
+    "i": 515,
+    "j": 877,
+    "duzeltme": 0.5395
+   }
+  },
+  "ilceler": {
+   "Ağın": {
+    "enlem": 38.9438,
+    "boylam": 38.715,
+    "hucre": 1064614,
+    "duzeltme": 0.208
+   },
+   "Alacakaya": {
+    "enlem": 38.462,
+    "boylam": 39.8623,
+    "hucre": 1085151,
+    "duzeltme": -0.0845
+   },
+   "Arıcak": {
+    "enlem": 38.5634,
+    "boylam": 40.1248,
+    "hucre": 1085153,
+    "duzeltme": 0.026
+   },
+   "Baskil": {
+    "enlem": 38.5687,
+    "boylam": 38.8163,
+    "hucre": 1085142,
+    "duzeltme": 0.4095
+   },
+   "Elazığ Merkez": {
+    "enlem": 38.6743,
+    "boylam": 39.2232,
+    "hucre": 1076324,
+    "duzeltme": -0.273
+   },
+   "Karakoçan": {
+    "enlem": 38.9518,
+    "boylam": 40.0271,
+    "hucre": 1067545,
+    "duzeltme": 0.3445
+   },
+   "Keban": {
+    "enlem": 38.7938,
+    "boylam": 38.7352,
+    "hucre": 1070459,
+    "duzeltme": 1.391
+   },
+   "Kovancılar": {
+    "enlem": 38.7188,
+    "boylam": 39.8627,
+    "hucre": 1076329,
+    "duzeltme": 0.6955
+   },
+   "Maden": {
+    "enlem": 38.3867,
+    "boylam": 39.6641,
+    "hucre": 1091050,
+    "duzeltme": 0.0455
+   },
+   "Palu": {
+    "enlem": 38.6913,
+    "boylam": 39.9198,
+    "hucre": 1076329,
+    "duzeltme": 1.2025
+   },
+   "Sivrice": {
+    "enlem": 38.4422,
+    "boylam": 39.3094,
+    "hucre": 1085146,
+    "duzeltme": 0.26
+   }
+  }
+ },
+ "Erzincan": {
+  "slug": "erzincan",
+  "merkez": {
+   "enlem": 39.7392,
+   "boylam": 39.4901,
+   "hucre": 1035636,
+   "duzeltme": 0.702,
+   "era5": {
+    "i": 519,
+    "j": 878,
+    "duzeltme": 4.6605
+   }
+  },
+  "ilceler": {
+   "Çayırlı": {
+    "enlem": 39.8077,
+    "boylam": 40.028,
+    "hucre": 1029892,
+    "duzeltme": -0.104
+   },
+   "Erzincan Merkez": {
+    "enlem": 39.7392,
+    "boylam": 39.4901,
+    "hucre": 1035636,
+    "duzeltme": 0.702
+   },
+   "İliç": {
+    "enlem": 39.4565,
+    "boylam": 38.5647,
+    "hucre": 1044282,
+    "duzeltme": 1.0855
+   },
+   "Kemah": {
+    "enlem": 39.5961,
+    "boylam": 39.0233,
+    "hucre": 1038512,
+    "duzeltme": 2.0475
+   },
+   "Kemaliye": {
+    "enlem": 39.2629,
+    "boylam": 38.4967,
+    "hucre": 1055875,
+    "duzeltme": 3.653
+   },
+   "Otlukbeli": {
+    "enlem": 39.97,
+    "boylam": 40.0187,
+    "hucre": 1024158,
+    "duzeltme": 0.0325
+   },
+   "Refahiye": {
+    "enlem": 39.8931,
+    "boylam": 38.7661,
+    "hucre": 1027013,
+    "duzeltme": 1.443
+   },
+   "Tercan": {
+    "enlem": 39.7771,
+    "boylam": 40.3778,
+    "hucre": 1032766,
+    "duzeltme": 0.338
+   },
+   "Üzümlü": {
+    "enlem": 39.7095,
+    "boylam": 39.7002,
+    "hucre": 1035637,
+    "duzeltme": -0.1625
+   }
+  }
+ },
+ "Erzurum": {
+  "slug": "erzurum",
+  "merkez": {
+   "enlem": 39.9086,
+   "boylam": 41.2769,
+   "hucre": 1027033,
+   "duzeltme": 1.17,
+   "era5": {
+    "i": 520,
+    "j": 885,
+    "duzeltme": 1.872
+   }
+  },
+  "ilceler": {
+   "Aşkale": {
+    "enlem": 39.9208,
+    "boylam": 40.695,
+    "hucre": 1027028,
+    "duzeltme": 1.5015
+   },
+   "Aziziye": {
+    "enlem": 39.9465,
+    "boylam": 41.0952,
+    "hucre": 1024167,
+    "duzeltme": -0.0585
+   },
+   "Çat": {
+    "enlem": 39.614,
+    "boylam": 40.9782,
+    "hucre": 1038528,
+    "duzeltme": 1.2025
+   },
+   "Hınıs": {
+    "enlem": 39.3577,
+    "boylam": 41.6925,
+    "hucre": 1050096,
+    "duzeltme": 0.3315
+   },
+   "Horasan": {
+    "enlem": 40.0388,
+    "boylam": 42.1637,
+    "hucre": 1021315,
+    "duzeltme": -0.4485
+   },
+   "İspir": {
+    "enlem": 40.4798,
+    "boylam": 40.9937,
+    "hucre": 1004227,
+    "duzeltme": 5.0245
+   },
+   "Karaçoban": {
+    "enlem": 39.3436,
+    "boylam": 42.0992,
+    "hucre": 1050099,
+    "duzeltme": 0.7605
+   },
+   "Karayazı": {
+    "enlem": 39.696,
+    "boylam": 42.1428,
+    "hucre": 1035657,
+    "duzeltme": 0.143
+   },
+   "Köprüköy": {
+    "enlem": 39.966,
+    "boylam": 41.8684,
+    "hucre": 1024173,
+    "duzeltme": 0.6565
+   },
+   "Narman": {
+    "enlem": 40.3445,
+    "boylam": 41.8609,
+    "hucre": 1009911,
+    "duzeltme": 1.5015
+   },
+   "Oltu": {
+    "enlem": 40.5395,
+    "boylam": 41.9872,
+    "hucre": 998574,
+    "duzeltme": 2.912
+   },
+   "Olur": {
+    "enlem": 40.8216,
+    "boylam": 42.1305,
+    "hucre": 990114,
+    "duzeltme": 0.5525
+   },
+   "Palandöken": {
+    "enlem": 39.889,
+    "boylam": 41.2805,
+    "hucre": 1027033,
+    "duzeltme": 0.6175
+   },
+   "Pasinler": {
+    "enlem": 39.9798,
+    "boylam": 41.67,
+    "hucre": 1024172,
+    "duzeltme": 0.468
+   },
+   "Pazaryolu": {
+    "enlem": 40.4114,
+    "boylam": 40.7678,
+    "hucre": 1004225,
+    "duzeltme": 2.106
+   },
+   "Şenkaya": {
+    "enlem": 40.5565,
+    "boylam": 42.3427,
+    "hucre": 1001405,
+    "duzeltme": 1.508
+   },
+   "Tekman": {
+    "enlem": 39.6411,
+    "boylam": 41.5054,
+    "hucre": 1038532,
+    "duzeltme": 0.221
+   },
+   "Tortum": {
+    "enlem": 40.2889,
+    "boylam": 41.541,
+    "hucre": 1009908,
+    "duzeltme": 0.4875
+   },
+   "Uzundere": {
+    "enlem": 40.5322,
+    "boylam": 41.5383,
+    "hucre": 1001399,
+    "duzeltme": 4.667
+   },
+   "Yakutiye": {
+    "enlem": 39.9086,
+    "boylam": 41.2769,
+    "hucre": 1027033,
+    "duzeltme": 1.17
+   }
+  }
+ },
+ "Eskişehir": {
+  "slug": "eskisehir",
+  "merkez": {
+   "enlem": 39.7767,
+   "boylam": 30.5206,
+   "hucre": 1032688,
+   "duzeltme": 0.481,
+   "era5": {
+    "i": 519,
+    "j": 842,
+    "duzeltme": 0.767
+   }
+  },
+  "ilceler": {
+   "Alpu": {
+    "enlem": 39.769,
+    "boylam": 30.9606,
+    "hucre": 1032691,
+    "duzeltme": 0.1105
+   },
+   "Beylikova": {
+    "enlem": 39.6869,
+    "boylam": 31.2056,
+    "hucre": 1035570,
+    "duzeltme": 0.4095
+   },
+   "Çifteler": {
+    "enlem": 39.3831,
+    "boylam": 31.0392,
+    "hucre": 1047114,
+    "duzeltme": -0.416
+   },
+   "Günyüzü": {
+    "enlem": 39.3835,
+    "boylam": 31.81,
+    "hucre": 1047120,
+    "duzeltme": 0.429
+   },
+   "Han": {
+    "enlem": 39.1592,
+    "boylam": 30.8614,
+    "hucre": 1055813,
+    "duzeltme": 0.585
+   },
+   "İnönü": {
+    "enlem": 39.8153,
+    "boylam": 30.1455,
+    "hucre": 1032685,
+    "duzeltme": 0.6435
+   },
+   "Mahmudiye": {
+    "enlem": 39.4978,
+    "boylam": 30.9872,
+    "hucre": 1044221,
+    "duzeltme": -0.13
+   },
+   "Mihalgazi": {
+    "enlem": 40.0262,
+    "boylam": 30.5771,
+    "hucre": 1021223,
+    "duzeltme": 3.8285
+   },
+   "Mihalıççık": {
+    "enlem": 39.8659,
+    "boylam": 31.4957,
+    "hucre": 1026955,
+    "duzeltme": -0.8905
+   },
+   "Odunpazarı": {
+    "enlem": 39.7682,
+    "boylam": 30.5354,
+    "hucre": 1032688,
+    "duzeltme": 0.4745
+   },
+   "Sarıcakaya": {
+    "enlem": 40.0369,
+    "boylam": 30.6268,
+    "hucre": 1021223,
+    "duzeltme": 3.718
+   },
+   "Seyitgazi": {
+    "enlem": 39.4447,
+    "boylam": 30.6947,
+    "hucre": 1047111,
+    "duzeltme": 0.546
+   },
+   "Sivrihisar": {
+    "enlem": 39.4504,
+    "boylam": 31.5341,
+    "hucre": 1044225,
+    "duzeltme": 0.325
+   },
+   "Tepebaşı": {
+    "enlem": 39.8109,
+    "boylam": 30.5255,
+    "hucre": 1032688,
+    "duzeltme": 0.5525
+   }
+  }
+ },
+ "Gaziantep": {
+  "slug": "gaziantep",
+  "merkez": {
+   "enlem": 37.0594,
+   "boylam": 37.3825,
+   "hucre": 1147887,
+   "duzeltme": -0.0325,
+   "era5": {
+    "i": 508,
+    "j": 870,
+    "duzeltme": -0.715
+   }
+  },
+  "ilceler": {
+   "Araban": {
+    "enlem": 37.4267,
+    "boylam": 37.689,
+    "hucre": 1129779,
+    "duzeltme": 0.5655
+   },
+   "İslahiye": {
+    "enlem": 37.025,
+    "boylam": 36.6306,
+    "hucre": 1147881,
+    "duzeltme": -0.039
+   },
+   "Karkamış": {
+    "enlem": 36.8345,
+    "boylam": 37.9983,
+    "hucre": 1153961,
+    "duzeltme": 0.2015
+   },
+   "Nizip": {
+    "enlem": 37.0097,
+    "boylam": 37.7942,
+    "hucre": 1147890,
+    "duzeltme": 0.4225
+   },
+   "Nurdağı": {
+    "enlem": 37.1682,
+    "boylam": 36.7362,
+    "hucre": 1141829,
+    "duzeltme": 0.6435
+   },
+   "Oğuzeli": {
+    "enlem": 36.9657,
+    "boylam": 37.5134,
+    "hucre": 1147888,
+    "duzeltme": 0.572
+   },
+   "Şahinbey": {
+    "enlem": 37.0484,
+    "boylam": 37.3437,
+    "hucre": 1144858,
+    "duzeltme": 0.4485
+   },
+   "Şehitkamil": {
+    "enlem": 37.0796,
+    "boylam": 37.38,
+    "hucre": 1144858,
+    "duzeltme": 0.5785
+   },
+   "Yavuzeli": {
+    "enlem": 37.3177,
+    "boylam": 37.5682,
+    "hucre": 1135799,
+    "duzeltme": 0.8515
+   }
+  }
+ },
+ "Giresun": {
+  "slug": "giresun",
+  "merkez": {
+   "enlem": 40.917,
+   "boylam": 38.3874,
+   "hucre": 987272,
+   "duzeltme": 1.716,
+   "era5": {
+    "i": 524,
+    "j": 874,
+    "duzeltme": -0.2275
+   }
+  },
+  "ilceler": {
+   "Alucra": {
+    "enlem": 40.3202,
+    "boylam": 38.7641,
+    "hucre": 1009886,
+    "duzeltme": 1.2155
+   },
+   "Bulancak": {
+    "enlem": 40.938,
+    "boylam": 38.2315,
+    "hucre": 984462,
+    "duzeltme": 0.6695
+   },
+   "Çamoluk": {
+    "enlem": 40.1273,
+    "boylam": 38.7301,
+    "hucre": 1018431,
+    "duzeltme": 2.535
+   },
+   "Çanakçı": {
+    "enlem": 40.9114,
+    "boylam": 38.9881,
+    "hucre": 984468,
+    "duzeltme": -0.299
+   },
+   "Dereli": {
+    "enlem": 40.7389,
+    "boylam": 38.4434,
+    "hucre": 990085,
+    "duzeltme": 0.3575
+   },
+   "Doğankent": {
+    "enlem": 40.8075,
+    "boylam": 38.9172,
+    "hucre": 987276,
+    "duzeltme": 2.5155
+   },
+   "Espiye": {
+    "enlem": 40.947,
+    "boylam": 38.703,
+    "hucre": 984466,
+    "duzeltme": 0.858
+   },
+   "Eynesil": {
+    "enlem": 41.0644,
+    "boylam": 39.1427,
+    "hucre": 981665,
+    "duzeltme": 2.0215
+   },
+   "Giresun Merkez": {
+    "enlem": 40.917,
+    "boylam": 38.3874,
+    "hucre": 987272,
+    "duzeltme": 1.716
+   },
+   "Görele": {
+    "enlem": 41.0308,
+    "boylam": 39.0031,
+    "hucre": 981664,
+    "duzeltme": 1.378
+   },
+   "Güce": {
+    "enlem": 40.8932,
+    "boylam": 38.7982,
+    "hucre": 987275,
+    "duzeltme": 0.9685
+   },
+   "Keşap": {
+    "enlem": 40.9103,
+    "boylam": 38.5013,
+    "hucre": 987273,
+    "duzeltme": 1.04
+   },
+   "Piraziz": {
+    "enlem": 40.9518,
+    "boylam": 38.124,
+    "hucre": 984461,
+    "duzeltme": 1.183
+   },
+   "Şebinkarahisar": {
+    "enlem": 40.2883,
+    "boylam": 38.4236,
+    "hucre": 1009883,
+    "duzeltme": 0.3445
+   },
+   "Tirebolu": {
+    "enlem": 41.0069,
+    "boylam": 38.8139,
+    "hucre": 981663,
+    "duzeltme": 0.8645
+   },
+   "Yağlıdere": {
+    "enlem": 40.8567,
+    "boylam": 38.6204,
+    "hucre": 987274,
+    "duzeltme": 0.2795
+   }
+  }
+ },
+ "Gümüşhane": {
+  "slug": "gumushane",
+  "merkez": {
+   "enlem": 40.46,
+   "boylam": 39.4718,
+   "hucre": 1004215,
+   "duzeltme": 2.821,
+   "era5": {
+    "i": 522,
+    "j": 878,
+    "duzeltme": 4.9595
+   }
+  },
+  "ilceler": {
+   "Gümüşhane Merkez": {
+    "enlem": 40.46,
+    "boylam": 39.4718,
+    "hucre": 1004215,
+    "duzeltme": 2.821
+   },
+   "Kelkit": {
+    "enlem": 40.1268,
+    "boylam": 39.4342,
+    "hucre": 1018437,
+    "duzeltme": 1.2285
+   },
+   "Köse": {
+    "enlem": 40.2069,
+    "boylam": 39.6463,
+    "hucre": 1015586,
+    "duzeltme": 1.0725
+   },
+   "Kürtün": {
+    "enlem": 40.6952,
+    "boylam": 39.0947,
+    "hucre": 992906,
+    "duzeltme": 4.771
+   },
+   "Şiran": {
+    "enlem": 40.1906,
+    "boylam": 39.1175,
+    "hucre": 1015582,
+    "duzeltme": -0.013
+   },
+   "Torul": {
+    "enlem": 40.5507,
+    "boylam": 39.2834,
+    "hucre": 1001381,
+    "duzeltme": 1.5665
+   }
+  }
+ },
+ "Hakkâri": {
+  "slug": "hakkari",
+  "merkez": {
+   "enlem": 37.5744,
+   "boylam": 43.7408,
+   "hucre": 1123824,
+   "duzeltme": 2.2555,
+   "era5": {
+    "i": 510,
+    "j": 895,
+    "duzeltme": 3.0615
+   }
+  },
+  "ilceler": {
+   "Çukurca": {
+    "enlem": 37.2481,
+    "boylam": 43.6136,
+    "hucre": 1138866,
+    "duzeltme": 0.6305
+   },
+   "Derecik": {
+    "enlem": 37.0836,
+    "boylam": 44.3095,
+    "hucre": 1144917,
+    "duzeltme": 2.0345
+   },
+   "Hakkâri Merkez": {
+    "enlem": 37.5744,
+    "boylam": 43.7408,
+    "hucre": 1123824,
+    "duzeltme": 2.2555
+   },
+   "Şemdinli": {
+    "enlem": 37.3051,
+    "boylam": 44.5742,
+    "hucre": 1135857,
+    "duzeltme": 2.1255
+   },
+   "Yüksekova": {
+    "enlem": 37.5736,
+    "boylam": 44.2872,
+    "hucre": 1123829,
+    "duzeltme": 0.455
+   }
+  }
+ },
+ "Hatay": {
+  "slug": "hatay",
+  "merkez": {
+   "enlem": 36.2066,
+   "boylam": 36.1572,
+   "hucre": 1181453,
+   "duzeltme": 1.1765,
+   "era5": {
+    "i": 505,
+    "j": 865,
+    "duzeltme": 1.3975
+   }
+  },
+  "ilceler": {
+   "Altınözü": {
+    "enlem": 36.1155,
+    "boylam": 36.2483,
+    "hucre": 1187611,
+    "duzeltme": 0.507
+   },
+   "Antakya": {
+    "enlem": 36.2066,
+    "boylam": 36.1572,
+    "hucre": 1181453,
+    "duzeltme": 1.1765
+   },
+   "Arsuz": {
+    "enlem": 36.413,
+    "boylam": 35.8903,
+    "hucre": 1172246,
+    "duzeltme": 1.8915
+   },
+   "Belen": {
+    "enlem": 36.4887,
+    "boylam": 36.1949,
+    "hucre": 1172248,
+    "duzeltme": 0.455
+   },
+   "Defne": {
+    "enlem": 36.1369,
+    "boylam": 36.1329,
+    "hucre": 1184529,
+    "duzeltme": 0.299
+   },
+   "Dörtyol": {
+    "enlem": 36.8392,
+    "boylam": 36.2302,
+    "hucre": 1150909,
+    "duzeltme": -0.1625
+   },
+   "Erzin": {
+    "enlem": 36.9535,
+    "boylam": 36.1984,
+    "hucre": 1150909,
+    "duzeltme": -0.7865
+   },
+   "Hassa": {
+    "enlem": 36.7994,
+    "boylam": 36.5178,
+    "hucre": 1156989,
+    "duzeltme": 0.91
+   },
+   "İskenderun": {
+    "enlem": 36.5872,
+    "boylam": 36.1735,
+    "hucre": 1166131,
+    "duzeltme": 2.4505
+   },
+   "Kırıkhan": {
+    "enlem": 36.4994,
+    "boylam": 36.3576,
+    "hucre": 1169189,
+    "duzeltme": 1.599
+   },
+   "Kumlu": {
+    "enlem": 36.3635,
+    "boylam": 36.455,
+    "hucre": 1175315,
+    "duzeltme": -0.4095
+   },
+   "Payas": {
+    "enlem": 36.756,
+    "boylam": 36.2143,
+    "hucre": 1163079,
+    "duzeltme": 3.094
+   },
+   "Reyhanlı": {
+    "enlem": 36.2679,
+    "boylam": 36.5675,
+    "hucre": 1178384,
+    "duzeltme": 0.338
+   },
+   "Samandağ": {
+    "enlem": 36.0801,
+    "boylam": 35.976,
+    "hucre": 1187608,
+    "duzeltme": 0.793
+   },
+   "Yayladağı": {
+    "enlem": 35.9025,
+    "boylam": 36.0627,
+    "hucre": 1196874,
+    "duzeltme": 1.3065
+   }
+  }
+ },
+ "Iğdır": {
+  "slug": "igdir",
+  "merkez": {
+   "enlem": 39.9237,
+   "boylam": 44.045,
+   "hucre": 1027055,
+   "duzeltme": 0.624,
+   "era5": {
+    "i": 520,
+    "j": 896,
+    "duzeltme": 1.9175
+   }
+  },
+  "ilceler": {
+   "Aralık": {
+    "enlem": 39.8728,
+    "boylam": 44.5192,
+    "hucre": 1027059,
+    "duzeltme": -0.598
+   },
+   "Iğdır Merkez": {
+    "enlem": 39.9237,
+    "boylam": 44.045,
+    "hucre": 1027055,
+    "duzeltme": 0.624
+   },
+   "Karakoyunlu": {
+    "enlem": 39.9706,
+    "boylam": 44.1768,
+    "hucre": 1021331,
+    "duzeltme": -0.0585
+   },
+   "Tuzluca": {
+    "enlem": 40.0387,
+    "boylam": 43.6521,
+    "hucre": 1021327,
+    "duzeltme": 0.7215
+   }
+  }
+ },
+ "Isparta": {
+  "slug": "isparta",
+  "merkez": {
+   "enlem": 37.7644,
+   "boylam": 30.5522,
+   "hucre": 1114737,
+   "duzeltme": 0.3705,
+   "era5": {
+    "i": 511,
+    "j": 842,
+    "duzeltme": 0.78
+   }
+  },
+  "ilceler": {
+   "Aksu": {
+    "enlem": 37.7989,
+    "boylam": 31.0711,
+    "hucre": 1114742,
+    "duzeltme": 1.8525
+   },
+   "Atabey": {
+    "enlem": 37.9508,
+    "boylam": 30.6386,
+    "hucre": 1108774,
+    "duzeltme": 1.183
+   },
+   "Eğirdir": {
+    "enlem": 37.8746,
+    "boylam": 30.8504,
+    "hucre": 1111756,
+    "duzeltme": 1.2545
+   },
+   "Gelendost": {
+    "enlem": 38.1208,
+    "boylam": 31.0153,
+    "hucre": 1096895,
+    "duzeltme": 0.221
+   },
+   "Gönen": {
+    "enlem": 37.9564,
+    "boylam": 30.5114,
+    "hucre": 1108772,
+    "duzeltme": -0.0455
+   },
+   "Isparta Merkez": {
+    "enlem": 37.7644,
+    "boylam": 30.5522,
+    "hucre": 1114737,
+    "duzeltme": 0.3705
+   },
+   "Keçiborlu": {
+    "enlem": 37.9425,
+    "boylam": 30.3022,
+    "hucre": 1108771,
+    "duzeltme": 0.8255
+   },
+   "Şarkikaraağaç": {
+    "enlem": 38.0794,
+    "boylam": 31.3664,
+    "hucre": 1102831,
+    "duzeltme": 0.1755
+   },
+   "Senirkent": {
+    "enlem": 38.1044,
+    "boylam": 30.5486,
+    "hucre": 1099856,
+    "duzeltme": 3.0225
+   },
+   "Sütçüler": {
+    "enlem": 37.4974,
+    "boylam": 30.9773,
+    "hucre": 1123718,
+    "duzeltme": 0.052
+   },
+   "Uluborlu": {
+    "enlem": 38.0782,
+    "boylam": 30.4502,
+    "hucre": 1102823,
+    "duzeltme": 2.0865
+   },
+   "Yalvaç": {
+    "enlem": 38.2956,
+    "boylam": 31.1778,
+    "hucre": 1093936,
+    "duzeltme": 0.1755
+   },
+   "Yenişarbademli": {
+    "enlem": 37.7078,
+    "boylam": 31.3864,
+    "hucre": 1117733,
+    "duzeltme": 1.469
+   }
+  }
+ },
+ "İstanbul": {
+  "slug": "istanbul",
+  "merkez": {
+   "enlem": 41.0138,
+   "boylam": 28.9497,
+   "hucre": 981585,
+   "duzeltme": 0.0455,
+   "era5": {
+    "i": 524,
+    "j": 836,
+    "duzeltme": 0.338
+   }
+  },
+  "ilceler": {
+   "Adalar": {
+    "enlem": 40.8742,
+    "boylam": 29.1293,
+    "kaynak": "OSM",
+    "hucre": 984391,
+    "duzeltme": 0.4615
+   },
+   "Arnavutköy": {
+    "enlem": 41.1835,
+    "boylam": 28.7402,
+    "hucre": 975987,
+    "duzeltme": -0.247
+   },
+   "Ataşehir": {
+    "enlem": 40.9833,
+    "boylam": 29.1167,
+    "hucre": 984391,
+    "duzeltme": -0.052
+   },
+   "Avcılar": {
+    "enlem": 40.9827,
+    "boylam": 28.7232,
+    "hucre": 981584,
+    "duzeltme": -0.2015
+   },
+   "Bağcılar": {
+    "enlem": 41.039,
+    "boylam": 28.8567,
+    "hucre": 981585,
+    "duzeltme": -0.442
+   },
+   "Bahçelievler": {
+    "enlem": 41.001,
+    "boylam": 28.863,
+    "hucre": 981585,
+    "duzeltme": -0.169
+   },
+   "Bakırköy": {
+    "enlem": 40.9894,
+    "boylam": 28.8712,
+    "hucre": 981585,
+    "duzeltme": -0.0325
+   },
+   "Başakşehir": {
+    "enlem": 41.106,
+    "boylam": 28.791,
+    "hucre": 978784,
+    "duzeltme": -0.481
+   },
+   "Bayrampaşa": {
+    "enlem": 41.0523,
+    "boylam": 28.8989,
+    "hucre": 981585,
+    "duzeltme": -0.195
+   },
+   "Beşiktaş": {
+    "enlem": 41.0454,
+    "boylam": 29.0099,
+    "hucre": 981586,
+    "duzeltme": 0.117
+   },
+   "Beykoz": {
+    "enlem": 41.1439,
+    "boylam": 29.0906,
+    "hucre": 975990,
+    "duzeltme": 0.156
+   },
+   "Beylikdüzü": {
+    "enlem": 40.982,
+    "boylam": 28.6399,
+    "hucre": 981583,
+    "duzeltme": -0.416
+   },
+   "Beyoğlu": {
+    "enlem": 41.0369,
+    "boylam": 28.9775,
+    "hucre": 981586,
+    "duzeltme": 0.0715
+   },
+   "Büyükçekmece": {
+    "enlem": 41.0207,
+    "boylam": 28.585,
+    "hucre": 981583,
+    "duzeltme": 0.273
+   },
+   "Çatalca": {
+    "enlem": 41.1407,
+    "boylam": 28.4597,
+    "hucre": 975985,
+    "duzeltme": -0.0455
+   },
+   "Çekmeköy": {
+    "enlem": 41.0412,
+    "boylam": 29.1784,
+    "hucre": 981587,
+    "duzeltme": -0.4095
+   },
+   "Esenler": {
+    "enlem": 41.0435,
+    "boylam": 28.8762,
+    "hucre": 981585,
+    "duzeltme": -0.2535
+   },
+   "Esenyurt": {
+    "enlem": 41.027,
+    "boylam": 28.6773,
+    "hucre": 981583,
+    "duzeltme": -0.3315
+   },
+   "Eyüpsultan": {
+    "enlem": 41.0478,
+    "boylam": 28.9327,
+    "kaynak": "OSM",
+    "hucre": 978785,
+    "duzeltme": 0.3835
+   },
+   "Fatih": {
+    "enlem": 41.0225,
+    "boylam": 28.9408,
+    "hucre": 981585,
+    "duzeltme": -0.1625
+   },
+   "Gaziosmanpaşa": {
+    "enlem": 41.077,
+    "boylam": 28.9001,
+    "hucre": 978785,
+    "duzeltme": -0.182
+   },
+   "Güngören": {
+    "enlem": 41.0071,
+    "boylam": 28.888,
+    "hucre": 981585,
+    "duzeltme": -0.065
+   },
+   "Kadıköy": {
+    "enlem": 40.9788,
+    "boylam": 29.0827,
+    "hucre": 984391,
+    "duzeltme": 0.078
+   },
+   "Kağıthane": {
+    "enlem": 41.0794,
+    "boylam": 28.9647,
+    "hucre": 978785,
+    "duzeltme": -0.0715
+   },
+   "Kartal": {
+    "enlem": 40.9049,
+    "boylam": 29.1886,
+    "hucre": 984392,
+    "duzeltme": 0.494
+   },
+   "Küçükçekmece": {
+    "enlem": 40.991,
+    "boylam": 28.7712,
+    "hucre": 981584,
+    "duzeltme": 0.247
+   },
+   "Maltepe": {
+    "enlem": 40.9357,
+    "boylam": 29.1551,
+    "hucre": 984391,
+    "duzeltme": -0.4875
+   },
+   "Pendik": {
+    "enlem": 40.8775,
+    "boylam": 29.2725,
+    "hucre": 987201,
+    "duzeltme": 0.2145
+   },
+   "Sancaktepe": {
+    "enlem": 41.0024,
+    "boylam": 29.2319,
+    "hucre": 981588,
+    "duzeltme": 0.3185
+   },
+   "Sarıyer": {
+    "enlem": 41.1667,
+    "boylam": 29.05,
+    "hucre": 975990,
+    "duzeltme": -0.0585
+   },
+   "Şile": {
+    "enlem": 41.1789,
+    "boylam": 29.6108,
+    "hucre": 975994,
+    "duzeltme": 0.2665
+   },
+   "Silivri": {
+    "enlem": 41.0739,
+    "boylam": 28.2464,
+    "hucre": 978780,
+    "duzeltme": 0.3185
+   },
+   "Şişli": {
+    "enlem": 41.0605,
+    "boylam": 28.9872,
+    "hucre": 981586,
+    "duzeltme": -0.455
+   },
+   "Sultanbeyli": {
+    "enlem": 40.9607,
+    "boylam": 29.2707,
+    "hucre": 984392,
+    "duzeltme": -0.065
+   },
+   "Sultangazi": {
+    "enlem": 41.1065,
+    "boylam": 28.8685,
+    "hucre": 975988,
+    "duzeltme": -0.2015
+   },
+   "Tuzla": {
+    "enlem": 40.8191,
+    "boylam": 29.2983,
+    "hucre": 987201,
+    "duzeltme": 0.4745
+   },
+   "Ümraniye": {
+    "enlem": 41.0329,
+    "boylam": 29.1014,
+    "hucre": 981587,
+    "duzeltme": -0.1235
+   },
+   "Üsküdar": {
+    "enlem": 41.0227,
+    "boylam": 29.0137,
+    "hucre": 981586,
+    "duzeltme": 0.2015
+   },
+   "Zeytinburnu": {
+    "enlem": 40.9944,
+    "boylam": 28.9042,
+    "hucre": 981585,
+    "duzeltme": 0.026
+   }
+  }
+ },
+ "İzmir": {
+  "slug": "izmir",
+  "merkez": {
+   "enlem": 38.4127,
+   "boylam": 27.1384,
+   "hucre": 1085046,
+   "duzeltme": -0.026,
+   "era5": {
+    "i": 514,
+    "j": 829,
+    "duzeltme": 1.209
+   }
+  },
+  "ilceler": {
+   "Aliağa": {
+    "enlem": 38.7998,
+    "boylam": 26.972,
+    "hucre": 1073292,
+    "duzeltme": 0.741
+   },
+   "Balçova": {
+    "enlem": 38.392,
+    "boylam": 27.0426,
+    "hucre": 1085045,
+    "duzeltme": -0.0455
+   },
+   "Bayındır": {
+    "enlem": 38.2174,
+    "boylam": 27.6474,
+    "hucre": 1096868,
+    "duzeltme": 0.923
+   },
+   "Bayraklı": {
+    "enlem": 38.4672,
+    "boylam": 27.1638,
+    "hucre": 1085046,
+    "duzeltme": 0.637
+   },
+   "Bergama": {
+    "enlem": 39.1207,
+    "boylam": 27.1805,
+    "hucre": 1058692,
+    "duzeltme": 0.091
+   },
+   "Beydağ": {
+    "enlem": 38.0859,
+    "boylam": 28.2084,
+    "hucre": 1099836,
+    "duzeltme": 0.78
+   },
+   "Bornova": {
+    "enlem": 38.4792,
+    "boylam": 27.2399,
+    "hucre": 1085047,
+    "duzeltme": 1.6185
+   },
+   "Buca": {
+    "enlem": 38.3983,
+    "boylam": 27.1666,
+    "hucre": 1087995,
+    "duzeltme": 0.5525
+   },
+   "Çeşme": {
+    "enlem": 38.3261,
+    "boylam": 26.3057,
+    "hucre": 1093896,
+    "duzeltme": -0.3185
+   },
+   "Çiğli": {
+    "enlem": 38.4965,
+    "boylam": 27.0703,
+    "hucre": 1085046,
+    "duzeltme": 0.2925
+   },
+   "Dikili": {
+    "enlem": 39.071,
+    "boylam": 26.8902,
+    "hucre": 1061602,
+    "duzeltme": 0.7215
+   },
+   "Foça": {
+    "enlem": 38.6703,
+    "boylam": 26.7566,
+    "hucre": 1079159,
+    "duzeltme": -0.143
+   },
+   "Gaziemir": {
+    "enlem": 38.3239,
+    "boylam": 27.1292,
+    "hucre": 1090947,
+    "duzeltme": 0.2405
+   },
+   "Güzelbahçe": {
+    "enlem": 38.3604,
+    "boylam": 26.8865,
+    "hucre": 1090945,
+    "duzeltme": 1.4235
+   },
+   "Karabağlar": {
+    "enlem": 38.382,
+    "boylam": 27.132,
+    "hucre": 1090947,
+    "duzeltme": 0.7865
+   },
+   "Karaburun": {
+    "enlem": 38.6364,
+    "boylam": 26.5109,
+    "hucre": 1079156,
+    "duzeltme": 0.975
+   },
+   "Karşıyaka": {
+    "enlem": 38.4577,
+    "boylam": 27.1142,
+    "hucre": 1085046,
+    "duzeltme": 0.6565
+   },
+   "Kemalpaşa": {
+    "enlem": 38.4262,
+    "boylam": 27.4173,
+    "hucre": 1087997,
+    "duzeltme": 2.327
+   },
+   "Kınık": {
+    "enlem": 39.0872,
+    "boylam": 27.3833,
+    "hucre": 1058693,
+    "duzeltme": -0.403
+   },
+   "Kiraz": {
+    "enlem": 38.2306,
+    "boylam": 28.2044,
+    "hucre": 1096872,
+    "duzeltme": 0.793
+   },
+   "Konak": {
+    "enlem": 38.4127,
+    "boylam": 27.1384,
+    "hucre": 1085046,
+    "duzeltme": -0.026
+   },
+   "Menderes": {
+    "enlem": 38.2496,
+    "boylam": 27.1343,
+    "hucre": 1093903,
+    "duzeltme": 0.897
+   },
+   "Menemen": {
+    "enlem": 38.6075,
+    "boylam": 27.0694,
+    "hucre": 1079161,
+    "duzeltme": 1.0075
+   },
+   "Narlıdere": {
+    "enlem": 38.3939,
+    "boylam": 27.0128,
+    "hucre": 1085045,
+    "duzeltme": -0.1235
+   },
+   "Ödemiş": {
+    "enlem": 38.2278,
+    "boylam": 27.9696,
+    "hucre": 1096870,
+    "duzeltme": -0.4615
+   },
+   "Seferihisar": {
+    "enlem": 38.1975,
+    "boylam": 26.8388,
+    "hucre": 1096861,
+    "duzeltme": 0.728
+   },
+   "Selçuk": {
+    "enlem": 37.9514,
+    "boylam": 27.3685,
+    "hucre": 1105770,
+    "duzeltme": 1.1375
+   },
+   "Tire": {
+    "enlem": 38.0888,
+    "boylam": 27.7351,
+    "hucre": 1099833,
+    "duzeltme": 0.559
+   },
+   "Torbalı": {
+    "enlem": 38.182,
+    "boylam": 27.335,
+    "hucre": 1096865,
+    "duzeltme": 0.3445
+   },
+   "Urla": {
+    "enlem": 38.3229,
+    "boylam": 26.764,
+    "hucre": 1090944,
+    "duzeltme": 0.273
+   }
+  }
+ },
+ "Kahramanmaraş": {
+  "slug": "kahramanmaras",
+  "merkez": {
+   "enlem": 37.5847,
+   "boylam": 36.9264,
+   "hucre": 1126768,
+   "duzeltme": 0.0845,
+   "era5": {
+    "i": 510,
+    "j": 868,
+    "duzeltme": 1.7225
+   }
+  },
+  "ilceler": {
+   "Afşin": {
+    "enlem": 38.2477,
+    "boylam": 36.914,
+    "hucre": 1096944,
+    "duzeltme": -0.3575
+   },
+   "Andırın": {
+    "enlem": 37.5776,
+    "boylam": 36.3549,
+    "hucre": 1123763,
+    "duzeltme": -0.702
+   },
+   "Çağlayancerit": {
+    "enlem": 37.7452,
+    "boylam": 37.2862,
+    "hucre": 1117782,
+    "duzeltme": 2.1255
+   },
+   "Dulkadiroğlu": {
+    "enlem": 37.5798,
+    "boylam": 36.9312,
+    "kaynak": "OSM",
+    "hucre": 1126768,
+    "duzeltme": 0.091
+   },
+   "Ekinözü": {
+    "enlem": 38.0597,
+    "boylam": 37.1879,
+    "hucre": 1102879,
+    "duzeltme": 0.754
+   },
+   "Elbistan": {
+    "enlem": 38.2059,
+    "boylam": 37.1983,
+    "hucre": 1096946,
+    "duzeltme": 0.5655
+   },
+   "Göksun": {
+    "enlem": 38.021,
+    "boylam": 36.4973,
+    "hucre": 1105846,
+    "duzeltme": 1.547
+   },
+   "Nurhak": {
+    "enlem": 37.9637,
+    "boylam": 37.4405,
+    "hucre": 1108830,
+    "duzeltme": 0.9555
+   },
+   "Onikişubat": {
+    "enlem": 37.5847,
+    "boylam": 36.9264,
+    "hucre": 1126768,
+    "duzeltme": 0.0845
+   },
+   "Pazarcık": {
+    "enlem": 37.4868,
+    "boylam": 37.2996,
+    "hucre": 1126771,
+    "duzeltme": 0.793
+   },
+   "Türkoğlu": {
+    "enlem": 37.3865,
+    "boylam": 36.8426,
+    "hucre": 1129772,
+    "duzeltme": -0.3575
+   }
+  }
+ },
+ "Karabük": {
+  "slug": "karabuk",
+  "merkez": {
+   "enlem": 41.2049,
+   "boylam": 32.6277,
+   "hucre": 976018,
+   "duzeltme": 1.6315,
+   "era5": {
+    "i": 525,
+    "j": 851,
+    "duzeltme": 2.9315
+   }
+  },
+  "ilceler": {
+   "Eflani": {
+    "enlem": 41.4229,
+    "boylam": 32.9576,
+    "hucre": 967655,
+    "duzeltme": 0.598
+   },
+   "Eskipazar": {
+    "enlem": 40.943,
+    "boylam": 32.5309,
+    "hucre": 984418,
+    "duzeltme": 2.574
+   },
+   "Karabük Merkez": {
+    "enlem": 41.2049,
+    "boylam": 32.6277,
+    "hucre": 976018,
+    "duzeltme": 1.6315
+   },
+   "Ovacık": {
+    "enlem": 41.0766,
+    "boylam": 32.9199,
+    "hucre": 978816,
+    "duzeltme": -0.962
+   },
+   "Safranbolu": {
+    "enlem": 41.2508,
+    "boylam": 32.6942,
+    "hucre": 973226,
+    "duzeltme": 0.702
+   },
+   "Yenice": {
+    "enlem": 41.1996,
+    "boylam": 32.3313,
+    "hucre": 970434,
+    "duzeltme": 1.95
+   }
+  }
+ },
+ "Karaman": {
+  "slug": "karaman",
+  "merkez": {
+   "enlem": 37.1811,
+   "boylam": 33.215,
+   "hucre": 1141799,
+   "duzeltme": 0.598,
+   "era5": {
+    "i": 509,
+    "j": 853,
+    "duzeltme": 0.91
+   }
+  },
+  "ilceler": {
+   "Ayrancı": {
+    "enlem": 37.3613,
+    "boylam": 33.6883,
+    "hucre": 1132754,
+    "duzeltme": 0.442
+   },
+   "Başyayla": {
+    "enlem": 36.7534,
+    "boylam": 32.6802,
+    "hucre": 1160001,
+    "duzeltme": 0.7995
+   },
+   "Ermenek": {
+    "enlem": 36.6404,
+    "boylam": 32.8918,
+    "hucre": 1163051,
+    "duzeltme": 0.5785
+   },
+   "Karaman Merkez": {
+    "enlem": 37.1811,
+    "boylam": 33.215,
+    "hucre": 1141799,
+    "duzeltme": 0.598
+   },
+   "Kazımkarabekir": {
+    "enlem": 37.2303,
+    "boylam": 32.9589,
+    "hucre": 1135760,
+    "duzeltme": 0.442
+   },
+   "Sarıveliler": {
+    "enlem": 36.6976,
+    "boylam": 32.6167,
+    "hucre": 1160000,
+    "duzeltme": 0.338
+   }
+  }
+ },
+ "Kars": {
+  "slug": "kars",
+  "merkez": {
+   "enlem": 40.5983,
+   "boylam": 43.0855,
+   "hucre": 998582,
+   "duzeltme": 0.3055,
+   "era5": {
+    "i": 522,
+    "j": 892,
+    "duzeltme": 1.9435
+   }
+  },
+  "ilceler": {
+   "Akyaka": {
+    "enlem": 40.7409,
+    "boylam": 43.6143,
+    "hucre": 992942,
+    "duzeltme": -0.0325
+   },
+   "Arpaçay": {
+    "enlem": 40.8452,
+    "boylam": 43.3275,
+    "hucre": 990123,
+    "duzeltme": -0.143
+   },
+   "Digor": {
+    "enlem": 40.369,
+    "boylam": 43.41,
+    "hucre": 1007083,
+    "duzeltme": -0.273
+   },
+   "Kağızman": {
+    "enlem": 40.1567,
+    "boylam": 43.1342,
+    "hucre": 1015614,
+    "duzeltme": 1.248
+   },
+   "Kars Merkez": {
+    "enlem": 40.5983,
+    "boylam": 43.0855,
+    "hucre": 998582,
+    "duzeltme": 0.3055
+   },
+   "Sarıkamış": {
+    "enlem": 40.3277,
+    "boylam": 42.587,
+    "hucre": 1012761,
+    "duzeltme": 0.5525
+   },
+   "Selim": {
+    "enlem": 40.4577,
+    "boylam": 42.7829,
+    "hucre": 1004241,
+    "duzeltme": -0.468
+   },
+   "Susuz": {
+    "enlem": 40.7791,
+    "boylam": 43.1277,
+    "hucre": 992938,
+    "duzeltme": 0.078
+   }
+  }
+ },
+ "Kastamonu": {
+  "slug": "kastamonu",
+  "merkez": {
+   "enlem": 41.3781,
+   "boylam": 33.7753,
+   "hucre": 967661,
+   "duzeltme": 0.52,
+   "era5": {
+    "i": 526,
+    "j": 855,
+    "duzeltme": 1.846
+   }
+  },
+  "ilceler": {
+   "Abana": {
+    "enlem": 41.9786,
+    "boylam": 34.011,
+    "hucre": 945532,
+    "duzeltme": 3.224
+   },
+   "Ağlı": {
+    "enlem": 41.686,
+    "boylam": 33.5538,
+    "hucre": 956562,
+    "duzeltme": -0.546
+   },
+   "Araç": {
+    "enlem": 41.2422,
+    "boylam": 33.3277,
+    "hucre": 973230,
+    "duzeltme": 1.9955
+   },
+   "Azdavay": {
+    "enlem": 41.6427,
+    "boylam": 33.3,
+    "hucre": 956560,
+    "duzeltme": 1.1635
+   },
+   "Bozkurt": {
+    "enlem": 41.9577,
+    "boylam": 34.0109,
+    "hucre": 945532,
+    "duzeltme": 3.003
+   },
+   "Çatalzeytin": {
+    "enlem": 41.9531,
+    "boylam": 34.2163,
+    "hucre": 945534,
+    "duzeltme": 1.742
+   },
+   "Cide": {
+    "enlem": 41.8921,
+    "boylam": 33.0044,
+    "hucre": 945525,
+    "duzeltme": 1.2675
+   },
+   "Daday": {
+    "enlem": 41.4787,
+    "boylam": 33.4667,
+    "hucre": 962102,
+    "duzeltme": 1.9175
+   },
+   "Devrekani": {
+    "enlem": 41.603,
+    "boylam": 33.8392,
+    "hucre": 956564,
+    "duzeltme": 0.4875
+   },
+   "Doğanyurt": {
+    "enlem": 42.0046,
+    "boylam": 33.4603,
+    "hucre": 942779,
+    "duzeltme": 1.729
+   },
+   "Hanönü": {
+    "enlem": 41.627,
+    "boylam": 34.4667,
+    "hucre": 956569,
+    "duzeltme": 3.7505
+   },
+   "İhsangazi": {
+    "enlem": 41.2043,
+    "boylam": 33.5545,
+    "hucre": 973232,
+    "duzeltme": 1.6315
+   },
+   "İnebolu": {
+    "enlem": 41.9789,
+    "boylam": 33.7601,
+    "hucre": 945530,
+    "duzeltme": 3.3475
+   },
+   "Kastamonu Merkez": {
+    "enlem": 41.3781,
+    "boylam": 33.7753,
+    "hucre": 967661,
+    "duzeltme": 0.52
+   },
+   "Küre": {
+    "enlem": 41.8058,
+    "boylam": 33.7116,
+    "hucre": 948282,
+    "duzeltme": -0.0715
+   },
+   "Pınarbaşı": {
+    "enlem": 41.6039,
+    "boylam": 33.111,
+    "hucre": 959327,
+    "duzeltme": 2.08
+   },
+   "Şenpazar": {
+    "enlem": 41.8089,
+    "boylam": 33.2313,
+    "hucre": 948278,
+    "duzeltme": 1.521
+   },
+   "Seydiler": {
+    "enlem": 41.62,
+    "boylam": 33.7182,
+    "hucre": 956563,
+    "duzeltme": 0.624
+   },
+   "Taşköprü": {
+    "enlem": 41.5098,
+    "boylam": 34.2141,
+    "hucre": 962108,
+    "duzeltme": 0.975
+   },
+   "Tosya": {
+    "enlem": 41.0155,
+    "boylam": 34.0401,
+    "hucre": 981625,
+    "duzeltme": 1.482
+   }
+  }
+ },
+ "Kayseri": {
+  "slug": "kayseri",
+  "merkez": {
+   "enlem": 38.7322,
+   "boylam": 35.4853,
+   "hucre": 1073361,
+   "duzeltme": 0.0845,
+   "era5": {
+    "i": 515,
+    "j": 862,
+    "duzeltme": 2.5675
+   }
+  },
+  "ilceler": {
+   "Akkışla": {
+    "enlem": 39.0022,
+    "boylam": 36.1738,
+    "hucre": 1061677,
+    "duzeltme": 1.2285
+   },
+   "Bünyan": {
+    "enlem": 38.8463,
+    "boylam": 35.8603,
+    "hucre": 1067511,
+    "duzeltme": 0.2405
+   },
+   "Develi": {
+    "enlem": 38.3906,
+    "boylam": 35.4922,
+    "hucre": 1091015,
+    "duzeltme": 0.325
+   },
+   "Felahiye": {
+    "enlem": 39.0906,
+    "boylam": 35.5672,
+    "hucre": 1061672,
+    "duzeltme": 0.416
+   },
+   "Hacılar": {
+    "enlem": 38.6439,
+    "boylam": 35.4513,
+    "hucre": 1076293,
+    "duzeltme": -0.2795
+   },
+   "İncesu": {
+    "enlem": 38.6224,
+    "boylam": 35.1826,
+    "hucre": 1079227,
+    "duzeltme": 0.9425
+   },
+   "Kocasinan": {
+    "enlem": 38.7497,
+    "boylam": 35.4714,
+    "hucre": 1073361,
+    "duzeltme": 0.1105
+   },
+   "Melikgazi": {
+    "enlem": 38.7193,
+    "boylam": 35.453,
+    "hucre": 1073361,
+    "duzeltme": 0.065
+   },
+   "Özvatan": {
+    "enlem": 39.1069,
+    "boylam": 35.6999,
+    "hucre": 1061673,
+    "duzeltme": 0.845
+   },
+   "Pınarbaşı": {
+    "enlem": 38.7229,
+    "boylam": 36.3931,
+    "hucre": 1076301,
+    "duzeltme": 1.417
+   },
+   "Sarıoğlan": {
+    "enlem": 39.0769,
+    "boylam": 35.9667,
+    "hucre": 1058763,
+    "duzeltme": 0.1495
+   },
+   "Sarız": {
+    "enlem": 38.4792,
+    "boylam": 36.499,
+    "hucre": 1085123,
+    "duzeltme": 1.95
+   },
+   "Talas": {
+    "enlem": 38.6908,
+    "boylam": 35.5538,
+    "hucre": 1076294,
+    "duzeltme": 1.1765
+   },
+   "Tomarza": {
+    "enlem": 38.4472,
+    "boylam": 35.7992,
+    "hucre": 1085117,
+    "duzeltme": 0.507
+   },
+   "Yahyalı": {
+    "enlem": 38.1023,
+    "boylam": 35.357,
+    "hucre": 1096931,
+    "duzeltme": 0.169
+   },
+   "Yeşilhisar": {
+    "enlem": 38.3523,
+    "boylam": 35.0887,
+    "hucre": 1091012,
+    "duzeltme": 1.053
+   }
+  }
+ },
+ "Kilis": {
+  "slug": "kilis",
+  "merkez": {
+   "enlem": 36.7161,
+   "boylam": 37.115,
+   "hucre": 1160038,
+   "duzeltme": -0.429,
+   "era5": {
+    "i": 507,
+    "j": 868,
+    "duzeltme": -0.624
+   }
+  },
+  "ilceler": {
+   "Elbeyli": {
+    "enlem": 36.6742,
+    "boylam": 37.4667,
+    "hucre": 1163090,
+    "duzeltme": 0.221
+   },
+   "Kilis Merkez": {
+    "enlem": 36.7161,
+    "boylam": 37.115,
+    "hucre": 1160038,
+    "duzeltme": -0.429
+   },
+   "Musabeyli": {
+    "enlem": 36.8864,
+    "boylam": 36.9186,
+    "hucre": 1153952,
+    "duzeltme": -0.468
+   },
+   "Polateli": {
+    "enlem": 36.8414,
+    "boylam": 37.1441,
+    "hucre": 1153954,
+    "duzeltme": -0.546
+   }
+  }
+ },
+ "Kırıkkale": {
+  "slug": "kirikkale",
+  "merkez": {
+   "enlem": 39.8453,
+   "boylam": 33.5064,
+   "hucre": 1029839,
+   "duzeltme": 0.4745,
+   "era5": {
+    "i": 519,
+    "j": 854,
+    "duzeltme": 1.846
+   }
+  },
+  "ilceler": {
+   "Bahşılı": {
+    "enlem": 39.8002,
+    "boylam": 33.437,
+    "hucre": 1029839,
+    "duzeltme": -0.2015
+   },
+   "Balışeyh": {
+    "enlem": 39.9141,
+    "boylam": 33.7233,
+    "hucre": 1026973,
+    "duzeltme": 1.274
+   },
+   "Çelebi": {
+    "enlem": 39.4642,
+    "boylam": 33.5241,
+    "hucre": 1044241,
+    "duzeltme": -1.9045
+   },
+   "Delice": {
+    "enlem": 39.9537,
+    "boylam": 34.0259,
+    "hucre": 1024111,
+    "duzeltme": 0.039
+   },
+   "Karakeçili": {
+    "enlem": 39.5942,
+    "boylam": 33.3778,
+    "hucre": 1041352,
+    "duzeltme": 0.5395
+   },
+   "Keskin": {
+    "enlem": 39.6731,
+    "boylam": 33.6136,
+    "hucre": 1035589,
+    "duzeltme": -0.3315
+   },
+   "Kırıkkale Merkez": {
+    "enlem": 39.8453,
+    "boylam": 33.5064,
+    "hucre": 1029839,
+    "duzeltme": 0.4745
+   },
+   "Sulakyurt": {
+    "enlem": 40.1573,
+    "boylam": 33.716,
+    "hucre": 1015539,
+    "duzeltme": 0.8515
+   },
+   "Yahşihan": {
+    "enlem": 39.8503,
+    "boylam": 33.4529,
+    "hucre": 1029839,
+    "duzeltme": 0.6695
+   }
+  }
+ },
+ "Kırklareli": {
+  "slug": "kirklareli",
+  "merkez": {
+   "enlem": 41.7351,
+   "boylam": 27.2252,
+   "hucre": 953749,
+   "duzeltme": -0.1625,
+   "era5": {
+    "i": 527,
+    "j": 829,
+    "duzeltme": 0.5135
+   }
+  },
+  "ilceler": {
+   "Babaeski": {
+    "enlem": 41.4281,
+    "boylam": 27.0966,
+    "hucre": 964829,
+    "duzeltme": 0.0
+   },
+   "Demirköy": {
+    "enlem": 41.8241,
+    "boylam": 27.7651,
+    "hucre": 948237,
+    "duzeltme": -0.0325
+   },
+   "Kırklareli Merkez": {
+    "enlem": 41.7351,
+    "boylam": 27.2252,
+    "hucre": 953749,
+    "duzeltme": -0.1625
+   },
+   "Kofçaz": {
+    "enlem": 41.9448,
+    "boylam": 27.1583,
+    "hucre": 945480,
+    "duzeltme": 0.5525
+   },
+   "Lüleburgaz": {
+    "enlem": 41.4017,
+    "boylam": 27.3575,
+    "hucre": 964831,
+    "duzeltme": 0.182
+   },
+   "Pehlivanköy": {
+    "enlem": 41.3481,
+    "boylam": 26.9252,
+    "hucre": 967608,
+    "duzeltme": 0.2015
+   },
+   "Pınarhisar": {
+    "enlem": 41.6271,
+    "boylam": 27.5148,
+    "hucre": 959284,
+    "duzeltme": -0.0195
+   },
+   "Vize": {
+    "enlem": 41.5763,
+    "boylam": 27.7673,
+    "hucre": 959286,
+    "duzeltme": 0.0975
+   }
+  }
+ },
+ "Kırşehir": {
+  "slug": "kirsehir",
+  "merkez": {
+   "enlem": 39.1458,
+   "boylam": 34.1639,
+   "hucre": 1058748,
+   "duzeltme": 0.6825,
+   "era5": {
+    "i": 517,
+    "j": 857,
+    "duzeltme": 1.144
+   }
+  },
+  "ilceler": {
+   "Akçakent": {
+    "enlem": 39.6228,
+    "boylam": 34.0958,
+    "hucre": 1038473,
+    "duzeltme": -1.1115
+   },
+   "Akpınar": {
+    "enlem": 39.45,
+    "boylam": 33.9648,
+    "hucre": 1044245,
+    "duzeltme": -0.195
+   },
+   "Boztepe": {
+    "enlem": 39.2697,
+    "boylam": 34.2611,
+    "hucre": 1052936,
+    "duzeltme": 0.2275
+   },
+   "Çiçekdağı": {
+    "enlem": 39.6069,
+    "boylam": 34.4086,
+    "hucre": 1038476,
+    "duzeltme": 0.0195
+   },
+   "Kaman": {
+    "enlem": 39.3575,
+    "boylam": 33.7239,
+    "hucre": 1047135,
+    "duzeltme": 0.1495
+   },
+   "Kırşehir Merkez": {
+    "enlem": 39.1458,
+    "boylam": 34.1639,
+    "hucre": 1058748,
+    "duzeltme": 0.6825
+   },
+   "Mucur": {
+    "enlem": 39.0615,
+    "boylam": 34.3829,
+    "hucre": 1061662,
+    "duzeltme": 0.1235
+   }
+  }
+ },
+ "Kocaeli": {
+  "slug": "kocaeli",
+  "merkez": {
+   "enlem": 40.765,
+   "boylam": 29.9293,
+   "hucre": 990018,
+   "duzeltme": 0.3705,
+   "era5": {
+    "i": 523,
+    "j": 840,
+    "duzeltme": 2.444
+   }
+  },
+  "ilceler": {
+   "Başiskele": {
+    "enlem": 40.7129,
+    "boylam": 29.9287,
+    "kaynak": "OSM",
+    "hucre": 992834,
+    "duzeltme": 0.728
+   },
+   "Çayırova": {
+    "enlem": 40.8344,
+    "boylam": 29.4,
+    "hucre": 990014,
+    "duzeltme": -0.741
+   },
+   "Darıca": {
+    "enlem": 40.7797,
+    "boylam": 29.3945,
+    "hucre": 990014,
+    "duzeltme": -0.156
+   },
+   "Derince": {
+    "enlem": 40.7569,
+    "boylam": 29.8147,
+    "hucre": 990017,
+    "duzeltme": 0.6175
+   },
+   "Dilovası": {
+    "enlem": 40.789,
+    "boylam": 29.5421,
+    "hucre": 990015,
+    "duzeltme": 0.1625
+   },
+   "Gebze": {
+    "enlem": 40.8028,
+    "boylam": 29.4307,
+    "hucre": 990014,
+    "duzeltme": -0.9425
+   },
+   "Gölcük": {
+    "enlem": 40.715,
+    "boylam": 29.8182,
+    "hucre": 992834,
+    "duzeltme": 0.5395
+   },
+   "İzmit": {
+    "enlem": 40.765,
+    "boylam": 29.9293,
+    "hucre": 990018,
+    "duzeltme": 0.3705
+   },
+   "Kandıra": {
+    "enlem": 41.07,
+    "boylam": 30.1526,
+    "hucre": 981595,
+    "duzeltme": 0.611
+   },
+   "Karamürsel": {
+    "enlem": 40.6913,
+    "boylam": 29.6165,
+    "hucre": 995652,
+    "duzeltme": 1.638
+   },
+   "Kartepe": {
+    "enlem": 40.7522,
+    "boylam": 30.0235,
+    "hucre": 992835,
+    "duzeltme": 1.2415
+   },
+   "Körfez": {
+    "enlem": 40.767,
+    "boylam": 29.7828,
+    "hucre": 990017,
+    "duzeltme": 0.5525
+   }
+  }
+ },
+ "Konya": {
+  "slug": "konya",
+  "merkez": {
+   "enlem": 37.8713,
+   "boylam": 32.4846,
+   "hucre": 1111769,
+   "duzeltme": 0.676,
+   "era5": {
+    "i": 511,
+    "j": 850,
+    "duzeltme": 1.04
+   }
+  },
+  "ilceler": {
+   "Ahırlı": {
+    "enlem": 37.2387,
+    "boylam": 32.1188,
+    "hucre": 1135753,
+    "duzeltme": -0.234
+   },
+   "Akören": {
+    "enlem": 37.4534,
+    "boylam": 32.3707,
+    "hucre": 1126730,
+    "duzeltme": 0.494
+   },
+   "Akşehir": {
+    "enlem": 38.3575,
+    "boylam": 31.4164,
+    "hucre": 1088030,
+    "duzeltme": -0.078
+   },
+   "Altınekin": {
+    "enlem": 38.3078,
+    "boylam": 32.8686,
+    "hucre": 1090994,
+    "duzeltme": 0.104
+   },
+   "Beyşehir": {
+    "enlem": 37.6773,
+    "boylam": 31.7246,
+    "hucre": 1120728,
+    "duzeltme": 0.221
+   },
+   "Bozkır": {
+    "enlem": 37.1896,
+    "boylam": 32.2474,
+    "hucre": 1138770,
+    "duzeltme": 0.8255
+   },
+   "Çeltik": {
+    "enlem": 39.0244,
+    "boylam": 31.7906,
+    "hucre": 1061642,
+    "duzeltme": -0.052
+   },
+   "Cihanbeyli": {
+    "enlem": 38.6607,
+    "boylam": 32.9244,
+    "hucre": 1079209,
+    "duzeltme": 0.052
+   },
+   "Çumra": {
+    "enlem": 37.5732,
+    "boylam": 32.7745,
+    "hucre": 1123733,
+    "duzeltme": 0.026
+   },
+   "Derbent": {
+    "enlem": 38.0142,
+    "boylam": 32.0164,
+    "hucre": 1102836,
+    "duzeltme": 0.455
+   },
+   "Derebucak": {
+    "enlem": 37.3918,
+    "boylam": 31.5092,
+    "hucre": 1129727,
+    "duzeltme": 1.7225
+   },
+   "Doğanhisar": {
+    "enlem": 38.1463,
+    "boylam": 31.6765,
+    "hucre": 1096901,
+    "duzeltme": -0.013
+   },
+   "Emirgazi": {
+    "enlem": 37.9022,
+    "boylam": 33.8372,
+    "hucre": 1108800,
+    "duzeltme": 0.182
+   },
+   "Ereğli": {
+    "enlem": 37.5133,
+    "boylam": 34.0467,
+    "hucre": 1126744,
+    "duzeltme": 0.4355
+   },
+   "Güneysınır": {
+    "enlem": 37.2694,
+    "boylam": 32.729,
+    "hucre": 1135758,
+    "duzeltme": 0.6305
+   },
+   "Hadim": {
+    "enlem": 36.9878,
+    "boylam": 32.4567,
+    "hucre": 1147845,
+    "duzeltme": 0.351
+   },
+   "Halkapınar": {
+    "enlem": 37.4339,
+    "boylam": 34.1874,
+    "hucre": 1126745,
+    "duzeltme": 0.195
+   },
+   "Hüyük": {
+    "enlem": 37.9539,
+    "boylam": 31.5964,
+    "hucre": 1108781,
+    "duzeltme": -0.481
+   },
+   "Ilgın": {
+    "enlem": 38.2792,
+    "boylam": 31.9139,
+    "hucre": 1093942,
+    "duzeltme": 0.26
+   },
+   "Kadınhanı": {
+    "enlem": 38.2397,
+    "boylam": 32.2114,
+    "hucre": 1093945,
+    "duzeltme": -0.4875
+   },
+   "Karapınar": {
+    "enlem": 37.716,
+    "boylam": 33.5506,
+    "hucre": 1117751,
+    "duzeltme": 0.208
+   },
+   "Karatay": {
+    "enlem": 37.8673,
+    "boylam": 32.5286,
+    "hucre": 1111770,
+    "duzeltme": -0.156
+   },
+   "Kulu": {
+    "enlem": 39.0951,
+    "boylam": 33.0799,
+    "hucre": 1061652,
+    "duzeltme": 0.3315
+   },
+   "Meram": {
+    "enlem": 37.8299,
+    "boylam": 32.4678,
+    "hucre": 1111769,
+    "duzeltme": 0.689
+   },
+   "Sarayönü": {
+    "enlem": 38.262,
+    "boylam": 32.4046,
+    "hucre": 1093946,
+    "duzeltme": 0.3185
+   },
+   "Selçuklu": {
+    "enlem": 37.8842,
+    "boylam": 32.4922,
+    "hucre": 1108789,
+    "duzeltme": 0.611
+   },
+   "Seydişehir": {
+    "enlem": 37.4193,
+    "boylam": 31.8453,
+    "hucre": 1129730,
+    "duzeltme": 1.3325
+   },
+   "Taşkent": {
+    "enlem": 36.9243,
+    "boylam": 32.4913,
+    "hucre": 1150878,
+    "duzeltme": 0.8515
+   },
+   "Tuzlukçu": {
+    "enlem": 38.4778,
+    "boylam": 31.6264,
+    "hucre": 1085083,
+    "duzeltme": -0.078
+   },
+   "Yalıhüyük": {
+    "enlem": 37.3008,
+    "boylam": 32.0855,
+    "hucre": 1135753,
+    "duzeltme": 0.4355
+   },
+   "Yunak": {
+    "enlem": 38.8142,
+    "boylam": 31.7322,
+    "hucre": 1070402,
+    "duzeltme": 0.13
+   }
+  }
+ },
+ "Kütahya": {
+  "slug": "kutahya",
+  "merkez": {
+   "enlem": 39.4242,
+   "boylam": 29.9833,
+   "hucre": 1044213,
+   "duzeltme": 0.481,
+   "era5": {
+    "i": 518,
+    "j": 840,
+    "duzeltme": 1.456
+   }
+  },
+  "ilceler": {
+   "Altıntaş": {
+    "enlem": 39.0597,
+    "boylam": 30.1092,
+    "hucre": 1061628,
+    "duzeltme": 0.2665
+   },
+   "Aslanapa": {
+    "enlem": 39.2158,
+    "boylam": 29.8699,
+    "hucre": 1055805,
+    "duzeltme": 0.429
+   },
+   "Çavdarhisar": {
+    "enlem": 39.1934,
+    "boylam": 29.6192,
+    "hucre": 1055803,
+    "duzeltme": 0.806
+   },
+   "Domaniç": {
+    "enlem": 39.8019,
+    "boylam": 29.6092,
+    "hucre": 1032680,
+    "duzeltme": 0.52
+   },
+   "Dumlupınar": {
+    "enlem": 38.8541,
+    "boylam": 29.9772,
+    "hucre": 1070388,
+    "duzeltme": 0.2795
+   },
+   "Emet": {
+    "enlem": 39.343,
+    "boylam": 29.2585,
+    "hucre": 1049996,
+    "duzeltme": 1.235
+   },
+   "Gediz": {
+    "enlem": 38.9939,
+    "boylam": 29.3913,
+    "hucre": 1064538,
+    "duzeltme": 0.9555
+   },
+   "Hisarcık": {
+    "enlem": 39.2506,
+    "boylam": 29.2312,
+    "hucre": 1052896,
+    "duzeltme": 2.3465
+   },
+   "Kütahya Merkez": {
+    "enlem": 39.4242,
+    "boylam": 29.9833,
+    "hucre": 1044213,
+    "duzeltme": 0.481
+   },
+   "Pazarlar": {
+    "enlem": 38.995,
+    "boylam": 29.1258,
+    "hucre": 1064536,
+    "duzeltme": 1.17
+   },
+   "Şaphane": {
+    "enlem": 39.0273,
+    "boylam": 29.2222,
+    "hucre": 1064537,
+    "duzeltme": 0.377
+   },
+   "Simav": {
+    "enlem": 39.0882,
+    "boylam": 28.9777,
+    "hucre": 1058706,
+    "duzeltme": 1.482
+   },
+   "Tavşanlı": {
+    "enlem": 39.5424,
+    "boylam": 29.4987,
+    "hucre": 1041321,
+    "duzeltme": 0.8775
+   }
+  }
+ },
+ "Malatya": {
+  "slug": "malatya",
+  "merkez": {
+   "enlem": 38.3502,
+   "boylam": 38.3167,
+   "hucre": 1091038,
+   "duzeltme": 0.4485,
+   "era5": {
+    "i": 513,
+    "j": 873,
+    "duzeltme": 2.1125
+   }
+  },
+  "ilceler": {
+   "Akçadağ": {
+    "enlem": 38.339,
+    "boylam": 37.9702,
+    "hucre": 1091036,
+    "duzeltme": 0.195
+   },
+   "Arapgir": {
+    "enlem": 39.0412,
+    "boylam": 38.4952,
+    "hucre": 1061696,
+    "duzeltme": 1.3065
+   },
+   "Arguvan": {
+    "enlem": 38.7737,
+    "boylam": 38.2633,
+    "hucre": 1073383,
+    "duzeltme": -0.3185
+   },
+   "Battalgazi": {
+    "enlem": 38.4229,
+    "boylam": 38.3585,
+    "hucre": 1088087,
+    "duzeltme": -0.039
+   },
+   "Darende": {
+    "enlem": 38.5458,
+    "boylam": 37.5058,
+    "hucre": 1082187,
+    "duzeltme": 1.261
+   },
+   "Doğanşehir": {
+    "enlem": 38.0857,
+    "boylam": 37.8712,
+    "hucre": 1102885,
+    "duzeltme": 1.9305
+   },
+   "Doğanyol": {
+    "enlem": 38.3075,
+    "boylam": 39.0343,
+    "hucre": 1094001,
+    "duzeltme": 2.444
+   },
+   "Hekimhan": {
+    "enlem": 38.8162,
+    "boylam": 37.9288,
+    "hucre": 1073381,
+    "duzeltme": 1.846
+   },
+   "Kale": {
+    "enlem": 38.4154,
+    "boylam": 38.7709,
+    "hucre": 1088090,
+    "duzeltme": 2.4635
+   },
+   "Kuluncak": {
+    "enlem": 38.8766,
+    "boylam": 37.6628,
+    "hucre": 1067526,
+    "duzeltme": 1.5275
+   },
+   "Pütürge": {
+    "enlem": 38.1992,
+    "boylam": 38.863,
+    "hucre": 1096960,
+    "duzeltme": 1.5795
+   },
+   "Yazıhan": {
+    "enlem": 38.5929,
+    "boylam": 38.1733,
+    "hucre": 1082192,
+    "duzeltme": 0.156
+   },
+   "Yeşilyurt": {
+    "enlem": 38.296,
+    "boylam": 38.2453,
+    "hucre": 1091038,
+    "duzeltme": 0.3185
+   }
+  }
+ },
+ "Manisa": {
+  "slug": "manisa",
+  "merkez": {
+   "enlem": 38.612,
+   "boylam": 27.4265,
+   "hucre": 1079164,
+   "duzeltme": 1.235,
+   "era5": {
+    "i": 514,
+    "j": 830,
+    "duzeltme": 1.612
+   }
+  },
+  "ilceler": {
+   "Ahmetli": {
+    "enlem": 38.5196,
+    "boylam": 27.9386,
+    "hucre": 1082108,
+    "duzeltme": -0.0585
+   },
+   "Akhisar": {
+    "enlem": 38.9185,
+    "boylam": 27.8401,
+    "hucre": 1067446,
+    "duzeltme": -0.013
+   },
+   "Alaşehir": {
+    "enlem": 38.3508,
+    "boylam": 28.5172,
+    "hucre": 1090958,
+    "duzeltme": 1.82
+   },
+   "Demirci": {
+    "enlem": 39.0461,
+    "boylam": 28.6589,
+    "hucre": 1061616,
+    "duzeltme": 0.3055
+   },
+   "Gölmarmara": {
+    "enlem": 38.7139,
+    "boylam": 27.9142,
+    "hucre": 1076232,
+    "duzeltme": 0.9425
+   },
+   "Gördes": {
+    "enlem": 38.9328,
+    "boylam": 28.2894,
+    "hucre": 1067450,
+    "duzeltme": -0.637
+   },
+   "Kırkağaç": {
+    "enlem": 39.1064,
+    "boylam": 27.6693,
+    "hucre": 1058696,
+    "duzeltme": 0.754
+   },
+   "Köprübaşı": {
+    "enlem": 38.7497,
+    "boylam": 28.4047,
+    "hucre": 1073303,
+    "duzeltme": 1.599
+   },
+   "Kula": {
+    "enlem": 38.5473,
+    "boylam": 28.6498,
+    "hucre": 1082114,
+    "duzeltme": 0.533
+   },
+   "Salihli": {
+    "enlem": 38.4826,
+    "boylam": 28.1477,
+    "hucre": 1082110,
+    "duzeltme": -0.572
+   },
+   "Sarıgöl": {
+    "enlem": 38.2395,
+    "boylam": 28.6966,
+    "hucre": 1093916,
+    "duzeltme": 0.364
+   },
+   "Saruhanlı": {
+    "enlem": 38.7345,
+    "boylam": 27.5681,
+    "hucre": 1076229,
+    "duzeltme": 0.364
+   },
+   "Şehzadeler": {
+    "enlem": 38.612,
+    "boylam": 27.4265,
+    "hucre": 1079164,
+    "duzeltme": 1.235
+   },
+   "Selendi": {
+    "enlem": 38.7444,
+    "boylam": 28.8678,
+    "hucre": 1076239,
+    "duzeltme": 0.416
+   },
+   "Soma": {
+    "enlem": 39.1855,
+    "boylam": 27.6094,
+    "hucre": 1055787,
+    "duzeltme": 1.209
+   },
+   "Turgutlu": {
+    "enlem": 38.4953,
+    "boylam": 27.6997,
+    "hucre": 1085051,
+    "duzeltme": 0.65
+   },
+   "Yunusemre": {
+    "enlem": 38.6602,
+    "boylam": 27.3384,
+    "hucre": 1076227,
+    "duzeltme": 1.2155
+   }
+  }
+ },
+ "Mardin": {
+  "slug": "mardin",
+  "merkez": {
+   "enlem": 37.3131,
+   "boylam": 40.7436,
+   "hucre": 1132813,
+   "duzeltme": -0.624,
+   "era5": {
+    "i": 509,
+    "j": 883,
+    "duzeltme": -1.989
+   }
+  },
+  "ilceler": {
+   "Artuklu": {
+    "enlem": 37.3131,
+    "boylam": 40.7436,
+    "hucre": 1132813,
+    "duzeltme": -0.624
+   },
+   "Dargeçit": {
+    "enlem": 37.5462,
+    "boylam": 41.7165,
+    "hucre": 1126808,
+    "duzeltme": -0.013
+   },
+   "Derik": {
+    "enlem": 37.3634,
+    "boylam": 40.2647,
+    "hucre": 1132809,
+    "duzeltme": 0.6435
+   },
+   "Kızıltepe": {
+    "enlem": 37.1884,
+    "boylam": 40.5772,
+    "hucre": 1141861,
+    "duzeltme": -0.2535
+   },
+   "Mazıdağı": {
+    "enlem": 37.478,
+    "boylam": 40.4815,
+    "hucre": 1126798,
+    "duzeltme": -0.3445
+   },
+   "Midyat": {
+    "enlem": 37.4191,
+    "boylam": 41.3391,
+    "hucre": 1129809,
+    "duzeltme": -0.2275
+   },
+   "Nusaybin": {
+    "enlem": 37.0703,
+    "boylam": 41.2146,
+    "hucre": 1144891,
+    "duzeltme": 0.0
+   },
+   "Ömerli": {
+    "enlem": 37.399,
+    "boylam": 40.9544,
+    "hucre": 1129806,
+    "duzeltme": -0.0325
+   },
+   "Savur": {
+    "enlem": 37.5354,
+    "boylam": 40.8788,
+    "hucre": 1126801,
+    "duzeltme": 0.546
+   },
+   "Yeşilli": {
+    "enlem": 37.3381,
+    "boylam": 40.8174,
+    "hucre": 1135826,
+    "duzeltme": 0.247
+   }
+  }
+ },
+ "Mersin": {
+  "slug": "mersin",
+  "merkez": {
+   "enlem": 36.812,
+   "boylam": 34.6389,
+   "hucre": 1153933,
+   "duzeltme": 0.2925,
+   "era5": {
+    "i": 507,
+    "j": 859,
+    "duzeltme": -0.078
+   }
+  },
+  "ilceler": {
+   "Akdeniz": {
+    "enlem": 36.8227,
+    "boylam": 34.6442,
+    "hucre": 1153933,
+    "duzeltme": 0.208
+   },
+   "Anamur": {
+    "enlem": 36.0751,
+    "boylam": 32.8369,
+    "hucre": 1187581,
+    "duzeltme": 0.897
+   },
+   "Aydıncık": {
+    "enlem": 36.1437,
+    "boylam": 33.3202,
+    "hucre": 1184505,
+    "duzeltme": 1.04
+   },
+   "Bozyazı": {
+    "enlem": 36.1048,
+    "boylam": 32.9743,
+    "kaynak": "OSM",
+    "hucre": 1187582,
+    "duzeltme": 0.468
+   },
+   "Çamlıyayla": {
+    "enlem": 37.1665,
+    "boylam": 34.593,
+    "hucre": 1141810,
+    "duzeltme": 0.858
+   },
+   "Erdemli": {
+    "enlem": 36.605,
+    "boylam": 34.3084,
+    "hucre": 1163063,
+    "duzeltme": 1.17
+   },
+   "Gülnar": {
+    "enlem": 36.3415,
+    "boylam": 33.3992,
+    "hucre": 1178357,
+    "duzeltme": -0.598
+   },
+   "Mezitli": {
+    "enlem": 36.7454,
+    "boylam": 34.5226,
+    "hucre": 1160016,
+    "duzeltme": 0.1755
+   },
+   "Mut": {
+    "enlem": 36.6439,
+    "boylam": 33.4389,
+    "hucre": 1163055,
+    "duzeltme": -0.234
+   },
+   "Silifke": {
+    "enlem": 36.3778,
+    "boylam": 33.9344,
+    "hucre": 1175293,
+    "duzeltme": 1.053
+   },
+   "Tarsus": {
+    "enlem": 36.9177,
+    "boylam": 34.8928,
+    "hucre": 1150898,
+    "duzeltme": 0.0065
+   },
+   "Toroslar": {
+    "enlem": 36.8297,
+    "boylam": 34.6132,
+    "hucre": 1153933,
+    "duzeltme": -0.0455
+   },
+   "Yenişehir": {
+    "enlem": 36.8,
+    "boylam": 34.5667,
+    "hucre": 1156972,
+    "duzeltme": 0.299
+   }
+  }
+ },
+ "Muğla": {
+  "slug": "mugla",
+  "merkez": {
+   "enlem": 37.2181,
+   "boylam": 28.3665,
+   "hucre": 1141758,
+   "duzeltme": 0.013,
+   "era5": {
+    "i": 509,
+    "j": 833,
+    "duzeltme": 0.728
+   }
+  },
+  "ilceler": {
+   "Bodrum": {
+    "enlem": 37.0383,
+    "boylam": 27.4292,
+    "hucre": 1144775,
+    "duzeltme": 0.702
+   },
+   "Dalaman": {
+    "enlem": 36.7659,
+    "boylam": 28.8028,
+    "hucre": 1159968,
+    "duzeltme": 0.6045
+   },
+   "Datça": {
+    "enlem": 36.7378,
+    "boylam": 27.6842,
+    "hucre": 1159958,
+    "duzeltme": 0.702
+   },
+   "Fethiye": {
+    "enlem": 36.6404,
+    "boylam": 29.1276,
+    "hucre": 1163019,
+    "duzeltme": 1.716
+   },
+   "Kavaklıdere": {
+    "enlem": 37.4446,
+    "boylam": 28.3628,
+    "hucre": 1129701,
+    "duzeltme": 0.7865
+   },
+   "Köyceğiz": {
+    "enlem": 36.922,
+    "boylam": 28.7179,
+    "hucre": 1150846,
+    "duzeltme": 1.0205
+   },
+   "Marmaris": {
+    "enlem": 36.855,
+    "boylam": 28.2742,
+    "hucre": 1153879,
+    "duzeltme": 1.482
+   },
+   "Menteşe": {
+    "enlem": 37.1167,
+    "boylam": 28.2667,
+    "hucre": 1141757,
+    "duzeltme": 0.2665
+   },
+   "Milas": {
+    "enlem": 37.3164,
+    "boylam": 27.7839,
+    "hucre": 1135717,
+    "duzeltme": 1.5405
+   },
+   "Ortaca": {
+    "enlem": 36.8391,
+    "boylam": 28.7646,
+    "hucre": 1153883,
+    "duzeltme": 0.377
+   },
+   "Seydikemer": {
+    "enlem": 36.6481,
+    "boylam": 29.3591,
+    "hucre": 1163021,
+    "duzeltme": 1.183
+   },
+   "Ula": {
+    "enlem": 37.1049,
+    "boylam": 28.4167,
+    "hucre": 1144783,
+    "duzeltme": -1.274
+   },
+   "Yatağan": {
+    "enlem": 37.3402,
+    "boylam": 28.1428,
+    "hucre": 1132707,
+    "duzeltme": 0.949
+   }
+  }
+ },
+ "Muş": {
+  "slug": "mus",
+  "merkez": {
+   "enlem": 38.7316,
+   "boylam": 41.4848,
+   "hucre": 1073410,
+   "duzeltme": 0.0,
+   "era5": {
+    "i": 515,
+    "j": 886,
+    "duzeltme": 1.612
+   }
+  },
+  "ilceler": {
+   "Bulanık": {
+    "enlem": 39.0866,
+    "boylam": 42.2716,
+    "hucre": 1058814,
+    "duzeltme": 0.0065
+   },
+   "Hasköy": {
+    "enlem": 38.6823,
+    "boylam": 41.6785,
+    "hucre": 1076344,
+    "duzeltme": 1.04
+   },
+   "Korkut": {
+    "enlem": 38.7339,
+    "boylam": 41.784,
+    "hucre": 1076345,
+    "duzeltme": -0.013
+   },
+   "Malazgirt": {
+    "enlem": 39.1465,
+    "boylam": 42.5354,
+    "hucre": 1058816,
+    "duzeltme": 0.143
+   },
+   "Muş Merkez": {
+    "enlem": 38.7316,
+    "boylam": 41.4848,
+    "hucre": 1073410,
+    "duzeltme": 0.0
+   },
+   "Varto": {
+    "enlem": 39.1737,
+    "boylam": 41.454,
+    "hucre": 1058807,
+    "duzeltme": 0.7475
+   }
+  }
+ },
+ "Nevşehir": {
+  "slug": "nevsehir",
+  "merkez": {
+   "enlem": 38.625,
+   "boylam": 34.7122,
+   "hucre": 1079223,
+   "duzeltme": 0.0585,
+   "era5": {
+    "i": 515,
+    "j": 859,
+    "duzeltme": -0.143
+   }
+  },
+  "ilceler": {
+   "Acıgöl": {
+    "enlem": 38.5503,
+    "boylam": 34.5092,
+    "hucre": 1082162,
+    "duzeltme": 0.4355
+   },
+   "Avanos": {
+    "enlem": 38.715,
+    "boylam": 34.8467,
+    "hucre": 1076288,
+    "duzeltme": 0.8645
+   },
+   "Derinkuyu": {
+    "enlem": 38.3751,
+    "boylam": 34.7342,
+    "hucre": 1091009,
+    "duzeltme": -0.0065
+   },
+   "Gülşehir": {
+    "enlem": 38.7459,
+    "boylam": 34.6252,
+    "hucre": 1073354,
+    "duzeltme": 0.8515
+   },
+   "Hacıbektaş": {
+    "enlem": 38.9408,
+    "boylam": 34.5577,
+    "hucre": 1067501,
+    "duzeltme": -0.494
+   },
+   "Kozaklı": {
+    "enlem": 39.2214,
+    "boylam": 34.8506,
+    "hucre": 1052941,
+    "duzeltme": 0.091
+   },
+   "Nevşehir Merkez": {
+    "enlem": 38.625,
+    "boylam": 34.7122,
+    "hucre": 1079223,
+    "duzeltme": 0.0585
+   },
+   "Ürgüp": {
+    "enlem": 38.6296,
+    "boylam": 34.912,
+    "hucre": 1079225,
+    "duzeltme": 1.4105
+   }
+  }
+ },
+ "Niğde": {
+  "slug": "nigde",
+  "merkez": {
+   "enlem": 37.9658,
+   "boylam": 34.6793,
+   "hucre": 1108807,
+   "duzeltme": 1.5795,
+   "era5": {
+    "i": 512,
+    "j": 859,
+    "duzeltme": 2.2685
+   }
+  },
+  "ilceler": {
+   "Altunhisar": {
+    "enlem": 37.9916,
+    "boylam": 34.3733,
+    "hucre": 1108805,
+    "duzeltme": -0.416
+   },
+   "Bor": {
+    "enlem": 37.8906,
+    "boylam": 34.5589,
+    "hucre": 1108806,
+    "duzeltme": 0.481
+   },
+   "Çamardı": {
+    "enlem": 37.8322,
+    "boylam": 34.9814,
+    "hucre": 1111790,
+    "duzeltme": 2.5415
+   },
+   "Çiftlik": {
+    "enlem": 38.1758,
+    "boylam": 34.4853,
+    "hucre": 1093964,
+    "duzeltme": 0.1885
+   },
+   "Niğde Merkez": {
+    "enlem": 37.9658,
+    "boylam": 34.6793,
+    "hucre": 1108807,
+    "duzeltme": 1.5795
+   },
+   "Ulukışla": {
+    "enlem": 37.5478,
+    "boylam": 34.4853,
+    "hucre": 1123747,
+    "duzeltme": -0.494
+   }
+  }
+ },
+ "Ordu": {
+  "slug": "ordu",
+  "merkez": {
+   "enlem": 40.9778,
+   "boylam": 37.8905,
+   "hucre": 984460,
+   "duzeltme": 1.0855,
+   "era5": {
+    "i": 524,
+    "j": 872,
+    "duzeltme": 1.8395
+   }
+  },
+  "ilceler": {
+   "Akkuş": {
+    "enlem": 40.7931,
+    "boylam": 37.0164,
+    "hucre": 992890,
+    "duzeltme": -0.1495
+   },
+   "Altınordu": {
+    "enlem": 40.984,
+    "boylam": 37.8735,
+    "hucre": 984460,
+    "duzeltme": 0.91
+   },
+   "Aybastı": {
+    "enlem": 40.6867,
+    "boylam": 37.3992,
+    "hucre": 992893,
+    "duzeltme": 0.806
+   },
+   "Çamaş": {
+    "enlem": 40.902,
+    "boylam": 37.5279,
+    "hucre": 987265,
+    "duzeltme": 0.1235
+   },
+   "Çatalpınar": {
+    "enlem": 40.879,
+    "boylam": 37.4535,
+    "hucre": 984456,
+    "duzeltme": 1.625
+   },
+   "Çaybaşı": {
+    "enlem": 41.0171,
+    "boylam": 37.098,
+    "hucre": 981649,
+    "duzeltme": -0.182
+   },
+   "Fatsa": {
+    "enlem": 41.0289,
+    "boylam": 37.4998,
+    "hucre": 981652,
+    "duzeltme": 1.1635
+   },
+   "Gölköy": {
+    "enlem": 40.6869,
+    "boylam": 37.6154,
+    "hucre": 992895,
+    "duzeltme": 1.2935
+   },
+   "Gülyalı": {
+    "enlem": 40.9615,
+    "boylam": 38.0494,
+    "hucre": 984461,
+    "duzeltme": 0.442
+   },
+   "Gürgentepe": {
+    "enlem": 40.7899,
+    "boylam": 37.6007,
+    "hucre": 992895,
+    "duzeltme": -1.625
+   },
+   "İkizce": {
+    "enlem": 41.0583,
+    "boylam": 37.0803,
+    "hucre": 978848,
+    "duzeltme": 0.8645
+   },
+   "Kabadüz": {
+    "enlem": 40.861,
+    "boylam": 37.8847,
+    "hucre": 987268,
+    "duzeltme": -0.468
+   },
+   "Kabataş": {
+    "enlem": 40.75,
+    "boylam": 37.45,
+    "hucre": 990077,
+    "duzeltme": 1.6705
+   },
+   "Korgan": {
+    "enlem": 40.8247,
+    "boylam": 37.3467,
+    "hucre": 990076,
+    "duzeltme": -0.052
+   },
+   "Kumru": {
+    "enlem": 40.8744,
+    "boylam": 37.2639,
+    "hucre": 984455,
+    "duzeltme": 0.2275
+   },
+   "Mesudiye": {
+    "enlem": 40.4545,
+    "boylam": 37.7735,
+    "hucre": 1007038,
+    "duzeltme": 0.923
+   },
+   "Perşembe": {
+    "enlem": 41.0656,
+    "boylam": 37.7714,
+    "hucre": 981654,
+    "duzeltme": 1.118
+   },
+   "Ulubey": {
+    "enlem": 40.8686,
+    "boylam": 37.754,
+    "hucre": 987267,
+    "duzeltme": -0.754
+   },
+   "Ünye": {
+    "enlem": 41.1405,
+    "boylam": 37.2885,
+    "hucre": 978850,
+    "duzeltme": 0.637
+   }
+  }
+ },
+ "Osmaniye": {
+  "slug": "osmaniye",
+  "merkez": {
+   "enlem": 37.0742,
+   "boylam": 36.2478,
+   "hucre": 1144849,
+   "duzeltme": 1.6445,
+   "era5": {
+    "i": 508,
+    "j": 865,
+    "duzeltme": 2.8015
+   }
+  },
+  "ilceler": {
+   "Bahçe": {
+    "enlem": 37.1972,
+    "boylam": 36.5766,
+    "hucre": 1138806,
+    "duzeltme": 0.4225
+   },
+   "Düziçi": {
+    "enlem": 37.2422,
+    "boylam": 36.4548,
+    "hucre": 1135789,
+    "duzeltme": -0.0845
+   },
+   "Hasanbeyli": {
+    "enlem": 37.1284,
+    "boylam": 36.5461,
+    "hucre": 1141827,
+    "duzeltme": 1.2155
+   },
+   "Kadirli": {
+    "enlem": 37.3739,
+    "boylam": 36.0961,
+    "hucre": 1132774,
+    "duzeltme": 0.494
+   },
+   "Osmaniye Merkez": {
+    "enlem": 37.0742,
+    "boylam": 36.2478,
+    "hucre": 1144849,
+    "duzeltme": 1.6445
+   },
+   "Sumbas": {
+    "enlem": 37.4513,
+    "boylam": 36.0235,
+    "hucre": 1129765,
+    "duzeltme": -0.117
+   },
+   "Toprakkale": {
+    "enlem": 37.0686,
+    "boylam": 36.1466,
+    "hucre": 1144848,
+    "duzeltme": 0.052
+   }
+  }
+ },
+ "Rize": {
+  "slug": "rize",
+  "merkez": {
+   "enlem": 41.0208,
+   "boylam": 40.5219,
+   "hucre": 981675,
+   "duzeltme": -0.078,
+   "era5": {
+    "i": 524,
+    "j": 882,
+    "duzeltme": 3.939
+   }
+  },
+  "ilceler": {
+   "Ardeşen": {
+    "enlem": 41.1906,
+    "boylam": 40.9793,
+    "hucre": 976082,
+    "duzeltme": 1.3975
+   },
+   "Çamlıhemşin": {
+    "enlem": 41.0476,
+    "boylam": 41.0,
+    "hucre": 978879,
+    "duzeltme": 1.261
+   },
+   "Çayeli": {
+    "enlem": 41.0861,
+    "boylam": 40.7221,
+    "hucre": 978877,
+    "duzeltme": 2.002
+   },
+   "Derepazarı": {
+    "enlem": 41.024,
+    "boylam": 40.4233,
+    "hucre": 981675,
+    "duzeltme": 0.273
+   },
+   "Fındıklı": {
+    "enlem": 41.269,
+    "boylam": 41.14,
+    "hucre": 973291,
+    "duzeltme": 1.755
+   },
+   "Güneysu": {
+    "enlem": 40.9813,
+    "boylam": 40.6046,
+    "hucre": 981676,
+    "duzeltme": -0.3315
+   },
+   "Hemşin": {
+    "enlem": 41.0478,
+    "boylam": 40.8984,
+    "hucre": 978878,
+    "duzeltme": 0.5785
+   },
+   "İkizdere": {
+    "enlem": 40.7748,
+    "boylam": 40.5523,
+    "hucre": 987289,
+    "duzeltme": 1.2805
+   },
+   "İyidere": {
+    "enlem": 41.0119,
+    "boylam": 40.3618,
+    "hucre": 981675,
+    "duzeltme": 0.2795
+   },
+   "Kalkandere": {
+    "enlem": 40.9205,
+    "boylam": 40.4369,
+    "hucre": 984479,
+    "duzeltme": -0.3835
+   },
+   "Pazar": {
+    "enlem": 41.1802,
+    "boylam": 40.8866,
+    "hucre": 976081,
+    "duzeltme": 0.9295
+   },
+   "Rize Merkez": {
+    "enlem": 41.0208,
+    "boylam": 40.5219,
+    "hucre": 981675,
+    "duzeltme": -0.078
+   }
+  }
+ },
+ "Sakarya": {
+  "slug": "sakarya",
+  "merkez": {
+   "enlem": 40.7806,
+   "boylam": 30.4033,
+   "hucre": 992838,
+   "duzeltme": 0.091,
+   "era5": {
+    "i": 523,
+    "j": 842,
+    "duzeltme": 1.9955
+   }
+  },
+  "ilceler": {
+   "Adapazarı": {
+    "enlem": 40.7806,
+    "boylam": 30.4033,
+    "hucre": 992838,
+    "duzeltme": 0.091
+   },
+   "Akyazı": {
+    "enlem": 40.685,
+    "boylam": 30.6222,
+    "hucre": 992840,
+    "duzeltme": -0.221
+   },
+   "Arifiye": {
+    "enlem": 40.7004,
+    "boylam": 30.3508,
+    "hucre": 992838,
+    "duzeltme": -0.117
+   },
+   "Erenler": {
+    "enlem": 40.7564,
+    "boylam": 30.4109,
+    "kaynak": "OSM",
+    "hucre": 992838,
+    "duzeltme": 0.0975
+   },
+   "Ferizli": {
+    "enlem": 40.9408,
+    "boylam": 30.4858,
+    "hucre": 984402,
+    "duzeltme": 0.5265
+   },
+   "Geyve": {
+    "enlem": 40.5075,
+    "boylam": 30.2925,
+    "hucre": 1001310,
+    "duzeltme": 2.4895
+   },
+   "Hendek": {
+    "enlem": 40.7994,
+    "boylam": 30.7481,
+    "hucre": 990024,
+    "duzeltme": -0.2795
+   },
+   "Karapürçek": {
+    "enlem": 40.6419,
+    "boylam": 30.5394,
+    "hucre": 995660,
+    "duzeltme": 0.6045
+   },
+   "Karasu": {
+    "enlem": 41.1044,
+    "boylam": 30.6966,
+    "hucre": 978799,
+    "duzeltme": 0.2535
+   },
+   "Kaynarca": {
+    "enlem": 41.0308,
+    "boylam": 30.3075,
+    "hucre": 981596,
+    "duzeltme": 0.351
+   },
+   "Kocaali": {
+    "enlem": 41.0534,
+    "boylam": 30.8528,
+    "hucre": 981600,
+    "duzeltme": 1.3455
+   },
+   "Pamukova": {
+    "enlem": 40.5081,
+    "boylam": 30.1673,
+    "hucre": 1004142,
+    "duzeltme": 1.3325
+   },
+   "Sapanca": {
+    "enlem": 40.6914,
+    "boylam": 30.2674,
+    "hucre": 992838,
+    "duzeltme": 0.0325
+   },
+   "Serdivan": {
+    "enlem": 40.7738,
+    "boylam": 30.3801,
+    "hucre": 992838,
+    "duzeltme": 0.13
+   },
+   "Söğütlü": {
+    "enlem": 40.9059,
+    "boylam": 30.4745,
+    "hucre": 987210,
+    "duzeltme": 0.065
+   },
+   "Taraklı": {
+    "enlem": 40.3969,
+    "boylam": 30.4928,
+    "hucre": 1006980,
+    "duzeltme": 1.5925
+   }
+  }
+ },
+ "Samsun": {
+  "slug": "samsun",
+  "merkez": {
+   "enlem": 41.2798,
+   "boylam": 36.3361,
+   "hucre": 970465,
+   "duzeltme": 0.7995,
+   "era5": {
+    "i": 525,
+    "j": 865,
+    "duzeltme": 2.1515
+   }
+  },
+  "ilceler": {
+   "19 Mayıs": {
+    "enlem": 41.5011,
+    "boylam": 36.0689,
+    "hucre": 962122,
+    "duzeltme": 0.7085
+   },
+   "Alaçam": {
+    "enlem": 41.6056,
+    "boylam": 35.5981,
+    "hucre": 959346,
+    "duzeltme": 2.197
+   },
+   "Asarcık": {
+    "enlem": 41.0356,
+    "boylam": 36.2356,
+    "hucre": 981642,
+    "duzeltme": 0.2015
+   },
+   "Atakum": {
+    "enlem": 41.3532,
+    "boylam": 36.193,
+    "hucre": 967680,
+    "duzeltme": 0.0715
+   },
+   "Ayvacık": {
+    "enlem": 40.9911,
+    "boylam": 36.6314,
+    "hucre": 978845,
+    "duzeltme": 0.7735
+   },
+   "Bafra": {
+    "enlem": 41.5679,
+    "boylam": 35.9031,
+    "hucre": 962121,
+    "duzeltme": 0.52
+   },
+   "Canik": {
+    "enlem": 41.2671,
+    "boylam": 36.3556,
+    "kaynak": "OSM",
+    "hucre": 973254,
+    "duzeltme": 1.6705
+   },
+   "Çarşamba": {
+    "enlem": 41.1989,
+    "boylam": 36.7219,
+    "hucre": 973257,
+    "duzeltme": -0.1885
+   },
+   "Havza": {
+    "enlem": 40.9706,
+    "boylam": 35.6622,
+    "hucre": 984442,
+    "duzeltme": 0.5265
+   },
+   "İlkadım": {
+    "enlem": 41.2873,
+    "boylam": 36.2905,
+    "hucre": 970465,
+    "duzeltme": 0.819
+   },
+   "Kavak": {
+    "enlem": 41.0783,
+    "boylam": 36.0425,
+    "hucre": 978840,
+    "duzeltme": 0.5395
+   },
+   "Ladik": {
+    "enlem": 40.9106,
+    "boylam": 35.8919,
+    "hucre": 984444,
+    "duzeltme": 0.9815
+   },
+   "Salıpazarı": {
+    "enlem": 41.084,
+    "boylam": 36.8304,
+    "hucre": 976050,
+    "duzeltme": 0.117
+   },
+   "Tekkeköy": {
+    "enlem": 41.2117,
+    "boylam": 36.46,
+    "hucre": 973255,
+    "duzeltme": 0.611
+   },
+   "Terme": {
+    "enlem": 41.2092,
+    "boylam": 36.9739,
+    "hucre": 973259,
+    "duzeltme": -0.182
+   },
+   "Vezirköprü": {
+    "enlem": 41.1436,
+    "boylam": 35.4547,
+    "hucre": 976039,
+    "duzeltme": 0.3185
+   },
+   "Yakakent": {
+    "enlem": 41.6325,
+    "boylam": 35.5289,
+    "hucre": 959346,
+    "duzeltme": 2.379
+   }
+  }
+ },
+ "Şanlıurfa": {
+  "slug": "sanliurfa",
+  "merkez": {
+   "enlem": 37.1671,
+   "boylam": 38.7939,
+   "hucre": 1141846,
+   "duzeltme": 0.3965,
+   "era5": {
+    "i": 509,
+    "j": 875,
+    "duzeltme": 1.0725
+   }
+  },
+  "ilceler": {
+   "Akçakale": {
+    "enlem": 36.7111,
+    "boylam": 38.9475,
+    "hucre": 1160054,
+    "duzeltme": -0.039
+   },
+   "Birecik": {
+    "enlem": 37.0258,
+    "boylam": 37.9784,
+    "hucre": 1147892,
+    "duzeltme": 0.3575
+   },
+   "Bozova": {
+    "enlem": 37.3625,
+    "boylam": 38.5267,
+    "hucre": 1132794,
+    "duzeltme": 0.208
+   },
+   "Ceylanpınar": {
+    "enlem": 36.8472,
+    "boylam": 40.05,
+    "hucre": 1153978,
+    "duzeltme": 0.0715
+   },
+   "Eyyübiye": {
+    "enlem": 37.1481,
+    "boylam": 38.7825,
+    "kaynak": "OSM",
+    "hucre": 1141846,
+    "duzeltme": 0.507
+   },
+   "Halfeti": {
+    "enlem": 37.2453,
+    "boylam": 37.8687,
+    "hucre": 1138818,
+    "duzeltme": 1.066
+   },
+   "Haliliye": {
+    "enlem": 37.1671,
+    "boylam": 38.7939,
+    "hucre": 1141846,
+    "duzeltme": 0.3965
+   },
+   "Harran": {
+    "enlem": 36.86,
+    "boylam": 39.0314,
+    "hucre": 1153970,
+    "duzeltme": 0.013
+   },
+   "Hilvan": {
+    "enlem": 37.5869,
+    "boylam": 38.955,
+    "hucre": 1123785,
+    "duzeltme": 0.1495
+   },
+   "Karaköprü": {
+    "enlem": 37.2036,
+    "boylam": 38.7994,
+    "hucre": 1141846,
+    "duzeltme": 0.0195
+   },
+   "Siverek": {
+    "enlem": 37.755,
+    "boylam": 39.3167,
+    "hucre": 1117799,
+    "duzeltme": -0.065
+   },
+   "Suruç": {
+    "enlem": 36.9761,
+    "boylam": 38.4253,
+    "hucre": 1150928,
+    "duzeltme": -0.026
+   },
+   "Viranşehir": {
+    "enlem": 37.2235,
+    "boylam": 39.7552,
+    "hucre": 1138834,
+    "duzeltme": 0.039
+   }
+  }
+ },
+ "Siirt": {
+  "slug": "siirt",
+  "merkez": {
+   "enlem": 37.9293,
+   "boylam": 41.9413,
+   "hucre": 1108867,
+   "duzeltme": -0.6435,
+   "era5": {
+    "i": 512,
+    "j": 888,
+    "duzeltme": 1.352
+   }
+  },
+  "ilceler": {
+   "Baykan": {
+    "enlem": 38.1575,
+    "boylam": 41.7733,
+    "hucre": 1099948,
+    "duzeltme": 0.7085
+   },
+   "Eruh": {
+    "enlem": 37.7491,
+    "boylam": 42.1796,
+    "hucre": 1114834,
+    "duzeltme": 0.689
+   },
+   "Kurtalan": {
+    "enlem": 37.9253,
+    "boylam": 41.6849,
+    "hucre": 1108865,
+    "duzeltme": 0.858
+   },
+   "Pervari": {
+    "enlem": 37.9357,
+    "boylam": 42.5493,
+    "hucre": 1108872,
+    "duzeltme": 2.8275
+   },
+   "Siirt Merkez": {
+    "enlem": 37.9293,
+    "boylam": 41.9413,
+    "hucre": 1108867,
+    "duzeltme": -0.6435
+   },
+   "Şirvan": {
+    "enlem": 38.0625,
+    "boylam": 42.0252,
+    "hucre": 1102919,
+    "duzeltme": 0.8255
+   },
+   "Tillo": {
+    "enlem": 37.9491,
+    "boylam": 42.0121,
+    "hucre": 1108868,
+    "duzeltme": -1.781
+   }
+  }
+ },
+ "Sinop": {
+  "slug": "sinop",
+  "merkez": {
+   "enlem": 42.0268,
+   "boylam": 35.1625,
+   "hucre": 945540,
+   "duzeltme": -0.26,
+   "era5": {
+    "i": 528,
+    "j": 861,
+    "duzeltme": -0.598
+   }
+  },
+  "ilceler": {
+   "Ayancık": {
+    "enlem": 41.9447,
+    "boylam": 34.5861,
+    "hucre": 945536,
+    "duzeltme": 0.9685
+   },
+   "Boyabat": {
+    "enlem": 41.4689,
+    "boylam": 34.7667,
+    "hucre": 964889,
+    "duzeltme": -0.0585
+   },
+   "Dikmen": {
+    "enlem": 41.65,
+    "boylam": 35.2667,
+    "hucre": 956575,
+    "duzeltme": 2.795
+   },
+   "Durağan": {
+    "enlem": 41.4158,
+    "boylam": 35.0544,
+    "hucre": 967671,
+    "duzeltme": 1.7095
+   },
+   "Erfelek": {
+    "enlem": 41.8793,
+    "boylam": 34.9184,
+    "hucre": 945539,
+    "duzeltme": -0.3445
+   },
+   "Gerze": {
+    "enlem": 41.8036,
+    "boylam": 35.2011,
+    "hucre": 948293,
+    "duzeltme": 0.39
+   },
+   "Saraydüzü": {
+    "enlem": 41.3287,
+    "boylam": 34.8469,
+    "hucre": 967670,
+    "duzeltme": -0.3575
+   },
+   "Sinop Merkez": {
+    "enlem": 42.0268,
+    "boylam": 35.1625,
+    "hucre": 945540,
+    "duzeltme": -0.26
+   },
+   "Türkeli": {
+    "enlem": 41.9476,
+    "boylam": 34.3386,
+    "hucre": 945535,
+    "duzeltme": 1.5145
+   }
+  }
+ },
+ "Şırnak": {
+  "slug": "sirnak",
+  "merkez": {
+   "enlem": 37.5139,
+   "boylam": 42.4543,
+   "hucre": 1126814,
+   "duzeltme": -0.923,
+   "era5": {
+    "i": 510,
+    "j": 890,
+    "duzeltme": -0.286
+   }
+  },
+  "ilceler": {
+   "Beytüşşebap": {
+    "enlem": 37.5632,
+    "boylam": 43.1658,
+    "hucre": 1126820,
+    "duzeltme": 2.5805
+   },
+   "Cizre": {
+    "enlem": 37.3302,
+    "boylam": 42.1848,
+    "hucre": 1132825,
+    "duzeltme": 0.7735
+   },
+   "Güçlükonak": {
+    "enlem": 37.4696,
+    "boylam": 41.9059,
+    "hucre": 1129814,
+    "duzeltme": -0.611
+   },
+   "İdil": {
+    "enlem": 37.3348,
+    "boylam": 41.8894,
+    "hucre": 1135835,
+    "duzeltme": -0.1365
+   },
+   "Silopi": {
+    "enlem": 37.2438,
+    "boylam": 42.4635,
+    "hucre": 1138856,
+    "duzeltme": -0.0715
+   },
+   "Şırnak Merkez": {
+    "enlem": 37.5139,
+    "boylam": 42.4543,
+    "hucre": 1126814,
+    "duzeltme": -0.923
+   },
+   "Uludere": {
+    "enlem": 37.4407,
+    "boylam": 42.8524,
+    "hucre": 1132830,
+    "duzeltme": -0.3055
+   }
+  }
+ },
+ "Sivas": {
+  "slug": "sivas",
+  "merkez": {
+   "enlem": 39.7483,
+   "boylam": 37.0161,
+   "hucre": 1032740,
+   "duzeltme": 0.9295,
+   "era5": {
+    "i": 519,
+    "j": 868,
+    "duzeltme": 1.1895
+   }
+  },
+  "ilceler": {
+   "Akıncılar": {
+    "enlem": 40.0717,
+    "boylam": 38.3433,
+    "hucre": 1018428,
+    "duzeltme": -0.689
+   },
+   "Altınyayla": {
+    "enlem": 39.2725,
+    "boylam": 36.751,
+    "hucre": 1050056,
+    "duzeltme": 0.6825
+   },
+   "Divriği": {
+    "enlem": 39.371,
+    "boylam": 38.1137,
+    "hucre": 1050067,
+    "duzeltme": 1.9305
+   },
+   "Doğanşar": {
+    "enlem": 40.2084,
+    "boylam": 37.5312,
+    "hucre": 1012721,
+    "duzeltme": 0.7995
+   },
+   "Gemerek": {
+    "enlem": 39.1834,
+    "boylam": 36.0719,
+    "hucre": 1055855,
+    "duzeltme": -0.169
+   },
+   "Gölova": {
+    "enlem": 40.0619,
+    "boylam": 38.6067,
+    "hucre": 1018430,
+    "duzeltme": 0.611
+   },
+   "Gürün": {
+    "enlem": 38.7223,
+    "boylam": 37.271,
+    "hucre": 1076308,
+    "duzeltme": 2.3465
+   },
+   "Hafik": {
+    "enlem": 39.8564,
+    "boylam": 37.3864,
+    "hucre": 1029870,
+    "duzeltme": 0.5265
+   },
+   "İmranlı": {
+    "enlem": 39.8754,
+    "boylam": 38.1136,
+    "hucre": 1029876,
+    "duzeltme": 0.2145
+   },
+   "Kangal": {
+    "enlem": 39.2335,
+    "boylam": 37.3911,
+    "hucre": 1055866,
+    "duzeltme": 0.312
+   },
+   "Koyulhisar": {
+    "enlem": 40.3018,
+    "boylam": 37.8234,
+    "hucre": 1009879,
+    "duzeltme": 3.2955
+   },
+   "Şarkışla": {
+    "enlem": 39.3519,
+    "boylam": 36.4098,
+    "hucre": 1050053,
+    "duzeltme": 0.6695
+   },
+   "Sivas Merkez": {
+    "enlem": 39.7483,
+    "boylam": 37.0161,
+    "hucre": 1032740,
+    "duzeltme": 0.9295
+   },
+   "Suşehri": {
+    "enlem": 40.16,
+    "boylam": 38.0841,
+    "hucre": 1015574,
+    "duzeltme": 0.247
+   },
+   "Ulaş": {
+    "enlem": 39.4449,
+    "boylam": 37.039,
+    "hucre": 1047162,
+    "duzeltme": 0.9815
+   },
+   "Yıldızeli": {
+    "enlem": 39.8664,
+    "boylam": 36.5989,
+    "hucre": 1029864,
+    "duzeltme": 1.3585
+   },
+   "Zara": {
+    "enlem": 39.8978,
+    "boylam": 37.7583,
+    "hucre": 1027005,
+    "duzeltme": 0.533
+   }
+  }
+ },
+ "Tekirdağ": {
+  "slug": "tekirdag",
+  "merkez": {
+   "enlem": 40.9781,
+   "boylam": 27.511,
+   "hucre": 981574,
+   "duzeltme": 0.6045,
+   "era5": {
+    "i": 524,
+    "j": 830,
+    "duzeltme": 0.338
+   }
+  },
+  "ilceler": {
+   "Çerkezköy": {
+    "enlem": 41.2863,
+    "boylam": 27.9994,
+    "hucre": 970401,
+    "duzeltme": 0.117
+   },
+   "Çorlu": {
+    "enlem": 41.1607,
+    "boylam": 27.8009,
+    "hucre": 975980,
+    "duzeltme": -0.1755
+   },
+   "Ergene": {
+    "enlem": 41.1877,
+    "boylam": 27.7678,
+    "kaynak": "OSM",
+    "hucre": 975980,
+    "duzeltme": 0.065
+   },
+   "Hayrabolu": {
+    "enlem": 41.2131,
+    "boylam": 27.1069,
+    "hucre": 973182,
+    "duzeltme": 0.208
+   },
+   "Kapaklı": {
+    "enlem": 41.3291,
+    "boylam": 27.9806,
+    "hucre": 970401,
+    "duzeltme": -0.1105
+   },
+   "Malkara": {
+    "enlem": 40.891,
+    "boylam": 26.902,
+    "hucre": 987182,
+    "duzeltme": -0.741
+   },
+   "Marmaraereğlisi": {
+    "enlem": 40.9691,
+    "boylam": 27.955,
+    "hucre": 981578,
+    "duzeltme": 0.065
+   },
+   "Muratlı": {
+    "enlem": 41.1722,
+    "boylam": 27.4992,
+    "hucre": 975978,
+    "duzeltme": 0.3445
+   },
+   "Saray": {
+    "enlem": 41.4425,
+    "boylam": 27.9206,
+    "hucre": 964836,
+    "duzeltme": 0.2925
+   },
+   "Şarköy": {
+    "enlem": 40.614,
+    "boylam": 27.1156,
+    "hucre": 995633,
+    "duzeltme": 0.9685
+   },
+   "Süleymanpaşa": {
+    "enlem": 40.9781,
+    "boylam": 27.511,
+    "hucre": 981574,
+    "duzeltme": 0.6045
+   }
+  }
+ },
+ "Tokat": {
+  "slug": "tokat",
+  "merkez": {
+   "enlem": 40.3139,
+   "boylam": 36.5544,
+   "hucre": 1009869,
+   "duzeltme": 2.366,
+   "era5": {
+    "i": 521,
+    "j": 866,
+    "duzeltme": 3.4255
+   }
+  },
+  "ilceler": {
+   "Almus": {
+    "enlem": 40.3758,
+    "boylam": 36.9044,
+    "hucre": 1007031,
+    "duzeltme": 0.897
+   },
+   "Artova": {
+    "enlem": 40.1158,
+    "boylam": 36.3001,
+    "hucre": 1018412,
+    "duzeltme": 0.9295
+   },
+   "Başçiftlik": {
+    "enlem": 40.5469,
+    "boylam": 37.1692,
+    "hucre": 1001365,
+    "duzeltme": 0.065
+   },
+   "Erbaa": {
+    "enlem": 40.6689,
+    "boylam": 36.5675,
+    "hucre": 995707,
+    "duzeltme": 1.768
+   },
+   "Niksar": {
+    "enlem": 40.5917,
+    "boylam": 36.9517,
+    "hucre": 998534,
+    "duzeltme": 1.7355
+   },
+   "Pazar": {
+    "enlem": 40.2765,
+    "boylam": 36.2835,
+    "hucre": 1009866,
+    "duzeltme": 0.7865
+   },
+   "Reşadiye": {
+    "enlem": 40.3919,
+    "boylam": 37.3375,
+    "hucre": 1007034,
+    "duzeltme": 2.8535
+   },
+   "Sulusaray": {
+    "enlem": 39.9939,
+    "boylam": 36.084,
+    "hucre": 1024127,
+    "duzeltme": 1.027
+   },
+   "Tokat Merkez": {
+    "enlem": 40.3139,
+    "boylam": 36.5544,
+    "hucre": 1009869,
+    "duzeltme": 2.366
+   },
+   "Turhal": {
+    "enlem": 40.3875,
+    "boylam": 36.0811,
+    "hucre": 1007025,
+    "duzeltme": 0.559
+   },
+   "Yeşilyurt": {
+    "enlem": 40.0064,
+    "boylam": 36.2207,
+    "hucre": 1024128,
+    "duzeltme": 0.8385
+   },
+   "Zile": {
+    "enlem": 40.3031,
+    "boylam": 35.8864,
+    "hucre": 1009864,
+    "duzeltme": 0.572
+   }
+  }
+ },
+ "Trabzon": {
+  "slug": "trabzon",
+  "merkez": {
+   "enlem": 41.005,
+   "boylam": 39.7269,
+   "hucre": 984474,
+   "duzeltme": 1.9435,
+   "era5": {
+    "i": 524,
+    "j": 879,
+    "duzeltme": 2.249
+   }
+  },
+  "ilceler": {
+   "Akçaabat": {
+    "enlem": 41.0212,
+    "boylam": 39.5715,
+    "hucre": 981668,
+    "duzeltme": 2.2945
+   },
+   "Araklı": {
+    "enlem": 40.9385,
+    "boylam": 40.0584,
+    "hucre": 984476,
+    "duzeltme": 0.7995
+   },
+   "Arsin": {
+    "enlem": 40.9527,
+    "boylam": 39.9267,
+    "hucre": 984476,
+    "duzeltme": 0.78
+   },
+   "Beşikdüzü": {
+    "enlem": 41.052,
+    "boylam": 39.2329,
+    "hucre": 981665,
+    "duzeltme": 2.0345
+   },
+   "Çarşıbaşı": {
+    "enlem": 41.0828,
+    "boylam": 39.3828,
+    "hucre": 978867,
+    "duzeltme": 0.9295
+   },
+   "Çaykara": {
+    "enlem": 40.7427,
+    "boylam": 40.2317,
+    "hucre": 990099,
+    "duzeltme": 1.2675
+   },
+   "Dernekpazarı": {
+    "enlem": 40.7966,
+    "boylam": 40.2446,
+    "hucre": 987286,
+    "duzeltme": 0.4355
+   },
+   "Düzköy": {
+    "enlem": 40.8746,
+    "boylam": 39.4154,
+    "hucre": 984472,
+    "duzeltme": 0.6045
+   },
+   "Hayrat": {
+    "enlem": 40.8853,
+    "boylam": 40.365,
+    "hucre": 984479,
+    "duzeltme": -0.026
+   },
+   "Köprübaşı": {
+    "enlem": 40.8069,
+    "boylam": 40.1144,
+    "hucre": 987285,
+    "duzeltme": -0.429
+   },
+   "Maçka": {
+    "enlem": 40.8107,
+    "boylam": 39.6046,
+    "hucre": 987282,
+    "duzeltme": 1.625
+   },
+   "Of": {
+    "enlem": 40.9406,
+    "boylam": 40.2592,
+    "hucre": 984478,
+    "duzeltme": 0.6825
+   },
+   "Ortahisar": {
+    "enlem": 41.005,
+    "boylam": 39.7269,
+    "hucre": 984474,
+    "duzeltme": 1.9435
+   },
+   "Şalpazarı": {
+    "enlem": 40.9383,
+    "boylam": 39.1901,
+    "hucre": 984469,
+    "duzeltme": 0.9165
+   },
+   "Sürmene": {
+    "enlem": 40.9059,
+    "boylam": 40.1279,
+    "hucre": 987285,
+    "duzeltme": 1.6705
+   },
+   "Tonya": {
+    "enlem": 40.884,
+    "boylam": 39.2849,
+    "hucre": 984470,
+    "duzeltme": 0.338
+   },
+   "Vakfıkebir": {
+    "enlem": 41.0458,
+    "boylam": 39.2764,
+    "hucre": 981666,
+    "duzeltme": 2.73
+   },
+   "Yomra": {
+    "enlem": 40.9533,
+    "boylam": 39.8555,
+    "hucre": 984475,
+    "duzeltme": 1.2545
+   }
+  }
+ },
+ "Tunceli": {
+  "slug": "tunceli",
+  "merkez": {
+   "enlem": 39.0992,
+   "boylam": 39.5435,
+   "hucre": 1058792,
+   "duzeltme": 2.47,
+   "era5": {
+    "i": 516,
+    "j": 878,
+    "duzeltme": 2.236
+   }
+  },
+  "ilceler": {
+   "Çemişgezek": {
+    "enlem": 39.0554,
+    "boylam": 38.9075,
+    "hucre": 1061699,
+    "duzeltme": 1.0725
+   },
+   "Hozat": {
+    "enlem": 39.1003,
+    "boylam": 39.2082,
+    "hucre": 1058789,
+    "duzeltme": 1.5795
+   },
+   "Mazgirt": {
+    "enlem": 39.0178,
+    "boylam": 39.6006,
+    "hucre": 1061705,
+    "duzeltme": -1.586
+   },
+   "Nazımiye": {
+    "enlem": 39.1799,
+    "boylam": 39.8284,
+    "hucre": 1055886,
+    "duzeltme": 0.3055
+   },
+   "Ovacık": {
+    "enlem": 39.3526,
+    "boylam": 39.2089,
+    "hucre": 1050076,
+    "duzeltme": 1.742
+   },
+   "Pertek": {
+    "enlem": 38.8657,
+    "boylam": 39.3227,
+    "hucre": 1070464,
+    "duzeltme": 1.365
+   },
+   "Pülümür": {
+    "enlem": 39.4876,
+    "boylam": 39.8991,
+    "kaynak": "OSM",
+    "hucre": 1041404,
+    "duzeltme": 1.2155
+   },
+   "Tunceli Merkez": {
+    "enlem": 39.0992,
+    "boylam": 39.5435,
+    "hucre": 1058792,
+    "duzeltme": 2.47
+   }
+  }
+ },
+ "Uşak": {
+  "slug": "usak",
+  "merkez": {
+   "enlem": 38.6735,
+   "boylam": 29.4058,
+   "hucre": 1079180,
+   "duzeltme": 0.104,
+   "era5": {
+    "i": 515,
+    "j": 838,
+    "duzeltme": 0.702
+   }
+  },
+  "ilceler": {
+   "Banaz": {
+    "enlem": 38.7371,
+    "boylam": 29.7519,
+    "hucre": 1076247,
+    "duzeltme": 0.6045
+   },
+   "Eşme": {
+    "enlem": 38.3998,
+    "boylam": 28.969,
+    "hucre": 1090962,
+    "duzeltme": 0.3965
+   },
+   "Karahallı": {
+    "enlem": 38.3208,
+    "boylam": 29.5303,
+    "hucre": 1093923,
+    "duzeltme": 0.3055
+   },
+   "Sivaslı": {
+    "enlem": 38.4994,
+    "boylam": 29.6836,
+    "hucre": 1085067,
+    "duzeltme": 0.923
+   },
+   "Ulubey": {
+    "enlem": 38.4199,
+    "boylam": 29.2913,
+    "hucre": 1088012,
+    "duzeltme": 0.156
+   },
+   "Uşak Merkez": {
+    "enlem": 38.6735,
+    "boylam": 29.4058,
+    "hucre": 1079180,
+    "duzeltme": 0.104
+   }
+  }
+ },
+ "Van": {
+  "slug": "van",
+  "merkez": {
+   "enlem": 38.4946,
+   "boylam": 43.3832,
+   "hucre": 1085179,
+   "duzeltme": 0.39,
+   "era5": {
+    "i": 514,
+    "j": 894,
+    "duzeltme": 2.0085
+   }
+  },
+  "ilceler": {
+   "Bahçesaray": {
+    "enlem": 38.1246,
+    "boylam": 42.7983,
+    "hucre": 1102924,
+    "duzeltme": 0.6435
+   },
+   "Başkale": {
+    "enlem": 38.0453,
+    "boylam": 44.0172,
+    "hucre": 1105908,
+    "duzeltme": -0.0325
+   },
+   "Çaldıran": {
+    "enlem": 39.1432,
+    "boylam": 43.9107,
+    "hucre": 1058827,
+    "duzeltme": -0.078
+   },
+   "Çatak": {
+    "enlem": 38.0029,
+    "boylam": 43.0524,
+    "hucre": 1105900,
+    "duzeltme": 3.2045
+   },
+   "Edremit": {
+    "enlem": 38.4207,
+    "boylam": 43.2589,
+    "hucre": 1088127,
+    "duzeltme": 0.1495
+   },
+   "Erciş": {
+    "enlem": 39.0259,
+    "boylam": 43.3596,
+    "hucre": 1061735,
+    "duzeltme": 0.2015
+   },
+   "Gevaş": {
+    "enlem": 38.2921,
+    "boylam": 43.1019,
+    "hucre": 1091079,
+    "duzeltme": 0.8255
+   },
+   "Gürpınar": {
+    "enlem": 38.3237,
+    "boylam": 43.4099,
+    "hucre": 1091080,
+    "duzeltme": 0.7865
+   },
+   "İpekyolu": {
+    "enlem": 38.4946,
+    "boylam": 43.3832,
+    "hucre": 1085179,
+    "duzeltme": 0.39
+   },
+   "Muradiye": {
+    "enlem": 38.9857,
+    "boylam": 43.7531,
+    "hucre": 1064655,
+    "duzeltme": 2.7105
+   },
+   "Özalp": {
+    "enlem": 38.6546,
+    "boylam": 43.9887,
+    "hucre": 1076363,
+    "duzeltme": 0.7605
+   },
+   "Saray": {
+    "enlem": 38.6469,
+    "boylam": 44.1612,
+    "hucre": 1076364,
+    "duzeltme": 0.2925
+   },
+   "Tuşba": {
+    "enlem": 38.5167,
+    "boylam": 43.3167,
+    "hucre": 1082234,
+    "duzeltme": 0.2925
+   }
+  }
+ },
+ "Yalova": {
+  "slug": "yalova",
+  "merkez": {
+   "enlem": 40.655,
+   "boylam": 29.2769,
+   "hucre": 995650,
+   "duzeltme": 0.377,
+   "era5": {
+    "i": 523,
+    "j": 837,
+    "duzeltme": 1.014
+   }
+  },
+  "ilceler": {
+   "Altınova": {
+    "enlem": 40.6949,
+    "boylam": 29.5099,
+    "hucre": 995651,
+    "duzeltme": 0.7215
+   },
+   "Armutlu": {
+    "enlem": 40.5194,
+    "boylam": 28.8281,
+    "hucre": 1001299,
+    "duzeltme": 0.9295
+   },
+   "Çiftlikköy": {
+    "enlem": 40.6603,
+    "boylam": 29.3236,
+    "hucre": 995650,
+    "duzeltme": 0.3315
+   },
+   "Çınarcık": {
+    "enlem": 40.6454,
+    "boylam": 29.1245,
+    "hucre": 998473,
+    "duzeltme": 2.197
+   },
+   "Termal": {
+    "enlem": 40.6074,
+    "boylam": 29.1731,
+    "hucre": 998473,
+    "duzeltme": 1.5015
+   },
+   "Yalova Merkez": {
+    "enlem": 40.655,
+    "boylam": 29.2769,
+    "hucre": 995650,
+    "duzeltme": 0.377
+   }
+  }
+ },
+ "Yozgat": {
+  "slug": "yozgat",
+  "merkez": {
+   "enlem": 39.82,
+   "boylam": 34.8044,
+   "hucre": 1029850,
+   "duzeltme": 0.455,
+   "era5": {
+    "i": 519,
+    "j": 859,
+    "duzeltme": -0.8385
+   }
+  },
+  "ilceler": {
+   "Akdağmadeni": {
+    "enlem": 39.6603,
+    "boylam": 35.8836,
+    "hucre": 1035607,
+    "duzeltme": 0.7475
+   },
+   "Aydıncık": {
+    "enlem": 40.1273,
+    "boylam": 35.2876,
+    "hucre": 1015552,
+    "duzeltme": 0.507
+   },
+   "Boğazlıyan": {
+    "enlem": 39.1888,
+    "boylam": 35.2454,
+    "hucre": 1055849,
+    "duzeltme": 0.481
+   },
+   "Çandır": {
+    "enlem": 39.2445,
+    "boylam": 35.514,
+    "hucre": 1052946,
+    "duzeltme": 0.143
+   },
+   "Çayıralan": {
+    "enlem": 39.3028,
+    "boylam": 35.6439,
+    "hucre": 1050047,
+    "duzeltme": 1.3845
+   },
+   "Çekerek": {
+    "enlem": 40.0731,
+    "boylam": 35.4947,
+    "hucre": 1018406,
+    "duzeltme": 0.247
+   },
+   "Kadışehri": {
+    "enlem": 39.9957,
+    "boylam": 35.7919,
+    "hucre": 1024125,
+    "duzeltme": 0.767
+   },
+   "Saraykent": {
+    "enlem": 39.6936,
+    "boylam": 35.5111,
+    "hucre": 1035604,
+    "duzeltme": 0.7995
+   },
+   "Sarıkaya": {
+    "enlem": 39.4936,
+    "boylam": 35.3769,
+    "hucre": 1044256,
+    "duzeltme": 0.6175
+   },
+   "Şefaatli": {
+    "enlem": 39.5043,
+    "boylam": 34.7563,
+    "hucre": 1044251,
+    "duzeltme": 0.637
+   },
+   "Sorgun": {
+    "enlem": 39.8101,
+    "boylam": 35.186,
+    "hucre": 1029853,
+    "duzeltme": 0.624
+   },
+   "Yenifakılı": {
+    "enlem": 39.2114,
+    "boylam": 35.0004,
+    "hucre": 1055847,
+    "duzeltme": 0.3835
+   },
+   "Yerköy": {
+    "enlem": 39.6381,
+    "boylam": 34.4672,
+    "hucre": 1035596,
+    "duzeltme": 0.299
+   },
+   "Yozgat Merkez": {
+    "enlem": 39.82,
+    "boylam": 34.8044,
+    "hucre": 1029850,
+    "duzeltme": 0.455
+   }
+  }
+ },
+ "Zonguldak": {
+  "slug": "zonguldak",
+  "merkez": {
+   "enlem": 41.4514,
+   "boylam": 31.7931,
+   "hucre": 964866,
+   "duzeltme": 1.7485,
+   "era5": {
+    "i": 526,
+    "j": 848,
+    "duzeltme": 0.7085
+   }
+  },
+  "ilceler": {
+   "Alaplı": {
+    "enlem": 41.1814,
+    "boylam": 31.3851,
+    "hucre": 976008,
+    "duzeltme": 0.4485
+   },
+   "Çaycuma": {
+    "enlem": 41.4264,
+    "boylam": 32.0756,
+    "hucre": 964868,
+    "duzeltme": 0.5785
+   },
+   "Devrek": {
+    "enlem": 41.2192,
+    "boylam": 31.9558,
+    "hucre": 973220,
+    "duzeltme": 2.7105
+   },
+   "Ereğli": {
+    "enlem": 41.2826,
+    "boylam": 31.4181,
+    "hucre": 973216,
+    "duzeltme": 0.377
+   },
+   "Gökçebey": {
+    "enlem": 41.3058,
+    "boylam": 32.1423,
+    "hucre": 970433,
+    "duzeltme": 1.5275
+   },
+   "Kilimli": {
+    "enlem": 41.4911,
+    "boylam": 31.8386,
+    "hucre": 962090,
+    "duzeltme": 1.079
+   },
+   "Kozlu": {
+    "enlem": 41.4319,
+    "boylam": 31.7458,
+    "hucre": 967645,
+    "duzeltme": 1.3
+   },
+   "Zonguldak Merkez": {
+    "enlem": 41.4514,
+    "boylam": 31.7931,
+    "hucre": 964866,
+    "duzeltme": 1.7485
+   }
+  }
+ }
+}

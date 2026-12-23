@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+.claude/
+# Ham EPDK raporları büyük; okunmuş hâlleri (.json) depoda durur, yeniden indirilmez
+veri/ham/**/*.docx
+veri/ham/**/*.xlsx
+# Giriş bilgisi yanlışlıkla bile gitmesin
+.env*
+*.pem
+*.key
